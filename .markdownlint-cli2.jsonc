@@ -15,5 +15,5 @@
   },
   "globs": ["**/*.md"],
   // _site es el sitio generado por scripts/build_site.py.
-  "ignores": ["node_modules/**", "_site/**", "_build/**"]
+  "ignores": ["node_modules/**", "_site/**", "_build/**", ".agents/**"]
 }

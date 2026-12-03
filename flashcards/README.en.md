@@ -16,7 +16,7 @@
 | `razonamiento` | 7 | Abstract reasoning rules |
 | `estadistica_ml` | 24 | Statistics, A/B tests, machine learning and metrics |
 
-> **AWS Certified AI Practitioner:** for the November 16 certification exam, you also have 109 specialized AIF-C01 flashcards in [`aws-ai-practitioner/flashcards/aif-c01-flashcards.csv`](../aws-ai-practitioner/flashcards/README.md).
+> **AWS Certified AI Practitioner:** for your AIF-C01 certification exam before December 18, you also have 109 specialized flashcards in [`aws-ai-practitioner/flashcards/aif-c01-flashcards.csv`](../aws-ai-practitioner/flashcards/README.md).
 
 ## Importing into Anki (free: [apps.ankiweb.net](https://apps.ankiweb.net/); on Android, AnkiDroid)
 

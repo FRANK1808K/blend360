@@ -52,9 +52,11 @@ pre, pre code, div.sourceCode pre { color: #dce6f2; }
   --b-ok-bg: #0b2b26;
   --b-bad: #ff7a86;
   --b-bad-bg: #2e1024;
-  --b-aws: #ffb455;
+  --b-aws: #ffb85c;
+  --b-aws-strong: #ff9900;
   --b-aws-soft: #2a1d0c;
-  --b-shadow: 0 0 0 1px rgb(255 255 255 / .02), 0 18px 40px -24px rgb(0 0 0 / .9);
-  --b-shadow-hi: 0 0 0 1px rgb(29 243 244 / .28), 0 24px 52px -24px rgb(29 243 244 / .28);
+  --b-glow: radial-gradient(920px 440px at 14% -6%, rgb(29 243 244 / .11), transparent 62%), radial-gradient(840px 400px at 88% -8%, rgb(255 153 0 / .09), transparent 60%);
+  --b-shadow: 0 0 0 1px rgb(255 255 255 / .03), 0 18px 42px -24px rgb(0 0 0 / .9);
+  --b-shadow-hi: 0 0 0 1px rgb(29 243 244 / .32), 0 26px 56px -24px rgb(29 243 244 / .26);
   color-scheme: dark;
 }

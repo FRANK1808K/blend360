@@ -1,5 +1,5 @@
 ---
-pagetitle: "Blend360 Prep · Study hub"
+pagetitle: "Blend360 Prep · Command Center: AWS AIF-C01 + Blend360"
 lang: en
 title-block-style: none
 toc: false
@@ -10,69 +10,129 @@ sidebar: false
 ```{=html}
 <section class="b-hero">
 <canvas class="b-hero-canvas" aria-hidden="true"></canvas>
-<div class="b-hero-banner">Unofficial preparation for the <span>Blend360 All Star program</span></div>
+<div class="b-hero-banner">December 2026 Final Sprint · <span>AWS AI Practitioner + Blend360 All Star</span></div>
 <div class="b-hero-body">
 <div class="b-hero-copy">
-<p class="b-h1" role="heading" aria-level="1"><span class="b-hl">Get ready</span> for the Blend360 entrance test</p>
-<p class="b-lead">Abstract reasoning, the technical test in English and the AWS AI Practitioner certification: theory, exercises with solutions and timed mock exams like the real day. Your progress is saved in this browser.</p>
-<a class="b-btn primary" href="estudiar.en.html">Start studying <span class="b-ico b-ico-arrow"></span></a>
-<a class="b-btn light" href="simulador/index.html">Take the mock test <span class="b-ico b-ico-next"></span></a>
+<p class="b-h1" role="heading" aria-level="1"><span class="b-hl">Ace both exams</span> before December 18</p>
+<p class="b-lead">Unified training hub built to pass your <strong>AWS Certified AI Practitioner (AIF-C01)</strong> retake with room to spare and hit peak performance on <strong>December 18</strong> for the <strong>Blend360 All Star</strong> assessment. Connected theory, browser SQL/Python code lab, timed simulators, and local progress tracking.</p>
+<div class="b-hero-cta">
+<a class="b-btn primary" href="guides/estrategia-doble-examen.en.html">Dual-exam strategy <span class="b-ico b-ico-arrow"></span></a>
+<a class="b-btn light" href="simulador-aif/index.html">AWS AIF-C01 Simulator <span class="b-ico b-ico-next"></span></a>
+<a class="b-btn light" href="simulador/index.html">Blend360 Simulator + Lab <span class="b-ico b-ico-next"></span></a>
+</div>
 </div>
 <div class="b-hero-side b-countdowns">
-<div class="b-count blend" data-countdown="blend"><div class="b-count-num">Dec 18</div><div class="b-count-label">Blend360 All Star test</div></div>
-<div class="b-count aws" data-countdown="aws"><div class="b-count-num">Nov 16</div><div class="b-count-label">AWS AI Practitioner (AIF-C01)</div></div>
+<div class="b-count aws" data-countdown="aws"><div class="b-count-num">Dec 12</div><div class="b-count-label">Mission 1 · AWS AI Practitioner (AIF-C01)</div></div>
+<div class="b-count blend" data-countdown="blend"><div class="b-count-num">Dec 18</div><div class="b-count-label">Mission 2 · Blend360 All Star Test</div></div>
 </div>
 </div>
-<div class="b-hero-strip">
-<div><strong>30 min</strong><span>Part 1 · Abstract reasoning</span></div>
-<div><strong>90 min</strong><span>Part 2 · Technical test in English</span></div>
-<div><strong>65 questions</strong><span>AWS AI Practitioner · 90 min</span></div>
+<div class="b-hero-strip four">
+<div><strong>65 questions</strong><span>Mission 1 · AWS AIF-C01 · 90 min (700/1000)</span></div>
+<div><strong>30 min</strong><span>Mission 2A · Abstract reasoning</span></div>
+<div><strong>90 min</strong><span>Mission 2B · Technical in English (SQL, Python, AWS)</span></div>
+<div><strong>35 % overlap</strong><span>Direct AWS Data + ML + English synergy</span></div>
 </div>
 </section>
 ```
 
-<div class="b-section-head"><div><span class="b-kicker">This week</span><h2>What to do today</h2></div><p>The study plan follows the calendar: the current phase is highlighted.</p></div>
+<div class="b-section-head"><div><span class="b-kicker">Sprint roadmap · Dec 3 to Dec 18</span><h2>Today's mission</h2></div><p>The timeline automatically highlights the active sprint stage and today's exact priorities.</p></div>
 
-<div class="b-timeline">
-<div class="aws" data-phase="1">Phase 1 · Oct 26 – Nov 16<br>AWS AIF-C01 + Blend360 base</div>
-<div class="blend" data-phase="2">Phase 2 · Nov 17 – Dec 15<br>Blend360 in depth</div>
-<div data-phase="3">Dec 16–17<br>Review</div>
-<div class="blend" data-phase="4">Dec 18<br>Exam</div>
+<div class="b-timeline five">
+<div class="aws" data-phase="1">Dec 3–11 · Sprint A<br>AIF-C01 attack + Blend base</div>
+<div class="aws" data-phase="2">Dec 12 (target)<br>AWS AIF-C01 Exam</div>
+<div class="blend" data-phase="3">Dec 13–15 · Sprint B<br>100 % Blend360 immersion</div>
+<div data-phase="4">Dec 16–17<br>48h Review</div>
+<div class="blend" data-phase="5">Dec 18<br>Blend360 Exam</div>
 </div>
 
-<div id="b-today" class="b-today">Open the [study plan](guides/plan-de-estudio.en.qmd) to see this week's tasks.</div>
+<div id="b-today" class="b-today">Open the [Dec 3 → 18 sprint plan](guides/plan-de-estudio.en.qmd) to see today's exact checklist.</div>
 
-<div class="b-section-head"><div><span class="b-kicker">Study hub</span><h2>How it is organised</h2></div><p>Five areas, in the order you use them: learn, test yourself, review and track your progress.</p></div>
+<div class="b-section-head"><div><span class="b-kicker">Two wins, one system</span><h2>Your two battlefronts</h2></div><p>Prioritize by real exam weight and jump straight into the highest-return resources per hour.</p></div>
+
+```{=html}
+<div class="b-missions">
+  <article class="b-mission aws">
+    <div class="b-mission-top">
+      <span class="b-badge aws">Mission 1 · Pass before Dec 18</span>
+      <span class="b-mission-goal">Safe target: ≥ 85 % in mocks (780+/1000)</span>
+    </div>
+    <h3>AWS Certified AI Practitioner (AIF-C01 · v1.1 guide)</h3>
+    <p>Move beyond definitions to picking the exact AWS service under scenario constraints: Bedrock (KB, Agents, Guardrails, Prompt Management, Distillation), AgentCore + MCP, ML metrics, and security/pricing.</p>
+    <div class="b-weights" aria-label="AIF-C01 domain weights">
+      <span style="width:28%" class="w-1" title="D3 Applications of FMs: 28%">D3 · 28%</span>
+      <span style="width:24%" class="w-2" title="D2 GenAI: 24%">D2 · 24%</span>
+      <span style="width:20%" class="w-3" title="D1 AI/ML: 20%">D1 · 20%</span>
+      <span style="width:14%" class="w-4" title="D4 Responsible AI: 14%">D4</span>
+      <span style="width:14%" class="w-5" title="D5 Security: 14%">D5</span>
+    </div>
+    <div class="b-quick-links">
+      <a class="b-pill" href="aws-ai-practitioner/guides/retake-plan.html">10-Day Retake Sprint (ES)</a>
+      <a class="b-pill" href="aws-ai-practitioner/domains/00-exam-guide-v1.1-changes.html">v1.1 Updates (MCP / AgentCore)</a>
+      <a class="b-pill" href="aws-ai-practitioner/cheatsheets/exam-decision-matrix.html">40-Scenario Matrix</a>
+      <a class="b-pill" href="aws-ai-practitioner/practice-questions/en/mock-exam-01.html">Mock Exam 01 (EN)</a>
+      <a class="b-pill" href="aws-ai-practitioner/practice-questions/en/mock-exam-02.html">Mock Exam 02 (EN)</a>
+      <a class="b-pill is-cta-aws" href="simulador-aif/index.html">Open AIF-C01 Simulator →</a>
+    </div>
+  </article>
+
+  <article class="b-mission blend">
+    <div class="b-mission-top">
+      <span class="b-badge blend">Mission 2 · Friday, December 18</span>
+      <span class="b-mission-goal">Safe target: ≥ 85 % technical + ≥ 24/30 reasoning</span>
+    </div>
+    <h3>Blend360 All Star Entrance Assessment (30 + 90 min)</h3>
+    <p>Build real speed in window-function SQL (~12 min/query), accuracy in Python/pandas, pattern speed with FORMA-CPR, AWS data analytics architecture, and statistics/ML in English.</p>
+    <div class="b-weights blend-bars" aria-label="Blend360 practical weight">
+      <span style="width:30%" class="w-b1" title="Timed SQL">SQL · 30%</span>
+      <span style="width:22%" class="w-b2" title="Python and pandas">Python · 22%</span>
+      <span style="width:20%" class="w-b3" title="Abstract reasoning">Reason · 20%</span>
+      <span style="width:14%" class="w-b4" title="AWS Data + Databases">AWS/DB</span>
+      <span style="width:14%" class="w-b5" title="Algorithms + Statistics/ML">Algo/ML</span>
+    </div>
+    <div class="b-quick-links">
+      <a class="b-pill" href="02-sql/ejercicios.en.html">SQL · 35 exercises</a>
+      <a class="b-pill" href="03-python/index.en.html">Python + pandas</a>
+      <a class="b-pill" href="01-razonamiento-abstracto/index.en.html">Reasoning FORMA-CPR</a>
+      <a class="b-pill" href="06-aws/analisis-de-datos.en.html">AWS Data Analytics</a>
+      <a class="b-pill" href="08-estadistica-y-ml/index.en.html">Stats, A/B & ML</a>
+      <a class="b-pill" href="simulacros/simulacro-tecnico-01.en.html">Technical Mock #1</a>
+      <a class="b-pill is-cta-blend" href="simulador/index.html">Open Simulator + Lab →</a>
+    </div>
+  </article>
+</div>
+```
+
+<div class="b-section-head"><div><span class="b-kicker">Study hub</span><h2>Five areas, built for action</h2></div><p>Ordered the way top scorers work: learn, test under time pressure, review on one page, and track progress.</p></div>
 
 <div class="b-grid five">
-<a class="b-card" href="estudiar.en.html"><span class="b-card-icon"><span class="b-ico b-ico-book"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">Study</span><span class="b-card-text">The theory for every topic of the test: abstract reasoning, SQL, Python, algorithms, databases, AWS, problem solving, statistics and technical English.</span><span class="b-card-meta">10 topics + technical English</span></a>
-<a class="b-card feature" href="evaluar.en.html"><span class="b-card-icon"><span class="b-ico b-ico-check"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">Practice and assess</span><span class="b-card-text">Exercises with solutions, timed mock exams like the real one and the lab to write SQL and Python in the browser.</span><span class="b-card-meta">185 exercises · 2 mock exams · simulator</span></a>
-<a class="b-card" href="cheatsheets/index.en.html"><span class="b-card-icon"><span class="b-ico b-ico-repeat"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">Review</span><span class="b-card-text">One-page sheets to print, the plan for the last 48 hours and the Anki flashcards.</span><span class="b-card-meta">6 cheat sheets · 209 flashcards</span></a>
-<a class="b-card aws" href="aws-ai-practitioner/index.en.html"><span class="b-card-icon"><span class="b-ico b-ico-cloud"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">AWS AI Practitioner</span><span class="b-card-text">Overview of the certification and both 65-question mock exams in English. The five domains are in the Spanish section.</span><span class="b-card-meta">130 questions in English · simulator</span></a>
-<a class="b-card navy" href="progreso.en.html"><span class="b-card-icon"><span class="b-ico b-ico-chart"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">My progress</span><span class="b-card-text">Pages studied, mock exam log with a chart, mistake notebook with review dates and a backup.</span><span class="b-card-meta">Saved in your browser</span></a>
+<a class="b-card" href="estudiar.en.html"><span class="b-card-icon"><span class="b-ico b-ico-book"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">Study</span><span class="b-card-text">Full roadmap with weights, priorities, and theory for Blend360 (SQL, Python, algorithms, DB, AWS, stats/ML, reasoning, English) plus direct AIF-C01 links.</span><span class="b-card-meta">Guided route + in-page timer</span></a>
+<a class="b-card feature" href="evaluar.en.html"><span class="b-card-icon"><span class="b-ico b-ico-check"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">Practice and assess</span><span class="b-card-text">Exercises with hidden solutions, timed mock exams matching test day, and the browser code lab for SQL and Python.</span><span class="b-card-meta">185 exercises · 4 mocks · 2 simulators</span></a>
+<a class="b-card" href="cheatsheets/index.en.html"><span class="b-card-icon"><span class="b-ico b-ico-repeat"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">Review</span><span class="b-card-text">Printable one-page cheat sheets, the 48-hour final countdown protocol, and Anki flashcard decks.</span><span class="b-card-meta">10 cheat sheets · 318 flashcards</span></a>
+<a class="b-card aws" href="aws-ai-practitioner/index.en.html"><span class="b-card-icon"><span class="b-ico b-ico-cloud"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">AWS AI Practitioner</span><span class="b-card-text">Certification overview, both 65-question mock exams in English, interactive simulator, and complete v1.1 domain guides in Spanish.</span><span class="b-card-meta">130 EN questions · v1.1 · simulator</span></a>
+<a class="b-card navy" href="progreso.en.html"><span class="b-card-icon"><span class="b-ico b-ico-chart"></span></span><span class="b-card-go b-ico b-ico-arrow"></span><span class="b-card-title">My progress</span><span class="b-card-text">Dual-exam readiness meter, studied pages, mock score trend chart, spaced-review mistake notebook, and JSON backup.</span><span class="b-card-meta">Saved in your browser</span></a>
 </div>
 
-<div class="b-section-head"><div><span class="b-kicker">Tracking</span><h2>Your progress</h2></div><p>Mark each page as studied with the button under its title.</p></div>
+<div class="b-section-head"><div><span class="b-kicker">Tracking</span><h2>Your progress by area</h2></div><p>Every page you mark as studied lights up the sidebar and updates these live bars.</p></div>
 
 <div id="b-home-progress" class="b-grid">Mark each page as studied with the button under its title.</div>
 
-<div class="b-section-head"><div><span class="b-kicker">Format</span><h2>The two tests</h2></div></div>
+<div class="b-section-head"><div><span class="b-kicker">Official format & targets</span><h2>Both assessments at a glance</h2></div></div>
 
-| Test | Date | Format | What it evaluates |
-|---|---|---|---|
-| **AWS Certified AI Practitioner (AIF-C01)** | Nov 16, 2026 | 65 questions · 90 min · pass mark 700/1000 | AI and ML, generative AI, foundation models on AWS, responsible AI, security and governance |
-| **Blend360 All Star: abstract reasoning** | Dec 18, 2026 | 30 min | Figure series, matrices, dominoes, number and letter series |
-| **Blend360 All Star: technical test** (in English) | Dec 18, 2026 | 90 min | SQL · Python · AWS and data analytics · algorithms · databases · data structures · problem solving |
+| Assessment | Target date | Format | Safe goal | What it evaluates |
+|---|---|---|---|---|
+| **AWS Certified AI Practitioner (AIF-C01)** | **Before Dec 18** *(target: Dec 12, 2026)* | 65 questions · 90 min · pass mark 700/1000 | ≥ 85 % in mocks | AI/ML, GenAI, Bedrock & FM applications, responsible AI, security, pricing, and v1.1 additions (MCP / AgentCore) |
+| **Blend360 All Star: abstract reasoning** | **Dec 18, 2026** | 30 min (~1 min per figure) | ≥ 24 / 30 | Figure series, matrices, dominoes, rotations, counts, and alphanumeric sequences |
+| **Blend360 All Star: technical test** (in English) | **Dec 18, 2026** | 90 min (multiple choice + coding) | ≥ 85 % & SQL ≤ 12 min/query | SQL · Python & pandas · AWS & data analytics · algorithms & Big O · databases · statistics & ML |
 
-<div class="b-section-head"><div><span class="b-kicker">Method</span><h2>The method in four steps</h2></div></div>
+<div class="b-section-head"><div><span class="b-kicker">High-score system</span><h2>The four-step method</h2></div></div>
 
 <ol class="b-steps">
-<li class="b-step"><strong>Learn in Spanish</strong><p>Read each module with a goal: when you finish it you must be able to answer its self-assessment without looking.</p></li>
-<li class="b-step"><strong>Re-read and practise in English</strong><p>Every page has an English twin (language switch at the top). Exercises are in English, like the test, with the translation hidden.</p></li>
-<li class="b-step"><strong>Test yourself against the clock</strong><p>Do the exercises without opening the solution, then the timed mock exams. Log every score in <a href="progreso.en.html">My progress</a>.</p></li>
-<li class="b-step"><strong>Review your mistakes, not everything</strong><p>Every miss goes to the mistake notebook with the rule you learned and a review date. That is your best study material.</p></li>
+<li class="b-step"><strong>Prioritize by weight</strong><p>For AWS attack v1.1 + D3 + D1 + D5 first; for Blend360 lock in window-function SQL, Python/pandas, and 20 daily minutes of figures.</p></li>
+<li class="b-step"><strong>Always train timed and in English</strong><p>Start the quick timer at the top of any page (<code>1m</code>, <code>12m SQL</code>, <code>15m Py</code>) and read English statements before opening translations or solutions.</p></li>
+<li class="b-step"><strong>Simulate real exam pressure</strong><p>Complete both 65-question AIF-C01 mocks and the back-to-back (30 + 90 min) Blend360 rehearsal. Log every score in <a href="progreso.en.html">My progress</a>.</p></li>
+<li class="b-step"><strong>Turn every miss into a one-line rule</strong><p>Record each trap in your mistake notebook with a review date. In the final 48 hours, learn nothing new: read only your rules and cheat sheets.</p></li>
 </ol>
 
-::: {.callout-note title="Unofficial material"}
-Community study material, not affiliated with Blend360 or AWS. The questions are original. What is known about Blend360's process comes from public candidate reviews: see [What Blend360 evaluates](guides/que-evalua-blend360.en.qmd).
+::: {.callout-note title="Unofficial community material"}
+Independent study resource, not affiliated with Blend360 or Amazon Web Services. All questions are original. Information on Blend360's hiring process comes from public candidate reports: see [What Blend360 evaluates](guides/que-evalua-blend360.en.qmd).
 :::

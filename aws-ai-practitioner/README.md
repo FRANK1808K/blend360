@@ -18,7 +18,7 @@ Documentación técnica, modular y en español para preparar el examen **AWS Cer
 
 | Tu situación | Empieza aquí |
 |---|---|
-| **Ya hice el examen y no aprobé** | [Plan de reintento de 4 semanas](guides/retake-plan.md) (diagnóstico por dominios, calendario y criterios para volver a reservar) |
+| **Ya hice el examen y voy por el reintento** | [Sprint definitivo de reintento antes del 18 dic](guides/retake-plan.md) (diagnóstico por dominios, 10 trampas de escenario y calendario día a día) |
 | **Estudié con material anterior a mayo de 2026** | [Novedades de la guía v1.1](domains/00-exam-guide-v1.1-changes.md): IA agéntica, MCP, AgentCore, Kiro, Strands, tokens, grounding |
 | **Empiezo desde cero** | [Guía de estudio de 6 semanas](#guía-de-estudio-recomendada) |
 | **Busco cursos, videos, libros y simulacros** | [Centro de recursos](resources/README.md) (ruta mínima "sí o sí" con 10 recursos) |

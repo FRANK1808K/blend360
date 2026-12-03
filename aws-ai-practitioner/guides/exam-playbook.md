@@ -97,7 +97,7 @@ Pasada 2 (≈ 20 min): revisa solo las marcadas.
 
 ### 4.1 Semana anterior
 
-- [ ] Cumples los [criterios de "listo"](retake-plan.md#3-criterios-para-reservar-el-examen).
+- [ ] Cumples la [lista de verificación antes de entrar al examen](retake-plan.md#5-lista-de-verificación-antes-de-entrar-al-examen).
 - [ ] Reserva confirmada (idioma y ESL comprobados).
 - [ ] Si es online: *system test* hecho en el mismo equipo y red.
 

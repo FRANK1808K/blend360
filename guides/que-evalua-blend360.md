@@ -22,7 +22,7 @@
 | Equipo | Más de 300 expertos certificados en AWS (según su página) |
 | Reconocimientos | Premios de AWS en re:Invent 2025 (por ejemplo, Sustainability Partner of the Year LATAM) |
 
-**Conclusión para tu estudio:** domina el **ecosistema de datos de AWS** (S3, Glue, Athena, Redshift, **EMR**, Kinesis, **QuickSight**, Lake Formation) y los fundamentos de nube. Está todo en [06-aws](../06-aws/README.md). Tu certificación **AWS AI Practitioner** (16 de nov) suma puntos: menciónala en la entrevista.
+**Conclusión para tu estudio:** domina el **ecosistema de datos de AWS** (S3, Glue, Athena, Redshift, **EMR**, Kinesis, **QuickSight**, Lake Formation) y los fundamentos de nube. Está todo en [06-aws](../06-aws/README.md). Tu certificación **AWS AI Practitioner** (que presentarás antes del 18 de diciembre) suma puntos directos: menciónala en la entrevista.
 
 ## 3. Lo que reportan los candidatos sobre el proceso
 

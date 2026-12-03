@@ -610,7 +610,7 @@ const T = {
     ui: {
       uiLang: "Idioma de la interfaz", qLang: "Idioma de las preguntas", qShort: "Preguntas", uiShort: "Interfaz",
       toDark: "Cambiar a modo oscuro", toLight: "Cambiar a modo claro",
-      daysTo: (n, what) => `<strong>${n}</strong> ${n === 1 ? "día" : "días"} para ${what}`, blend: "Blend360 (18 dic)", aws: "AWS AI Practitioner (16 nov)",
+      daysTo: (n, what) => `<strong>${n}</strong> ${n === 1 ? "día" : "días"} para ${what}`, blend: "Blend360 (18 dic)", aws: "AWS AI Practitioner",
       examsTitle: "Simulacros", examsDesc: "Con cronómetro, como el día de la prueba. Al final ves tu puntaje por tema y la revisión de cada pregunta.",
       qlangTitle: "¿En qué idioma quieres las preguntas?",
       qlangDesc: "El examen real es en inglés: practica así cuando puedas. Si estás aprendiendo un tema, cámbialas a español y usa el botón para ver el original en inglés.",
@@ -697,7 +697,7 @@ const T = {
     ui: {
       uiLang: "Interface language", qLang: "Question language", qShort: "Questions", uiShort: "Interface",
       toDark: "Switch to dark mode", toLight: "Switch to light mode",
-      daysTo: (n, what) => `<strong>${n}</strong> ${n === 1 ? "day" : "days"} to ${what}`, blend: "Blend360 (Dec 18)", aws: "AWS AI Practitioner (Nov 16)",
+      daysTo: (n, what) => `<strong>${n}</strong> ${n === 1 ? "day" : "days"} to ${what}`, blend: "Blend360 (Dec 18)", aws: "AWS AI Practitioner",
       examsTitle: "Mock exams", examsDesc: "Timed, like test day. At the end you see your score per topic and a review of every question.",
       qlangTitle: "Which language do you want the questions in?",
       qlangDesc: "The real exam is in English: practice that way whenever you can. While you are learning a topic, switch them to Spanish and use the button to see the English original.",
@@ -1349,7 +1349,8 @@ function homeView() {
   const hist = store.get();
   const fmtDate = d => { const dt = new Date(d); return isNaN(dt) ? d : dt.toLocaleDateString(LANG === "es" ? "es-CO" : "en-US"); };
   const opt = (v, label) => `<option value="${v}">${esc(label)}</option>`;
-  const dates = [["2026-12-18", u("blend")], ["2026-11-16", u("aws")]].map(([d, w]) => [daysTo(d), w]).filter(([n]) => n >= 0);
+  const awsDate = (() => { try { const v = JSON.parse(localStorage.getItem("b360:awsDate")); return /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : "2026-12-12"; } catch { return "2026-12-12"; } })();
+  const dates = [[awsDate, u("aws")], ["2026-12-18", u("blend")]].map(([d, w]) => [daysTo(d), w]).filter(([n]) => n >= 0);
   return `<div class="page">${topNav()}
   <header class="hero">
     <canvas class="hero-canvas" aria-hidden="true"></canvas>

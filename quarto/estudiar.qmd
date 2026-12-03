@@ -9,9 +9,20 @@ subtitle: "Qué estudiar, en qué orden y cuánto pesa cada tema en la prueba"
 
 Cada tema tiene tres piezas: la **teoría** (esta sección), la **práctica** con solución y una **hoja de repaso** de una página. Estudia un módulo, haz su práctica sin mirar y marca la página como estudiada con el botón que aparece debajo de su título: así [Mi progreso](progreso.qmd) sabe por dónde vas.
 
-::: {.callout-tip title="¿No sabes por dónde empezar?"}
-Sigue el [plan de estudio](guides/plan-de-estudio.qmd): dice qué hacer cada semana hasta el 18 de diciembre. La [portada](index.qmd) te muestra la tarea de esta semana.
+::: {.callout-tip title="¿Cómo organizar los dos exámenes antes del 18 de diciembre?"}
+Empieza por la **[Estrategia maestra del doble examen](guides/estrategia-doble-examen.qmd)** y sigue día por día el **[Sprint final 3 → 18 de diciembre](guides/plan-de-estudio.qmd)**: primero aseguras el reintento de **AWS AIF-C01** (meta recomendada: 12 dic) y luego rematas **Blend360 All Star** (18 dic).
 :::
+
+## Misión 1 · AWS Certified AI Practitioner (AIF-C01 · antes del 18 dic)
+
+| Peso | Dominio / Bloque | Teoría | Práctica y repaso |
+|---|---|---|---|
+| Transversal | **Novedades guía v1.1** (IA agéntica, MCP, AgentCore, Kiro, Strands, Transform, precios por token) | [Novedades v1.1](aws-ai-practitioner/domains/00-exam-guide-v1.1-changes.qmd) | [Sprint de reintento 10 días](aws-ai-practitioner/guides/retake-plan.qmd) |
+| **28 %** | **D3 · Aplicaciones de modelos fundacionales** (Bedrock KB, Agents, Guardrails, JumpStart, Servicios IA) | [Dominio 3](aws-ai-practitioner/domains/03-applications-foundation-models/index.qmd) | [Preguntas D3](aws-ai-practitioner/practice-questions/domain-03-questions.qmd) · [Matriz 40 escenarios](aws-ai-practitioner/cheatsheets/exam-decision-matrix.qmd) |
+| **24 %** | **D2 · Fundamentos de IA generativa** (tokens, embeddings, RAG vs. fine-tuning vs. distillation) | [Dominio 2](aws-ai-practitioner/domains/02-fundamentals-generative-ai/index.qmd) | [Preguntas D2](aws-ai-practitioner/practice-questions/domain-02-questions.qmd) |
+| **20 %** | **D1 · Fundamentos de IA y ML** (tipos de aprendizaje, ciclo SageMaker, métricas FP/FN, ML clásico vs. FM) | [Dominio 1](aws-ai-practitioner/domains/01-fundamentals-ai-ml/index.qmd) | [Preguntas D1](aws-ai-practitioner/practice-questions/domain-01-questions.qmd) |
+| **14 %** | **D4 · IA responsable** (Clarify, Model Monitor, Model Cards, A2I, Guardrails) | [Dominio 4](aws-ai-practitioner/domains/04-responsible-ai/index.qmd) | [Preguntas D4](aws-ai-practitioner/practice-questions/domain-04-questions.qmd) · [Pares que se confunden](aws-ai-practitioner/cheatsheets/confusable-pairs.qmd) |
+| **14 %** | **D5 · Seguridad, cumplimiento y gobernanza** (IAM, PrivateLink, CloudTrail vs. Invocation Logging, costos) | [Dominio 5](aws-ai-practitioner/domains/05-security-compliance-governance/index.qmd) | [Preguntas D5](aws-ai-practitioner/practice-questions/domain-05-questions.qmd) · [Simulador AIF-C01](simulador-aif/index.html) |
 
 ## Parte 1 · Razonamiento abstracto (30 minutos)
 

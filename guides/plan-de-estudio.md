@@ -1,137 +1,162 @@
-# Plan de estudio: 26 de octubre → 18 de diciembre de 2026
+# Plan de estudio: Sprint final 3 → 18 de diciembre de 2026 (AWS AIF-C01 + Blend360)
 
 **Español** · [English](plan-de-estudio.en.md)
 
-> **Dos exámenes, un solo plan.**
+> **Dos victorias en 15 días: orden quirúrgico para ganar ambos exámenes.**
 >
-> - **16 de noviembre (lunes):** AWS Certified AI Practitioner (AIF-C01).
-> - **18 de diciembre (viernes):** prueba de Blend360 All Star (razonamiento abstracto 30 min + técnica 90 min, en inglés).
+> - **Ventana recomendada 11–13 de diciembre (meta: sábado 12 dic):** reintento **AWS Certified AI Practitioner (AIF-C01)** con objetivo **780+ / 1000**.
+> - **Viernes 18 de diciembre:** prueba **Blend360 All Star** (razonamiento abstracto 30 min + prueba técnica 90 min en inglés).
 >
-> Hasta el 16 de noviembre la prioridad es **AWS**, pero **todos los días** mantienes una base para Blend360 (inglés + razonamiento + SQL). Lo que estudias de AWS también cuenta para Blend360: Blend es **AWS Premier Tier Partner** y evalúa "qué es AWS y análisis de datos en AWS".
+> Lee primero la **[Estrategia maestra del doble examen](estrategia-doble-examen.md)** para aprovechar el 35 % de temario compartido entre AWS y Blend360. Todas las casillas de esta página se guardan automáticamente en tu navegador.
 
 ---
 
-## Resumen por fases
+## Mapa del Sprint de 15 días (3 → 18 de diciembre)
 
 ```text
-Oct 26 ───────────── Nov 16 │ Nov 17 ──────────────────────────────── Dec 15 │ Dec 16-17 │ Dec 18
- FASE 1: AWS AIF-C01 + base │ FASE 2: Blend360 a fondo                        │ Repaso    │ EXAMEN
- (3 semanas)                │ (4 semanas)                                     │ final     │
+Dic 3 ──────────────── Dic 11 │ Dic 12 (meta) │ Dic 13 ───────── Dic 15 │ Dic 16–17 │ Dic 18
+ SPRINT A: Ataque AIF-C01     │ EXAMEN AWS    │ SPRINT B: Inmersión     │ Repaso    │ EXAMEN
+ + mantenimiento diario Blend │ AIF-C01       │ 100 % Blend360 All Star │ final 48h │ BLEND360
 ```
 
-| Fase | Fechas | Horas/día (lun–vie) | Horas/día (sáb–dom) |
+| Etapa | Fechas | Foco principal | Rutina blindada diaria (no negociable) |
 |---|---|---|---|
-| 1 · AWS + base Blend | 26 oct – 16 nov | 3 h | 4–5 h |
-| 2 · Blend360 a fondo | 17 nov – 15 dic | 3 h | 4–5 h |
-| 3 · Repaso final | 16 – 17 dic | 2 h | — |
+| **Sprint A · Victoria AWS** | 3 – 11 dic | AIF-C01 (v1.1 + D3 + D1 + D5 + D4 + 2 simulacros ≥ 85 %) | 20 min razonamiento + 25 min inglés/flashcards + 2 retos cortos SQL/Python |
+| **Día D1 · Examen AWS** | **12 dic** *(ajustable 11–14 dic)* | Presentar y aprobar **AWS AIF-C01** | Descanso mental tras el examen |
+| **Sprint B · Inmersión Blend360** | 13 – 15 dic | SQL difícil con reloj, Python/pandas, algoritmos, estadística/ML y ensayo real 30+90 min | 100 % enfocado en velocidad y precisión en inglés |
+| **Sprint C · Recta final 48 h** | 16 – 17 dic | Cheatsheets, cuaderno de errores y descanso | Máximo 2 h el 17 dic · dormir 8 h |
+| **Día D2 · Examen Blend360** | **18 dic** | **Prueba Blend360 All Star** (30 + 90 min) | Calentamiento ligero + ejecución fría |
 
-> Si tienes menos tiempo, recorta **primero** los bloques marcados como *opcional*, nunca el inglés ni el razonamiento: son los que más rinden con práctica diaria.
+---
 
-## Rutina diaria fija (las 8 semanas)
+## Rutina diaria fija (todos los días del 3 al 15 de diciembre)
 
-| Bloque | Tiempo | Dónde |
+| Bloque | Tiempo | Recurso directo |
 |---|---|---|
-| Inglés (flashcards + lectura + escucha) | 30–40 min | [english/](../english/README.md) · [flashcards/](../flashcards/README.md) |
-| Razonamiento abstracto | 15–20 min | [01-razonamiento-abstracto/](../01-razonamiento-abstracto/README.md) · [simulador](../simulator/README.md) |
-| Bloque principal de la fase | 2 h | Ver semana |
+| **Razonamiento abstracto con reloj** | 15–20 min | [Guía FORMA-CPR](../01-razonamiento-abstracto/README.md) · [Simulador](../simulator/README.md) |
+| **Inglés técnico + Anki** | 25–30 min | [Cómo leer preguntas](../english/como-leer-preguntas.md) · [Flashcards Blend](../flashcards/README.md) · [Flashcards AIF](../aws-ai-practitioner/flashcards/README.md) |
+| **Bloque nuclear del día** | 2–3 h | Sigue la lista día por día aquí abajo |
 
 ---
 
-## FASE 1: AWS AIF-C01 + base Blend360
+## SPRINT A · Ganar el reintento de AWS AIF-C01 manteniendo músculo Blend360 (3 – 12 dic)
 
-Para la parte de AWS usa el módulo integrado **[AWS AI Practitioner en español](../aws-ai-practitioner/README.md)** ([dominios](../aws-ai-practitioner/README.md#dominios), [simulacros](../aws-ai-practitioner/practice-questions/README.md) y [plan de reintento](../aws-ai-practitioner/guides/retake-plan.md)).
+Usa en paralelo el **[Plan de reintento AIF-C01](../aws-ai-practitioner/guides/retake-plan.md)** si quieres profundizar en el diagnóstico por dominio.
 
-### Semana 1 · 26 oct – 1 nov
+### Jueves 3 dic · Día 1: Novedades v1.1 + arranque de choque
 
-- [ ] **AWS (2 h/día):** dominios 1 y 2 del AIF-C01 (fundamentos de IA/ML y de IA generativa).
-- [ ] **Blend (30 min/día):** [SQL README](../02-sql/README.md) secciones 1–6 + ejercicios SQL 1–10.
-- [ ] Razonamiento: series A y B de [ejercicios.md](../01-razonamiento-abstracto/ejercicios.md) **sin tiempo**.
-- [ ] Inglés: [como-leer-preguntas.md](../english/como-leer-preguntas.md) + importar las flashcards en Anki.
+- [ ] **AWS:** estudia completas las [Novedades de la guía v1.1](../aws-ai-practitioner/domains/00-exam-guide-v1.1-changes.md) (IA agéntica, MCP, AgentCore Identity/Policy, Strands, Kiro, AWS Transform, precios por token y *context engineering*).
+- [ ] **AWS:** revisa tu estrategia en el [Playbook del examen](../aws-ai-practitioner/guides/exam-playbook.md) (decide hoy: español LATAM con botón *"Ver en inglés"* o inglés con **ESL +30 min**).
+- [ ] **Blend360:** resuelve con cronómetro (12 min c/u) 2 consultas de ventana en [SQL ejercicios](../02-sql/ejercicios.md) + 15 min de figuras en el [simulador](../simulator/README.md).
 
-### Semana 2 · 2 – 8 nov
+### Viernes 4 dic · Día 2: Dominio 3 (28 %) Parte I — Bedrock a fondo
 
-- [ ] **AWS:** dominios 3 y 4 (aplicaciones de modelos fundacionales, IA responsable).
-- [ ] **Blend:** [06-aws/README.md](../06-aws/README.md) (fundamentos de nube: sirven para los dos exámenes) + SQL 11–21.
-- [ ] Razonamiento: secciones C–F de los ejercicios + simulador en modo práctica.
-- [ ] Inglés: vocabulario de [AWS y nube](../english/vocabulario-tecnico.md#aws-y-nube) + [gramática](../english/gramatica-minima.md) secciones 1–3.
+- [ ] **AWS:** [Dominio 3](../aws-ai-practitioner/domains/03-applications-foundation-models/README.md) §1: selección de modelos, **Knowledge Bases (RAG)**, **Bedrock Agents**, **Guardrails**, **Prompt Management** y personalización (RAG vs. Fine-tuning vs. Distillation).
+- [ ] **AWS:** repasa la arquitectura del [Lab 01 — RAG con Bedrock](../aws-ai-practitioner/labs/lab-01-rag-bedrock-knowledge-bases/README.md) (chunking, embeddings, OpenSearch Serverless, IAM).
+- [ ] **Blend360:** [Python README](../03-python/README.md) trampas clásicas + 4 ejercicios rápidos en el laboratorio del [simulador](../simulator/README.md).
 
-### Semana 3 · 9 – 15 nov
+### Sábado 5 dic · Día 3: Dominio 3 Parte II + Simulacro Técnico Blend360 #1
 
-- [ ] **AWS:** dominio 5 (seguridad y gobierno) + **2 simulacros completos** del AIF-C01 + repaso de errores.
-- [ ] **Blend (ligero):** [06-aws/analisis-de-datos.md](../06-aws/analisis-de-datos.md) + [preguntas AWS](../06-aws/preguntas.md).
-- [ ] Razonamiento: [simulacro de razonamiento #1](../simulacros/simulacro-razonamiento-01.md) (30 min) → anota el puntaje.
-- [ ] 14–15 nov: repaso final del AIF-C01 (sin temas nuevos).
+- [ ] **AWS (mañana):** [Dominio 3](../aws-ai-practitioner/domains/03-applications-foundation-models/README.md) §2–5: **Bedrock vs. SageMaker JumpStart**, servicios de IA aplicada (Textract, Comprehend, Rekognition, Lex, Transcribe, Polly, Q Business/Developer, Amazon Quick) y evaluación (**LLM-as-a-judge**, ROUGE, BLEU, BERTScore).
+- [ ] **AWS:** responde [Preguntas D3](../aws-ai-practitioner/practice-questions/domain-03-questions.md) + sección D3 de [Pares que se confunden](../aws-ai-practitioner/cheatsheets/confusable-pairs.md).
+- [ ] **Blend360 (tarde, 90 min reales):** presenta el [Simulacro técnico #1](../simulacros/simulacro-tecnico-01.md) con cronómetro y anota cada fallo en Mi progreso.
 
-### Lunes 16 nov: examen AWS AIF-C01
+### Domingo 6 dic · Día 4: Dominio 1 (20 %) + Estadística/ML compartida
 
-Ese día no estudies nada para Blend360. Descansa después del examen.
+- [ ] **AWS + Blend360 (2×1):** [Dominio 1](../aws-ai-practitioner/domains/01-fundamentals-ai-ml/README.md) completo (AI/ML/DL/GenAI/Agéntica, supervisado/no supervisado/RLHF, ciclo ML en SageMaker AI, **ML tradicional vs. FMs en entornos regulados** y matriz FP/FN → Precision vs. Recall vs. F1 vs. AUC-ROC).
+- [ ] **AWS:** responde [Preguntas D1](../aws-ai-practitioner/practice-questions/domain-01-questions.md).
+- [ ] **Blend360:** refuerza con [Estadística y ML](../08-estadistica-y-ml/README.md) (pruebas A/B, p-valor, sobreajuste) + corrige tus errores del simulacro técnico del sábado.
 
----
+### Lunes 7 dic · Día 5: Dominio 5 (14 %) — Seguridad, costos y gobernanza (donde más puntos se pierden)
 
-## FASE 2: Blend360 a fondo
+- [ ] **AWS:** [Dominio 5](../aws-ai-practitioner/domains/05-security-compliance-governance/README.md) completo: responsabilidad compartida, Scoping Matrix, IAM, **VPC PrivateLink**, KMS, **Macie** (PII en S3), **CloudTrail vs. Bedrock Model Invocation Logging**, costos (**On-Demand vs. Batch -50 % vs. Provisioned Throughput**) y detección de alucinaciones / *grounding*.
+- [ ] **AWS:** responde [Preguntas D5](../aws-ai-practitioner/practice-questions/domain-05-questions.md).
+- [ ] **Blend360:** repasa [Fundamentos AWS](../06-aws/README.md) + 2 ejercicios difíciles de SQL (`LEFT JOIN`, `HAVING`, `LAG/LEAD`).
 
-### Semana 4 · 17 – 22 nov: SQL + Python base
+### Martes 8 dic · Día 6: Dominio 4 (14 %) + Dominio 2 (24 %) + Matriz de 40 escenarios
 
-- [ ] 17 nov: descanso activo (solo flashcards y 1 serie de razonamiento).
-- [ ] SQL: ejercicios 22–35 (CASE y ventanas) + repetir los que fallaste.
-- [ ] Python: [03-python/README.md](../03-python/README.md) completo + quiz "¿qué imprime?".
-- [ ] Python: [ejercicios.py](../03-python/ejercicios.py) 1–13 (`python3 test_ejercicios.py`).
-- [ ] *Opcional:* 5 problemas de [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/).
-- [ ] Inglés: [vocabulario](../english/vocabulario-tecnico.md) de SQL y Python.
+- [ ] **AWS:** [Dominio 4](../aws-ai-practitioner/domains/04-responsible-ai/README.md) (**SageMaker Clarify** vs. **Model Monitor** vs. **Model Cards** vs. **A2I** vs. **Bedrock Guardrails**) + [Preguntas D4](../aws-ai-practitioner/practice-questions/domain-04-questions.md).
+- [ ] **AWS:** repaso ágil del [Dominio 2](../aws-ai-practitioner/domains/02-fundamentals-generative-ai/README.md) (tokens, temperatura/Top-P/Top-K) + [Preguntas D2](../aws-ai-practitioner/practice-questions/domain-02-questions.md).
+- [ ] **AWS:** resuelve sin mirar los 40 casos de la [Matriz de decisión](../aws-ai-practitioner/cheatsheets/exam-decision-matrix.md).
+- [ ] **Blend360:** 20 min de razonamiento abstracto cronometrado.
 
-### Semana 5 · 23 – 29 nov: Python avanzado + algoritmos
+### Miércoles 9 dic · Día 7: Simulacro AIF-C01 #01 + Corrección profunda
 
-- [ ] Python: ejercicios 14–25 + [pandas.md](../03-python/pandas.md) + ejecutar `pandas_practica.py`.
-- [ ] Algoritmos: [04-algoritmos-y-estructuras/README.md](../04-algoritmos-y-estructuras/README.md) completo (Big O, estructuras, ordenamientos, trazado de pseudocódigo).
-- [ ] Algoritmos: [problemas.py](../04-algoritmos-y-estructuras/problemas.py) (los 11 primeros).
-- [ ] Inglés: escribe y memoriza tu **presentación personal** ([entrevista-y-frases.md](../english/entrevista-y-frases.md)).
-- [ ] Razonamiento: simulador, 1 simulacro completo de 30 min.
+- [ ] **AWS (90 min estrictos):** presenta el **[Simulacro 01 (65 preguntas)](../aws-ai-practitioner/practice-questions/mock-exam-01.md)** o en el [Simulador AIF-C01](../aws-ai-practitioner/simulator/README.md) (meta: **≥ 85 %**).
+- [ ] **AWS:** clasifica cada error y repasa [Pares que se confunden](../aws-ai-practitioner/cheatsheets/confusable-pairs.md) completo.
+- [ ] **Blend360:** 2 problemas de Python/pandas ([pandas.md](../03-python/pandas.md)) + 15 min de vocabulario en inglés.
 
-### Semana 6 · 30 nov – 6 dic: algoritmos + BD + resolución de problemas + estadística/ML
+### Jueves 10 dic · Día 8: Simulacro AIF-C01 #02 (Escenarios difíciles) + Reserva confirmada
 
-- [ ] Algoritmos: problemas intermedios (los 9 restantes).
-- [ ] [05-bases-de-datos](../05-bases-de-datos/README.md) completo.
-- [ ] [07-resolucion-de-problemas](../07-resolucion-de-problemas/README.md) completo (incluye lógica, estadística y casos).
-- [ ] [08-estadistica-y-ml](../08-estadistica-y-ml/README.md): secciones 2–6 y 9 + las filas de prioridad 1 de la ruta con tus apuntes de Drive + [25 preguntas](../08-estadistica-y-ml/preguntas.md). Si te asignan a la ruta de Data Science, dale prioridad.
-- [ ] **Sábado 5 dic:** [simulacro técnico #1](../simulacros/simulacro-tecnico-01.md) (90 min, condiciones reales).
-- [ ] Domingo 6 dic: analiza los errores del simulacro y repasa esos temas.
-- [ ] Inglés: [ejercicios-ingles.md](../english/ejercicios-ingles.md) + grábate respondiendo 3 preguntas de entrevista.
+- [ ] **AWS (90 min estrictos):** presenta el **[Simulacro 02 de escenarios](../aws-ai-practitioner/practice-questions/mock-exam-02.md)** (meta: **≥ 80–85 %** y ningún dominio < 70 %).
+- [ ] **AWS:** haz 2 rondas cortas en modo **"Refuerzo de dominios débiles"** en el [Simulador AIF-C01](../aws-ai-practitioner/simulator/README.md).
+- [ ] **Logística:** confirma tu cita del examen AWS (idealmente para el **sábado 12 o domingo 13 de diciembre**) y actualiza la fecha en el contador de la portada.
 
-### Semana 7 · 7 – 13 dic: simulacros y puntos débiles
+### Viernes 11 dic · Día 9: Repaso final 48 h AIF-C01 (mente fresca)
 
-- [ ] 3 simulacros técnicos en el [simulador](../simulator/README.md) (40 preguntas, 50 min) en días alternos.
-- [ ] 3 simulacros de razonamiento abstracto de 30 min en el simulador + el [test de Mensa Noruega](https://test.mensa.no/).
-- [ ] Repite **sin mirar** los ejercicios SQL 16, 21, 26, 28, 32, 34 y 35.
-- [ ] Problemas de código cronometrados: 2 de SQL (12 min c/u) + 2 de Python (15 min c/u) por día. Usa [HackerRank](https://www.hackerrank.com/) o [Coderbyte](https://coderbyte.com/) para acostumbrarte a una plataforma de evaluación.
-- [ ] Inglés: practica en voz alta las respuestas de entrevista.
+- [ ] **AWS:** sigue el [Repaso final 48 h de AIF-C01](../aws-ai-practitioner/cheatsheets/final-review-48h.md) + [Glosario ES–EN](../aws-ai-practitioner/cheatsheets/glossary.md). Cero temas nuevos.
+- [ ] **Blend360 (ligero):** solo 15 min de flashcards y descansar 8 horas.
 
-### Semana 8 · 14 – 15 dic: cierre
+### Sábado 12 dic · Día 10: EXAMEN AWS CERTIFIED AI PRACTITIONER (AIF-C01)
 
-- [ ] Último simulacro completo: razonamiento (30 min) + técnico (90 min) **seguidos**, como el día real.
-- [ ] Repaso de errores. Lee los 4 [cheatsheets](../cheatsheets/README.md).
+- [ ] Aplica el protocolo del [Playbook](../aws-ai-practitioner/guides/exam-playbook.md): lee la última frase primero, detecta calificadores (*MOST cost-effective*, *LEAST overhead*), marca dudosas y revisa al final.
+- [ ] Tarde libre para recargar energía antes de los 5 días finales de Blend360.
 
 ---
 
-## FASE 3: repaso final + examen
+## SPRINT B · Inmersión Total Blend360 All Star (13 – 15 dic)
 
-- **16 – 17 dic:** sigue el [repaso final de 48 h](../cheatsheets/repaso-final-48h.md). Nada nuevo.
-- **Viernes 18 dic: examen Blend360.** ¡A ganar!
+Con AWS superado, dedicas el 100 % de tu energía a velocidad de código, precisión analítica y razonamiento.
+
+### Domingo 13 dic · Día 11: Dominio total de SQL + Datos y AWS Analytics
+
+- [ ] **SQL bajo presión (60 min):** completa el **Reto SQL de 5 consultas** en el [Simulador Blend360](../simulator/README.md) (meta: 5/5).
+- [ ] **SQL:** repite **sin mirar** los ejercicios clave `16, 21, 26, 28, 32, 34 y 35` de [02-sql/ejercicios.md](../02-sql/ejercicios.md).
+- [ ] **BD + AWS Data:** repasa [Bases de datos](../05-bases-de-datos/README.md) (3NF, ACID, índices, OLTP/OLAP, esquema estrella) + [Análisis de datos en AWS](../06-aws/analisis-de-datos.md) + [30 preguntas AWS](../06-aws/preguntas.md).
+- [ ] **Razonamiento:** 1 simulacro completo de 30 min en el simulador (meta ≥ 24/30).
+
+### Lunes 14 dic · Día 12: Python, Algoritmos, Estadística/ML e Inglés de Entrevista
+
+- [ ] **Python + Algoritmos:** completa/repasa los ejercicios pendientes en el laboratorio del [simulador](../simulator/README.md) + [Algoritmos y Big O](../04-algoritmos-y-estructuras/README.md).
+- [ ] **Casos + Estadística/ML:** repasa [Resolución de problemas (UMPIRE)](../07-resolucion-de-problemas/README.md) y responde las [25 preguntas de Estadística y ML](../08-estadistica-y-ml/preguntas.md).
+- [ ] **Inglés y Entrevista:** practica en voz alta tu presentación personal y 3 historias STAR de [entrevista-y-frases.md](../english/entrevista-y-frases.md) + [ejercicios de inglés](../english/ejercicios-ingles.md).
+
+### Martes 15 dic · Día 13: Ensayo General Real (30 + 90 min seguidos)
+
+- [ ] **Ensayo general sin interrupciones (120 min):** en el [Simulador Blend360](../simulator/README.md), presenta **Evaluación completa** (30 min razonamiento + 90 min técnico en inglés seguidos, sin celular).
+- [ ] **Post-mortem:** registra tu puntaje en Mi progreso, documenta cada error en el cuaderno de errores y repasa únicamente los puntos fallados.
 
 ---
 
-## Seguimiento semanal
+## SPRINT C · Recta final 48 h y Examen Blend360 (16 – 18 dic)
 
-Copia esta tabla en tu cuaderno o edítala aquí cada domingo:
+- [ ] **Miércoles 16 dic:** sigue el bloque de 48 h de [repaso-final-48h.md](../cheatsheets/repaso-final-48h.md): lee los 5 [cheatsheets](../cheatsheets/README.md) y tu cuaderno de errores.
+- [ ] **Jueves 17 dic:** máximo 2 horas suaves (flashcards + presentación en inglés), verifica cámara/micrófono/internet y duerme 8 horas.
+- [ ] **Viernes 18 dic · EXAMEN BLEND360 ALL STAR:** papel borrador con alfabeto `A1..Z26` y orden SQL (`FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`), control estricto de 60 s por pregunta en razonamiento y entregas limpias en código. **¡A coronar los dos exámenes!**
 
-| Semana | SQL (de 35) | Python (de 25) | Algoritmos (de 20) | Razonamiento (simulacro) | Técnico (simulacro) | Horas estudiadas |
-|---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
-| 6 | | | | | | |
-| 7 | | | | | | |
-| 8 | | | | | | |
+---
 
-**Meta para el 15 de diciembre:** SQL ≥ 30/35 sin mirar · Python 25/25 · Algoritmos ≥ 17/20 · razonamiento ≥ 24/30 en 30 min · técnico ≥ 34/40.
+## Metas de control antes de cada examen
+
+| Examen / Bloque | Meta mínima segura | Cómo verificarla |
+|---|---|---|
+| **AWS AIF-C01 (antes de reservar/presentar)** | ≥ 85 % en Simulacro 01, ≥ 80 % en Simulacro 02 y 40/40 en Matriz de decisión | [Simulador AIF-C01](../aws-ai-practitioner/simulator/README.md) |
+| **Blend360 · SQL** | ≥ 30/35 ejercicios sin mirar + 5/5 en Reto SQL (≤ 12 min/consulta) | [Laboratorio SQL](../simulator/README.md) |
+| **Blend360 · Python y Algoritmos** | 25/25 en Python + ≥ 17/20 en Algoritmos | [Laboratorio Python](../simulator/README.md) |
+| **Blend360 · Razonamiento (30 min)** | ≥ 24/30 consistente | [Simulador Razonamiento](../simulator/README.md) |
+| **Blend360 · Técnico en inglés** | ≥ 34/40 (85 %) | [Simulacro técnico #1](../simulacros/simulacro-tecnico-01.md) + Simulador |
+
+---
+
+<details>
+<summary>Ver referencia histórica: plan original de 8 semanas (26 oct → 18 dic)</summary>
+
+Si quieres revisar qué cubría cada semana de la ruta larga original:
+
+- **Semanas 1–3 (26 oct – 16 nov):** primera vuelta completa a los 5 dominios de AIF-C01, fundamentos de nube en `06-aws`, SQL 1–21 y razonamiento A–F.
+- **Semana 4 (17 – 22 nov):** SQL 22–35 (CASE y funciones de ventana) + teoría Python + `ejercicios.py` 1–13.
+- **Semana 5 (23 – 29 nov):** Python 14–25 + `pandas.md` + teoría de algoritmos y primeros 11 problemas + presentación personal en inglés.
+- **Semana 6 (30 nov – 6 dic):** 9 problemas intermedios de algoritmos + `05-bases-de-datos` + `07-resolucion-de-problemas` + `08-estadistica-y-ml`.
+- **Semanas 7–8 (7 – 18 dic):** integradas y potenciadas arriba en los **Sprints A, B y C**.
+
+</details>

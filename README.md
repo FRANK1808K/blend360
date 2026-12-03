@@ -4,7 +4,7 @@
 
 [![Checks](https://github.com/FRANK1808K/blend360/actions/workflows/checks.yml/badge.svg)](https://github.com/FRANK1808K/blend360/actions/workflows/checks.yml)
 ![Examen](https://img.shields.io/badge/examen-18%20dic%202026-043058)
-![AWS AIF-C01](https://img.shields.io/badge/AWS%20AIF--C01-16%20nov%202026-FF9900?logo=amazonwebservices&logoColor=white)
+![AWS AIF-C01](https://img.shields.io/badge/AWS%20AIF--C01-dic%202026%20%28antes%20del%2018%29-FF9900?logo=amazonwebservices&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/idiomas-Espa%C3%B1ol%20%7C%20English-0b6e86)
 
 Repositorio de estudio para la prueba del **programa All Star (semillero) de Blend360 en Colombia**:
@@ -26,7 +26,7 @@ Cada documento existe **en español y en inglés**. Los ejercicios y simulacros 
 
 | Tu situación | Empieza aquí |
 |---|---|
-| **Quiero saber qué estudiar cada día** | [Plan de estudio 26 oct → 18 dic](guides/plan-de-estudio.md) (incluye el AWS AIF-C01 del 16 de nov) |
+| **Quiero ganar ambos exámenes (AWS + Blend360)** | [Estrategia maestra del doble examen](guides/estrategia-doble-examen.md) · [Sprint final 3 → 18 dic](guides/plan-de-estudio.md) |
 | **Quiero saber cómo evalúa Blend360** | [Qué evalúa Blend360](guides/que-evalua-blend360.md): proceso reportado por candidatos, relación con AWS, preguntas para el reclutador |
 | **Quiero medir mi nivel ya** | [Simulador interactivo](simulator/README.md) · [Simulacro técnico](simulacros/simulacro-tecnico-01.md) · [Simulacro de razonamiento](simulacros/simulacro-razonamiento-01.md) |
 | **Quiero practicar escribiendo código** | [Laboratorio del simulador](simulator/README.md#laboratorio-de-código): escribes SQL o Python en el navegador (también en el celular) y se corrige al instante |
@@ -137,8 +137,8 @@ La CI ([`checks.yml`](.github/workflows/checks.yml)) verifica en cada cambio que
 
 | Fecha | Evento |
 |---|---|
-| 26 oct 2026 | Inicio del plan |
-| **16 nov 2026** | AWS Certified AI Practitioner (AIF-C01) |
-| 17 nov 2026 | Inicio de la fase Blend360 a fondo |
-| 16–17 dic 2026 | Repaso final |
-| **18 dic 2026** | Prueba Blend360 All Star |
+| 3–11 dic 2026 | Sprint intensivo de reintento AWS AIF-C01 + mantenimiento Blend360 |
+| **11–13 dic 2026** | **Reintento AWS Certified AI Practitioner (AIF-C01)** (meta: sáb 12 dic) |
+| 13–15 dic 2026 | Inmersión total Blend360 All Star + ensayo general (30 + 90 min) |
+| 16–17 dic 2026 | Repaso final de 48 h |
+| **18 dic 2026** | **Prueba Blend360 All Star** |

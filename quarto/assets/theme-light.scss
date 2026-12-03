@@ -47,9 +47,11 @@ $callout-color-caution: #c2333f;
   --b-ok-bg: #e2f4ec;
   --b-bad: #c2333f;
   --b-bad-bg: #fbe9eb;
-  --b-aws: #a65800;
-  --b-aws-soft: #fdf0e1;
-  --b-shadow: 0 1px 2px rgb(13 27 42 / .04), 0 12px 32px -20px rgb(4 48 88 / .28);
-  --b-shadow-hi: 0 2px 4px rgb(13 27 42 / .05), 0 24px 48px -24px rgb(4 48 88 / .42);
+  --b-aws: #b45309;
+  --b-aws-strong: #ea580c;
+  --b-aws-soft: #fff3e0;
+  --b-glow: radial-gradient(900px 420px at 12% -6%, rgb(29 243 244 / .13), transparent 62%), radial-gradient(820px 380px at 88% -8%, rgb(245 158 11 / .09), transparent 60%);
+  --b-shadow: 0 1px 2px rgb(13 27 42 / .04), 0 14px 34px -20px rgb(4 48 88 / .24);
+  --b-shadow-hi: 0 4px 10px rgb(13 27 42 / .05), 0 26px 52px -24px rgb(4 48 88 / .38);
   color-scheme: light;
 }

@@ -13,6 +13,10 @@ toc-title: "On this page"
 There are no accounts or servers: everything stays in this browser on this device. If you switch computer or phone, use [the backup](#backup). Pages you mark as studied count the same in Spanish and English.
 :::
 
+## Exam readiness (both exams)
+
+<div id="b-readiness"></div>
+
 ## Pages studied
 
 <div id="b-progress">Turn on JavaScript to see your progress.</div>

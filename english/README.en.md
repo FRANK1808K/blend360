@@ -41,7 +41,7 @@ The weeks match the [general study plan](../guides/plan-de-estudio.en.md).
 | Week | Dates | English focus |
 |---|---|---|
 | 1 | Oct 26 – Nov 1 | Vocabulary: SQL + question words. Grammar: present simple, *there is/are* |
-| 2 | Nov 2 – 8 | Vocabulary: AWS (**also useful for the AIF-C01 on Nov 16**). Grammar: passive voice (*is stored*, *are returned*) |
+| 2 | Nov 2 – 8 | Vocabulary: AWS (**also useful for the AIF-C01**). Grammar: passive voice (*is stored*, *are returned*) |
 | 3 | Nov 9 – 15 | Vocabulary: AWS/AI (review for the AIF-C01). Reading: long AWS-style questions |
 | 4 | Nov 17 – 22 | Vocabulary: Python + algorithms. Grammar: conditionals (*if… then*), comparatives |
 | 5 | Nov 23 – 29 | Self-introduction (write + memorize + record). Explain code out loud |

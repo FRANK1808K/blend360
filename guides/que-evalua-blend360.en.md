@@ -22,7 +22,7 @@
 | Team | More than 300 AWS-certified experts (according to its page) |
 | Awards | AWS awards at re:Invent 2025 (for example, Sustainability Partner of the Year, LATAM) |
 
-**Takeaway for your study:** master the **AWS data ecosystem** (S3, Glue, Athena, Redshift, **EMR**, Kinesis, **QuickSight**, Lake Formation) and cloud fundamentals. It is all in [06-aws](../06-aws/README.en.md). Your **AWS AI Practitioner** certification (Nov 16) is a plus: mention it in the interview.
+**Takeaway for your study:** master the **AWS data ecosystem** (S3, Glue, Athena, Redshift, **EMR**, Kinesis, **QuickSight**, Lake Formation) and cloud fundamentals. It is all in [06-aws](../06-aws/README.en.md). Your **AWS AI Practitioner** certification (completed before December 18) is a strong plus: mention it in the interview.
 
 ## 3. What candidates report about the process
 

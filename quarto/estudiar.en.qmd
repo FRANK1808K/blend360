@@ -11,9 +11,18 @@ toc-title: "On this page"
 
 Every topic has three pieces: the **theory** (this section), **practice** with solutions and a one-page **review sheet**. Study a module, do its practice without looking and mark the page as studied with the button under its title, so [My progress](progreso.en.qmd) knows where you are.
 
-::: {.callout-tip title="Not sure where to start?"}
-Follow the [study plan](guides/plan-de-estudio.en.qmd): it says what to do each week until December 18. The [home page](index.en.qmd) shows this week's tasks.
+::: {.callout-tip title="How to win both exams before December 18?"}
+Start with the **[Master dual-exam strategy](guides/estrategia-doble-examen.en.qmd)** and follow the day-by-day **[Final sprint (Dec 3 → 18)](guides/plan-de-estudio.en.qmd)**: lock in your **AWS AIF-C01** retake first (recommended target: Dec 12), then go all-in on **Blend360 All Star** (Dec 18).
 :::
+
+## Mission 1 · AWS Certified AI Practitioner (AIF-C01 · before Dec 18)
+
+| Weight | Domain / Block | Study (ES/EN) | Practice & decision tools |
+|---|---|---|---|
+| Cross-domain | **v1.1 Guide additions** (Agentic AI, MCP, AgentCore, Kiro, Strands, Transform, token pricing) | [v1.1 changes (ES)](aws-ai-practitioner/domains/00-exam-guide-v1.1-changes.qmd) · [Overview (EN)](aws-ai-practitioner/index.en.qmd) | [10-day retake sprint (ES)](aws-ai-practitioner/guides/retake-plan.qmd) |
+| **28 %** | **D3 · Applications of Foundation Models** (Bedrock KB, Agents, Guardrails, JumpStart, AI services) | [Domain 3 (ES)](aws-ai-practitioner/domains/03-applications-foundation-models/index.qmd) | [Mock 01 (EN)](aws-ai-practitioner/practice-questions/en/mock-exam-01.qmd) · [40-scenario matrix (ES)](aws-ai-practitioner/cheatsheets/exam-decision-matrix.qmd) |
+| **24 % + 20 %** | **D2 · GenAI (24 %) & D1 · AI/ML Fundamentals (20 %)** | [Domain 2 (ES)](aws-ai-practitioner/domains/02-fundamentals-generative-ai/index.qmd) · [Domain 1 (ES)](aws-ai-practitioner/domains/01-fundamentals-ai-ml/index.qmd) | [Mock 02 Scenarios (EN)](aws-ai-practitioner/practice-questions/en/mock-exam-02.qmd) |
+| **14 % + 14 %** | **D4 · Responsible AI (14 %) & D5 · Security & Governance (14 %)** | [Domain 4 (ES)](aws-ai-practitioner/domains/04-responsible-ai/index.qmd) · [Domain 5 (ES)](aws-ai-practitioner/domains/05-security-compliance-governance/index.qmd) | [Confusable pairs (ES)](aws-ai-practitioner/cheatsheets/confusable-pairs.qmd) · [AIF-C01 Simulator](simulador-aif/index.html) |
 
 ## Part 1 · Abstract reasoning (30 minutes)
 

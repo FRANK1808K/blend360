@@ -11,6 +11,10 @@ subtitle: "Páginas estudiadas, simulacros, cuaderno de errores y simuladores"
 No hay cuentas ni servidores: todo queda en este navegador y en este dispositivo. Si cambias de computador o de celular, usa [la copia de seguridad](#copia-de-seguridad). Las páginas que marcas como estudiadas cuentan igual en español y en inglés.
 :::
 
+## Nivel de preparación (ambos exámenes)
+
+<div id="b-readiness"></div>
+
 ## Páginas estudiadas
 
 <div id="b-progress">Activa JavaScript para ver tu progreso.</div>

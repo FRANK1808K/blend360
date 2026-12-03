@@ -39,7 +39,7 @@ Las semanas coinciden con el [plan de estudio general](../guides/plan-de-estudio
 | Semana | Fechas | Enfoque de inglés |
 |---|---|---|
 | 1 | 26 oct – 1 nov | Vocabulario: SQL + palabras de enunciados. Gramática: presente simple, *there is/are* |
-| 2 | 2 – 8 nov | Vocabulario: AWS (te sirve **también para el AIF-C01 del 16 de nov**). Gramática: pasiva (*is stored*, *are returned*) |
+| 2 | 2 – 8 nov | Vocabulario: AWS (te sirve **también para el AIF-C01**). Gramática: pasiva (*is stored*, *are returned*) |
 | 3 | 9 – 15 nov | Vocabulario: AWS/IA (repaso para el AIF-C01). Lectura: preguntas largas tipo AWS |
 | 4 | 17 – 22 nov | Vocabulario: Python + algoritmos. Gramática: condicionales (*if… then*), comparativos |
 | 5 | 23 – 29 nov | Presentación personal (escribir + memorizar + grabar). Explicar código en voz alta |

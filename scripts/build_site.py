@@ -37,7 +37,7 @@ PROJECT = ROOT / "quarto"
 STAGE = Path(os.environ.get("B360_STAGE") or Path(tempfile.gettempdir()) / "blend360-site")
 REPO_BLOB = "https://github.com/FRANK1808K/blend360/blob/HEAD/"
 REPO_TREE = "https://github.com/FRANK1808K/blend360/tree/HEAD/"
-SKIP_DIRS = {".git", ".github", "node_modules", "_build", "_site", "quarto", ".quarto"}
+SKIP_DIRS = {".git", ".github", ".agents", "node_modules", "_build", "_site", "quarto", ".quarto"}
 # Markdown that is not a study page (it opens on GitHub) / Markdown que no es página de estudio (se abre en GitHub).
 NOT_PAGES = {"README.md", "README.en.md", "aws-ai-practitioner/CONTRIBUTING.md", "aws-ai-practitioner/labs/template.md"}
 NOT_PAGES_DIRS = ("aws-ai-practitioner/labs/lab-01-rag-bedrock-knowledge-bases/sample-data/",)
@@ -53,7 +53,8 @@ NAV = [
     {"id": "estudiar", "lang": "es", "title": "Estudiar", "contents": [
         ("estudiar.qmd", "Mapa de estudio"),
         ("Empieza aquí", [
-            ("guides/plan-de-estudio.md", "Plan de estudio (26 oct → 18 dic)"),
+            ("guides/estrategia-doble-examen.md", "Estrategia maestra: ganar ambos exámenes"),
+            ("guides/plan-de-estudio.md", "Plan sprint (3 → 18 dic) y ruta completa"),
             ("guides/que-evalua-blend360.md", "Qué evalúa Blend360"),
         ]),
         ("Parte 1 · Razonamiento (30 min)", [
@@ -160,7 +161,8 @@ NAV = [
     {"id": "study-en", "lang": "en", "title": "Study", "contents": [
         ("estudiar.en.qmd", "Study map"),
         ("Start here", [
-            ("guides/plan-de-estudio.en.md", "Study plan (Oct 26 → Dec 18)"),
+            ("guides/estrategia-doble-examen.en.md", "Master strategy: win both exams"),
+            ("guides/plan-de-estudio.en.md", "Sprint plan (Dec 3 → 18) & full roadmap"),
             ("guides/que-evalua-blend360.en.md", "What Blend360 evaluates"),
         ]),
         ("Part 1 · Reasoning (30 min)", [

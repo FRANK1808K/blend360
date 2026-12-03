@@ -17,9 +17,9 @@ Technical, modular documentation to prepare for the **AWS Certified AI Practitio
 
 | Your situation | Start here |
 |---|---|
-| **Already took the exam and did not pass** | [4-week retake plan](guides/retake-plan.md) (domain-by-domain diagnosis, schedule, and re-booking criteria) |
+| **Already took the exam and did not pass** | [10-day December retake sprint](guides/retake-plan.md) (domain diagnosis, scenario traps, and readiness checklist) |
 | **Studied with materials older than May 2026** | [v1.1 Guide changes](domains/00-exam-guide-v1.1-changes.md): Agentic AI, MCP, AgentCore, Kiro, Strands, tokens, grounding |
-| **Starting from scratch** | [Blend360 Phase 1 study plan](../guides/plan-de-estudio.en.md#phase-1-aws-aif-c01--blend360-base) |
+| **Starting from scratch** | [Blend360 Sprint A study plan](../guides/plan-de-estudio.en.md#sprint-a--ace-the-aws-aif-c01-retake-while-keeping-blend360-sharp-dec-3--12) |
 | **Looking for courses, videos, books & mock tests** | [Resource center](resources/README.md) |
 | **Want to test your current score** | [Interactive simulator](simulator/README.md) · [Mock Exam 01](practice-questions/mock-exam-01.md) ([EN](practice-questions/en/mock-exam-01.md)) · [Mock Exam 02](practice-questions/mock-exam-02.md) ([EN](practice-questions/en/mock-exam-02.md)) |
 | **Confusing similar services** | [Confusable pairs](cheatsheets/confusable-pairs.md) (Clarify vs. Model Monitor, CloudTrail vs. invocation logging, Bedrock vs. JumpStart…) |
