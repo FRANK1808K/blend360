@@ -12,7 +12,7 @@ A study repository for the entrance exam of **Blend360's All Star program (talen
 | Part | Duration | Topics |
 |---|---|---|
 | **Abstract reasoning** | 30 min | Figure sequences, matrices, dominoes, number and letter series |
-| **Technical test** (in English) | 90 min | SQL · Python · what AWS is and data analytics on AWS · basic algorithms · databases · data structures · problem solving |
+| **Technical test** (in Spanish since Dec 2026) | 90 min | SQL · Python · what AWS is and data analytics on AWS · basic algorithms · databases · data structures · problem solving |
 
 Every document exists in **English and Spanish**. The exercises and mock exams are **in English**, like the real test, with a **Spanish translation hidden below each question** for when you get stuck. There is also a technical English module for A2-level speakers. All code solutions are **automatically verified**.
 

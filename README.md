@@ -12,7 +12,7 @@ Repositorio de estudio para la prueba del **programa All Star (semillero) de Ble
 | Parte | Duración | Temas |
 |---|---|---|
 | **Razonamiento abstracto** | 30 min | Series de figuras, matrices, dominós, series numéricas y de letras |
-| **Prueba técnica** (en inglés) | 90 min | SQL · Python · qué es AWS y análisis de datos en AWS · algoritmos básicos · bases de datos · estructuras de datos · resolución de problemas |
+| **Prueba técnica** (en español desde dic. 2026) | 90 min | SQL · Python · qué es AWS y análisis de datos en AWS · algoritmos básicos · bases de datos · estructuras de datos · resolución de problemas |
 
 Cada documento existe **en español y en inglés**. Los ejercicios y simulacros vienen **en inglés**, como en la prueba real, con la **traducción al español escondida debajo de cada pregunta** para cuando te bloquees. Además hay un módulo de inglés técnico para nivel A2. Las soluciones de código están **verificadas automáticamente**.
 

@@ -14,7 +14,7 @@ Simulador en el navegador para las dos partes de la prueba, con un **laboratorio
 | **Reto SQL** | 5 | 60:00 | 5 consultas de nivel intermedio a reto, sin ver soluciones (como la prueba reportada en Glassdoor) |
 | **Laboratorio Python** | 45 | Meta por ejercicio | 25 ejercicios de Python + 20 de algoritmos, con pruebas automáticas |
 
-**Pensado para aprender inglés:** arriba eliges el **idioma de las preguntas**. En **inglés** (como el examen real) cada pregunta tiene el botón **"Ver traducción"**; en **español** (para aprender un tema) tiene **"Ver en inglés"** con el original. El idioma de la interfaz (ES/EN) se elige aparte.
+**Idioma de las preguntas:** arriba lo eliges. Por defecto vienen en **español**, como la prueba técnica real desde diciembre de 2026, con el botón **"Ver en inglés"** para ver el original; en **inglés**, cada pregunta tiene el botón **"Ver traducción"**. El idioma de la interfaz (ES/EN) se elige aparte.
 
 **Diseño:** interfaz de plataforma de evaluación con los colores de Blend (azul marino, cian y aguamarina): cabecera con cronómetro, navegador de preguntas, marcas para revisar y confirmación antes de entregar cada sección. Modo **claro** u **oscuro** con el botón de la luna o el sol (se recuerda en tu navegador), letra **Urbanist** con títulos en **Archivo** y transiciones suaves al cambiar de pantalla y al responder. Si tu sistema pide reducir el movimiento, las animaciones se desactivan.
 

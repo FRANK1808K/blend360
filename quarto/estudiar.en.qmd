@@ -36,7 +36,7 @@ It is trained with **daily timed practice**, not by studying theory: 15–20 min
 |---|---|---|
 | [Abstract reasoning](01-razonamiento-abstracto/index.en.qmd): question types, the **FORMA-CPR** checklist, strategy for the 30 minutes | [50 exercises](01-razonamiento-abstracto/ejercicios.en.qmd) + unlimited figures in the [simulator](simulador/index.html) | [Reasoning #1](simulacros/simulacro-razonamiento-01.en.qmd) (30 questions, 30 min) |
 
-## Part 2 · Technical test (90 minutes, in English)
+## Part 2 · Technical test (90 minutes, in Spanish)
 
 Sorted by **priority** according to what candidates report ([research](guides/que-evalua-blend360.en.qmd)): SQL weighs the most and is asked against the clock. Hours are a guide.
 
@@ -54,9 +54,9 @@ Sorted by **priority** according to what candidates report ([research](guides/qu
 They live in `.py` files with an automatic grader. Do them in the **[simulator's code lab](simulador/index.html)** (in the browser, also on your phone) or on your computer with `python3 test_ejercicios.py` and `python3 test_problemas.py` (see the [Python](03-python/index.en.qmd) and [algorithms](04-algoritmos-y-estructuras/index.en.qmd) guides).
 :::
 
-## Technical English (every day)
+## Technical English (optional)
 
-The technical test is in English. With 30–40 minutes a day you go from A2 to understanding any question.
+Since December 2026 the technical test is **in Spanish**, so this block is no longer a priority. It helps for the interview and for recognizing technical terms, which stay in English in the code.
 
 | Order | Page | What for |
 |---|---|---|

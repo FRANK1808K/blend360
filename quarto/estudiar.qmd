@@ -36,7 +36,7 @@ Se entrena con **práctica diaria con reloj**, no estudiando teoría: 15–20 mi
 |---|---|---|
 | [Razonamiento abstracto](01-razonamiento-abstracto/index.qmd): tipos de pregunta, checklist **FORMA-CPR**, estrategia para los 30 minutos | [50 ejercicios](01-razonamiento-abstracto/ejercicios.qmd) + figuras ilimitadas en el [simulador](simulador/index.html) | [Razonamiento #1](simulacros/simulacro-razonamiento-01.qmd) (30 preguntas, 30 min) |
 
-## Parte 2 · Prueba técnica (90 minutos, en inglés)
+## Parte 2 · Prueba técnica (90 minutos, en español)
 
 Ordenados por **prioridad** según lo que reportan los candidatos ([investigación](guides/que-evalua-blend360.qmd)): el SQL es lo que más pesa y lo piden contra el reloj. Las horas son orientativas.
 
@@ -54,9 +54,9 @@ Ordenados por **prioridad** según lo que reportan los candidatos ([investigaci�
 Están en archivos `.py` con corrector automático. Hay dos formas de hacerlos: en el **[laboratorio del simulador](simulador/index.html)** (en el navegador, también en el celular) o en tu computador con `python3 test_ejercicios.py` y `python3 test_problemas.py` (ver la guía de [Python](03-python/index.qmd) y la de [algoritmos](04-algoritmos-y-estructuras/index.qmd)).
 :::
 
-## Inglés técnico (todos los días)
+## Inglés técnico (opcional)
 
-La prueba técnica es en inglés. Con 30–40 minutos diarios pasas de A2 a entender cualquier enunciado.
+Desde diciembre de 2026 la prueba técnica es **en español**, así que este bloque ya no es prioritario. Sirve para la entrevista y para reconocer los términos técnicos, que siguen en inglés en el código.
 
 | Orden | Página | Para qué |
 |---|---|---|

@@ -14,7 +14,7 @@ A browser simulator for both parts of the test, with a **code lab for writing co
 | **SQL challenge** | 5 | 60:00 | 5 intermediate-to-challenge queries with no solutions (like the test reported on Glassdoor) |
 | **Python lab** | 45 | Target per exercise | 25 Python exercises + 20 algorithm problems, with automated tests |
 
-**Made for learning English:** at the top you choose the **question language**. In **English** (like the real exam) every question has a **"Show Spanish translation"** button; in **Spanish** (to learn a topic) it has **"Show English"** with the original. The interface language (ES/EN) is chosen separately.
+**Question language:** you choose it at the top. By default the questions are in **Spanish**, like the real technical test since December 2026, with a **"Show English"** button for the original; in **English**, every question has a **"Show Spanish translation"** button. The interface language (ES/EN) is chosen separately.
 
 **Design:** an assessment-platform interface in Blend's colours (navy, cyan and aqua): a header with the timer, a question navigator, flags for review and a confirmation before submitting each section. **Light** or **dark** mode with the moon or sun button (remembered in your browser), the **Urbanist** font with **Archivo** headings and smooth transitions between screens and when you answer. If your system asks for reduced motion, the animations are turned off.
 

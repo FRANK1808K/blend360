@@ -13,7 +13,7 @@
 | Part | Length | What is in it | Where the points are |
 |---|---|---|---|
 | **Abstract reasoning** | 30 min | Figure series, 3×3 matrices, dominoes, cubes | Knowing the 8 rules that keep coming back (FORMA-CPR) and spending no more than 60 s per figure |
-| **Technical test** (in English) | 90 min | SQL · Python · AWS and data · algorithms · databases · problem solving | **SQL weighs the most** (candidates report ~5 queries, ~12 min each). Then Python with lists and dictionaries, and the multiple-choice theory questions |
+| **Technical test** (in Spanish) | 90 min | SQL · Python · AWS and data · algorithms · databases · problem solving | **SQL weighs the most** (candidates report ~5 queries, ~12 min each). Then Python with lists and dictionaries, and the multiple-choice theory questions |
 
 ## What TestGorilla is like (and what changes)
 
@@ -25,18 +25,19 @@ The test is taken on **[TestGorilla](https://www.testgorilla.com/)**. This is wh
 | The assessment is made of **several short tests** (most are **10 min**; coding tests are 10 to 30 min), each with its own **timer**, which cannot be paused. | Watch the timer of **each** test, not the total. |
 | You can **take breaks between tests** when the platform offers it, never inside a test. | Between tests: water, breathe for 1 minute, keep going. |
 | Many tests start with **practice questions that do not count**. | Use them to learn the buttons and the editor without stress. |
-| **Camera:** it takes periodic snapshots. If you leave the tab or move the mouse outside the page, the question is hidden and **the timer keeps running**. | **Do not open a translator** or another tab: it is recorded and you lose time. Practice reading in English without translating. Close everything else before you start. |
+| **Camera:** it takes periodic snapshots. If you leave the tab or move the mouse outside the page, the question is hidden and **the timer keeps running**. | **Do not open another tab** (no search engine, no notes): it is recorded and you lose time. Close everything else before you start. |
 | TestGorilla's **abstract reasoning** test has **50 figures in 10 minutes** (~12 s each) and is scored **against other candidates**: getting 25 of 50 right can put you above 85 % of candidates. | Speed: use the **15-second elimination** (isolate one element, eliminate options). Do not panic if you do not finish: almost nobody does. Blend360 may combine it with other cognitive tests to add up to 30 min. |
 | TestGorilla's **SQL coding** tests use **SQLite** (the same engine as the simulator's lab). They are graded with **hidden test cases** that include edge cases. | Practice in the lab with confidence: the syntax is the same. Check NULL, ties and "including zero". Use **exactly** the columns, names and order the question asks for: TestGorilla's checker is not as flexible as the simulator's. |
 | In the **Python coding** tests you see **some** test cases; when you submit, it is graded on **other, hidden** ones (exceptions and edge cases). | Passing the visible cases is not enough: test an empty list, one element, negatives and ties yourself before submitting. |
 
-> **Ask the recruiter** (if you still can): which TestGorilla tests the assessment includes, whether **scratch paper** or a calculator is allowed, and whether the order is fixed: *"Could you tell me which TestGorilla tests the assessment includes, and whether scratch paper is allowed?"*
+> **Ask the recruiter** (if you still can): which TestGorilla tests the assessment includes, whether **scratch paper** or a calculator is allowed, and whether the order is fixed: *"¿Me podrían decir qué pruebas de TestGorilla incluye la evaluación y si se permite usar papel de borrador?"* (in Spanish: which TestGorilla tests the assessment includes and whether scratch paper is allowed)
 
 ## What you will NOT study (and that is fine)
 
 So you do not waste time or worry, **skip this**:
 
 - All the **AWS AI Practitioner (AIF-C01)** material: it is a different exam.
+- The **English** module: the technical test is in Spanish.
 - The 15-day plan and the 8-week plan.
 - The long statistics notebooks, pandas in depth, and classes (OOP).
 - The advanced graph problems (`count_islands`, `shortest_path`) and dynamic programming.
@@ -47,9 +48,9 @@ So you do not waste time or worry, **skip this**:
 ## Before you start (today, 15 minutes)
 
 - [ ] ★ Find the **invitation email** and write down: the **exact time** (watch the time zone), the **TestGorilla tests** it includes (the email sometimes lists them), whether there is a **camera** and whether you may use **paper**.
-- [ ] If you do not know which SQL engine the test uses, or whether it is multiple choice or coding, ask the recruiter. There is a ready-made message in English in [What Blend360 assesses](que-evalua-blend360.en.md).
-- [ ] Open the [Simulator and code lab](../simulator/README.en.md) and on the home screen choose **questions in English**: the real exam is in English, so get used to it.
-- [ ] **Rule for all your mocks:** like on TestGorilla, **do not use the "Previous" button or go back to flagged questions**, and do not open the translation. Train the way you will play.
+- [ ] If you do not know which SQL engine the test uses, or whether it is multiple choice or coding, ask the recruiter. The suggested questions are in [What Blend360 assesses](que-evalua-blend360.en.md).
+- [ ] Open the [Simulator and code lab](../simulator/README.en.md) and on the home screen choose **questions in Spanish**: the technical test is in Spanish.
+- [ ] **Rule for all your mocks:** like on TestGorilla, **do not use the "Previous" button or go back to flagged questions**. Train the way you will play.
 
 ---
 
@@ -64,7 +65,7 @@ So you do not waste time or worry, **skip this**:
 | Afternoon | SQL with JOIN | 1 h 30 min |
 | Afternoon | First reasoning mock | 45 min |
 | Afternoon | SQL: subqueries, CTEs and CASE | 1 h 30 min |
-| Evening | English for reading questions | 30 min |
+| Evening | Reading questions without falling into traps | 30 min |
 
 - [ ] ★ **Reasoning (45 min):** in the [reasoning README](../01-razonamiento-abstracto/README.en.md), read parts **2** (question types), **3** (the **FORMA-CPR** checklist, rotations, matrices, dominoes and cubes) and **4** (30-minute strategy and 15-second elimination). Then do 10 figures in the simulator's **Practice by topic**, with no timer.
 - [ ] ★ **SQL basics (15 min):** read the [SQL cheat sheet](../cheatsheets/sql.en.md). Above all, learn the **order of execution**: `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`.
@@ -72,7 +73,7 @@ So you do not waste time or worry, **skip this**:
 - [ ] ★ **SQL 11–16, JOIN (1 h 30 min):** `INNER JOIN`, customers without orders (`LEFT JOIN … WHERE b.id IS NULL`), self join and number 16 (spend per customer, including zero). **Numbers 12 and 16 come up a lot in tests.**
 - [ ] ★ **Reasoning mock (45 min):** in the simulator, the **Abstract reasoning** mock (30 questions · 30 min) with the timer. Then review **only the ones you got wrong** and find which FORMA-CPR rule you missed.
 - [ ] **SQL 17–24 (1 h 30 min):** greater than the average, correlated subquery, second highest salary, CTEs, `CASE WHEN` and conditional aggregation.
-- [ ] ★ **English (30 min):** read [How to read questions](../english/como-leer-preguntas.en.md), parts **1** and **2**. Memorize: **NOT, EXCEPT, LEAST, at least, at most, each/per, both… and, distinct, return, output, ties**.
+- [ ] ★ **Questions and terms (30 min):** read the last two tables of the **cheat sheet** (at the end of this page): the words that change the answer (NO, EXCEPTO, al menos, más de, cada, ambos, incluido el cero…) and the technical terms in Spanish (for example, *exactitud* vs. *precisión*).
 - [ ] Before bed, say out loud (Spanish is fine) what each SQL clause does. Sleep 7–8 hours: memory is consolidated while you sleep.
 
 ---
@@ -115,7 +116,7 @@ So you do not waste time or worry, **skip this**:
 - [ ] ★ **AWS (1 h 15 min):** read the [AWS and databases cheat sheet](../cheatsheets/aws-y-bases-de-datos.en.md) (the "need → service" table is what gets asked most) and part **4** (quick decision table) of [Data analytics on AWS](../06-aws/analisis-de-datos.en.md). Then answer the [30 AWS questions](../06-aws/preguntas.en.md).
 - [ ] ★ **Databases (45 min):** in the same cheat sheet, the databases block: keys, **1NF/2NF/3NF**, **ACID**, indexes, **OLTP vs. OLAP**, star schema, ETL vs. ELT, SQL vs. NoSQL.
 - [ ] **Statistics and ML (45 min):** read the [statistics and ML cheat sheet](../cheatsheets/estadistica-ml.en.md) and answer the [statistics and ML questions](../08-estadistica-y-ml/preguntas.en.md). The minimum: mean vs. median, p-value, A/B test, overfitting, precision vs. recall.
-- [ ] ★ **Dress rehearsal (2 h):** in the simulator, the **Full assessment**: reasoning (30 min) → technical multiple choice (50 min) → SQL queries (40 min), back to back. Phone away, questions in English and scratch paper, like the real day.
+- [ ] ★ **Dress rehearsal (2 h):** in the simulator, the **Full assessment**: reasoning (30 min) → technical multiple choice (50 min) → SQL queries (40 min), back to back. Phone away, questions in Spanish and scratch paper, like the real day.
 - [ ] ★ **Review (45 min):** for each mistake, write **one short rule** ("`LEFT JOIN` + filter in the `WHERE` = `INNER`"). That list is the only thing you will reread tomorrow.
 - [ ] ★ **Logistics (30 min):** laptop charged, charger, internet, camera and microphone tested; ID; water; paper and pencil if allowed; alarm set. Turn off automatic updates.
 - [ ] Read the **cheat sheet** below once and **sleep 8 hours**. No studying late at night: sleep is worth more than one extra hour.
@@ -129,9 +130,9 @@ So you do not waste time or worry, **skip this**:
 - [ ] On scratch paper write: the alphabet with numbers **A1 B2 C3 … Z26**, the SQL order `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY` and the letters **FORMA-CPR**.
 - [ ] **Reasoning:** look at the options first (they tell you what changes), isolate one element and eliminate. If you do not see the rule within a few seconds → **answer your best option and move on**: there is no going back. If it is the 50-figures-in-10-minutes test, go fast: you do not need to finish it to do well.
 - [ ] **Technical:** each test has its own timer. In the coding tests, first make **the visible cases** pass, then check the edge cases (NULL, ties, empty list) and submit **before** time runs out. Use the exact columns and names the question asks for.
-- [ ] **English:** read the **last sentence** first (what they ask for). Look for NOT, EXCEPT, LEAST, at least. Do not translate word by word.
+- [ ] **Questions:** read the **last sentence** first (what they ask for). Look for NO, EXCEPTO, al menos, más de, cada, ambos, incluido el cero.
 - [ ] **Never leave a question blank:** on TestGorilla, skipping counts as wrong.
-- [ ] **Do not leave the tab** or open a translator: the question is hidden and the timer keeps running.
+- [ ] **Do not leave the tab** or open a search engine: the question is hidden and the timer keeps running.
 - [ ] If a question blocks you, breathe, pick your best option and move on: **one question does not decide the result**.
 
 ---
@@ -210,19 +211,38 @@ So you do not waste time or worry, **skip this**:
 - With imbalanced classes, accuracy is misleading: look at precision, recall or F1.
 - Correlation is not causation. Supervised = with labels (regression, classification); unsupervised = no labels (clustering).
 
-### Question English
+### Question words that change the answer (Spanish)
 
-| English | Meaning |
+| If the question says… | It means |
 |---|---|
-| **NOT / EXCEPT** | They want the **false** option |
-| **LEAST / MOST** | The least / the most |
-| **at least / at most** | ≥ / ≤ |
-| **more than / fewer than** | > / < (does not include the number) |
-| **each / per** | For each → `GROUP BY` |
-| **both… and** | The two of them → `HAVING COUNT(DISTINCT …) = 2` |
-| **distinct / unique** | No repeats → `DISTINCT` |
-| **return / output** | What it returns / what it prints |
-| **ties** | Equal values |
-| **in descending order** | Largest to smallest |
+| **NO / EXCEPTO / es falsa** (NOT / EXCEPT / is false) | They want the **wrong** option |
+| **el menor / el mayor** (the least / the greatest) | Minimum / maximum: `MIN`, `MAX` or `ORDER BY … LIMIT 1` |
+| **al menos / como máximo** (at least / at most) | ≥ / ≤ |
+| **más de / menos de** (more than / fewer than) | > / < (does not include the number) |
+| **cada / por** (each / per: sales per month) | `GROUP BY` |
+| **ambos / los dos** (both: bought A and B) | `HAVING COUNT(DISTINCT …) = 2` |
+| **únicos / distintos** (unique / distinct) | `DISTINCT` |
+| **incluido el cero / aunque no tenga** (including zero / even without) | `LEFT JOIN` + `COALESCE(…, 0)` |
+| **en caso de empate** (in case of ties) | Check how to break ties (`RANK` vs. `ROW_NUMBER`) |
+| **de mayor a menor** (largest to smallest) | `ORDER BY … DESC` |
+
+### Technical terms that may appear in Spanish
+
+Code stays in English (`SELECT`, `JOIN`, `def`, `return`), but questions and options may translate the concepts:
+
+| In Spanish | Same as |
+|---|---|
+| Llave (clave) primaria / foránea | Primary key / foreign key |
+| Almacén de datos · lago de datos | Data warehouse · data lake |
+| Sin servidor | Serverless (Athena, Lambda, Glue) |
+| Transmisión en tiempo real | Streaming (Kinesis) |
+| Funciones de ventana · subconsulta · expresión de tabla común | Window functions · subquery · CTE |
+| Pila · cola | Stack (LIFO) · queue (FIFO) |
+| Complejidad temporal | Time complexity (Big O) |
+| Sobreajuste · subajuste | Overfitting · underfitting |
+| **Exactitud** | **Accuracy** (correct / total) |
+| **Precisión** | **Precision** = TP / (TP + FP). Careful: *accuracy* is sometimes translated as "precisión"; if it says "overall percentage of correct answers", it is *accuracy* |
+| Sensibilidad · exhaustividad | Recall = TP / (TP + FN) |
+| Validación cruzada · conjunto de entrenamiento / prueba | Cross-validation · train / test set |
 
 **You've got this!**

@@ -536,9 +536,9 @@ const tx = v => (v && typeof v === "object" && "es" in v ? v[LANG] : v);
 const T = {
   es: {
     eyebrow: "Prueba de ingreso · 30 + 90 minutos",
-    hero: "Entrena las dos partes del examen: <strong>razonamiento abstracto (30 min)</strong> y la <strong>parte técnica</strong> (SQL, Python, algoritmos, bases de datos y AWS). Las preguntas técnicas vienen en inglés, como en la prueba real, y puedes cambiarlas a español. Las figuras se generan al azar, así que cada intento es distinto.",
+    hero: "Entrena las dos partes del examen: <strong>razonamiento abstracto (30 min)</strong> y la <strong>parte técnica</strong> (SQL, Python, algoritmos, bases de datos y AWS). Las preguntas técnicas vienen en español, como en la prueba real, y puedes cambiarlas a inglés. Las figuras se generan al azar, así que cada intento es distinto.",
     absMeta: "30 preguntas · 30:00", absDesc: "Series, dominós D-48, matrices 3×3, rotaciones y figuras con dos reglas. La dificultad aumenta.",
-    techMeta: "40 preguntas · 50:00", techDesc: "Parte 1 del examen técnico, en inglés. La parte de código se practica en el laboratorio de abajo.",
+    techMeta: "40 preguntas · 50:00", techDesc: "Parte 1 del examen técnico. La parte de código se practica en el laboratorio de abajo.",
     start: "Empezar simulacro", pracTitle: "Práctica por tema", pracMeta: "Sin tiempo · retroalimentación inmediata", practice: "Practicar",
     pracTopic: "Tema de práctica", tVisual: "Figuras (visual)", tSeries: "Series y dominós",
     sample: "Ejemplo de pregunta", another: "Otra figura", seeAnswer: "Ver respuesta",
@@ -613,17 +613,17 @@ const T = {
       daysTo: (n, what) => `<strong>${n}</strong> ${n === 1 ? "día" : "días"} para ${what}`, blend: "Blend360 (16 dic)", aws: "AWS AI Practitioner",
       examsTitle: "Simulacros", examsDesc: "Con cronómetro, como el día de la prueba. Al final ves tu puntaje por tema y la revisión de cada pregunta.",
       qlangTitle: "¿En qué idioma quieres las preguntas?",
-      qlangDesc: "El examen real es en inglés: practica así cuando puedas. Si estás aprendiendo un tema, cámbialas a español y usa el botón para ver el original en inglés.",
+      qlangDesc: "La prueba técnica real es en español: practica así. Si quieres repasar los términos técnicos en inglés, usa el botón para ver el original.",
       qEn: "Inglés (como el examen)", qEs: "Español (para aprender)",
       guideTitle: "Guía de estudio", guideMeta: "8 módulos · plan día a día · inglés · cheatsheets",
       guideDesc: "Toda la teoría del repositorio, organizada para leer en el celular: búsqueda, modo claro/oscuro y cada página en español e inglés.",
-      guideBtn: "Abrir la guía", showOrig: "Ver en inglés", hideOrig: "Ocultar el inglés", origLabel: "Original en inglés (así aparece en el examen)",
+      guideBtn: "Abrir la guía", showOrig: "Ver en inglés", hideOrig: "Ocultar el inglés", origLabel: "Original en inglés",
       pct: "de acierto",
     },
   },
   en: {
     eyebrow: "Entrance test · 30 + 90 minutes",
-    hero: "Train for both parts of the exam: <strong>abstract reasoning (30 min)</strong> and the <strong>technical part</strong> (SQL, Python, algorithms, databases and AWS). The technical questions come in English, like the real test, and you can switch them to Spanish. The figures are randomly generated, so every attempt is different.",
+    hero: "Train for both parts of the exam: <strong>abstract reasoning (30 min)</strong> and the <strong>technical part</strong> (SQL, Python, algorithms, databases and AWS). The technical questions come in Spanish, like the real test, and you can switch them to English. The figures are randomly generated, so every attempt is different.",
     absMeta: "30 questions · 30:00", absDesc: "Series, D-48 dominoes, 3×3 matrices, rotations and two-rule figures. Difficulty increases.",
     techMeta: "40 questions · 50:00", techDesc: "Part 1 of the technical exam. Practice the coding part in the lab below.",
     start: "Start mock exam", pracTitle: "Practice by topic", pracMeta: "No timer · immediate feedback", practice: "Practice",
@@ -700,11 +700,11 @@ const T = {
       daysTo: (n, what) => `<strong>${n}</strong> ${n === 1 ? "day" : "days"} to ${what}`, blend: "Blend360 (Dec 16)", aws: "AWS AI Practitioner",
       examsTitle: "Mock exams", examsDesc: "Timed, like test day. At the end you see your score per topic and a review of every question.",
       qlangTitle: "Which language do you want the questions in?",
-      qlangDesc: "The real exam is in English: practice that way whenever you can. While you are learning a topic, switch them to Spanish and use the button to see the English original.",
+      qlangDesc: "The real technical test is in Spanish: practice that way. To review the technical terms in English, use the button to see the original.",
       qEn: "English (like the exam)", qEs: "Spanish (to learn)",
       guideTitle: "Study guide", guideMeta: "8 modules · day-by-day plan · English · cheat sheets",
       guideDesc: "All the theory in the repository, organized to read on your phone: search, light/dark mode and every page in Spanish and English.",
-      guideBtn: "Open the guide", showOrig: "Show English", hideOrig: "Hide English", origLabel: "English original (as it appears in the exam)",
+      guideBtn: "Open the guide", showOrig: "Show English", hideOrig: "Hide English", origLabel: "English original",
       pct: "correct",
     },
   },
@@ -717,7 +717,7 @@ const FT = {
     banner: "Simulación no oficial de la <span>evaluación de ingreso de Blend360</span>",
     heroTitle: 'Simulacro de la <span class="acc">prueba de ingreso</span>',
     startFull: "Presentar la evaluación completa", bySection: "Practicar por sección", structure: "Estructura de la evaluación",
-    q: "preguntas", queries: "consultas", english: "en inglés",
+    q: "preguntas", queries: "consultas", english: "en español",
     techMc: "Prueba técnica: opción múltiple", techSql: "Prueba técnica: consultas SQL",
     sectionsTitle: "Secciones", sqlMeta: "5 consultas · 60:00",
     sqlDesc: "Escribe consultas reales sobre una base de datos, como en Coderbyte o HackerRank. Se corrigen al terminar.", sqlStart: "Empezar reto",
@@ -732,8 +732,8 @@ const FT = {
     stAnswered: "respondidas", stWritten: "escritas", stBlank: "sin responder", stFlagged: "marcadas",
     back: "Volver a la sección", confirmSubmit: "Entregar",
     briefKicker: "Simulación no oficial · Programa All Star", briefTitle: "Evaluación de ingreso",
-    briefLead: "Tres secciones seguidas, como el día de la prueba: razonamiento abstracto y la prueba técnica en inglés (opción múltiple y consultas SQL). Cada sección tiene su propio cronómetro.",
-    total: "2 h en total", sectionsN: "3 secciones", inEnglish: "Prueba técnica en inglés",
+    briefLead: "Tres secciones seguidas, como el día de la prueba: razonamiento abstracto y la prueba técnica en español (opción múltiple y consultas SQL). Cada sección tiene su propio cronómetro.",
+    total: "2 h en total", sectionsN: "3 secciones", inEnglish: "Prueba técnica en español",
     rulesTitle: "Instrucciones",
     rules: [
       "Busca un lugar tranquilo, ten papel de borrador a mano y no uses ayudas externas.",
@@ -756,7 +756,7 @@ const FT = {
     banner: "Unofficial simulation of the <span>Blend360 entrance assessment</span>",
     heroTitle: 'Mock <span class="acc">entrance test</span>',
     startFull: "Take the full assessment", bySection: "Practice by section", structure: "Assessment structure",
-    q: "questions", queries: "queries", english: "in English",
+    q: "questions", queries: "queries", english: "in Spanish",
     techMc: "Technical test: multiple choice", techSql: "Technical test: SQL queries",
     sectionsTitle: "Sections", sqlMeta: "5 queries · 60:00",
     sqlDesc: "Write real queries on a database, like on Coderbyte or HackerRank. They are graded when you finish.", sqlStart: "Start challenge",
@@ -771,8 +771,8 @@ const FT = {
     stAnswered: "answered", stWritten: "written", stBlank: "unanswered", stFlagged: "flagged",
     back: "Back to the section", confirmSubmit: "Submit",
     briefKicker: "Unofficial simulation · All Star Program", briefTitle: "Entrance assessment",
-    briefLead: "Three sections back to back, like test day: abstract reasoning and the technical test in English (multiple choice and SQL queries). Each section has its own timer.",
-    total: "2 h in total", sectionsN: "3 sections", inEnglish: "Technical test in English",
+    briefLead: "Three sections back to back, like test day: abstract reasoning and the technical test in Spanish (multiple choice and SQL queries). Each section has its own timer.",
+    total: "2 h in total", sectionsN: "3 sections", inEnglish: "Technical test in Spanish",
     rulesTitle: "Instructions",
     rules: [
       "Find a quiet place, keep scratch paper at hand and do not use outside help.",
@@ -792,7 +792,7 @@ const FT = {
   },
 };
 const f = k => FT[LANG][k];
-let QLANG = (() => { try { return localStorage.getItem("sim3090-qlang") === "es" ? "es" : "en"; } catch { return "en"; } })();
+let QLANG = (() => { try { return localStorage.getItem("sim3090-qlang") === "en" ? "en" : "es"; } catch { return "es"; } })();
 let THEME = (() => { try { const v = localStorage.getItem("sim3090-theme"); if (v === "dark" || v === "light") return v; } catch { /* sin almacenamiento */ }
   return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; })();
 const applyTheme = () => { document.documentElement.dataset.theme = THEME; };
@@ -1147,7 +1147,7 @@ const BANK = [
   ["Stats", "TP = 30, FN = 20, FP = 10. What is the recall?", null, ["0.60", "0.75", "0.30", "0.97"], 0,
    "Recall = 30 / (30 + 20).", "TP = 30, FN = 20, FP = 10. ¿Cuál es el recall?", "Recall = 30 / (30 + 20)."],
   ["Stats", "Which algorithm segments customers WITHOUT labels?", null, ["k-means", "Logistic regression", "Linear regression", "Random forest"], 0,
-   "Clustering = no supervisado.", "¿Qué algoritmo segmenta clientes SIN etiquetas?", "Clustering = unsupervised."],
+   "Clustering = no supervisado.", "¿Qué algoritmo segmenta clientes SIN etiquetas?", "Clustering = unsupervised.", ["k-means", "Regresión logística", "Regresión lineal", "Bosque aleatorio (random forest)"]],
   ["Stats", "Which regularization can set some coefficients exactly to zero?", null, ["L1 (Lasso)", "L2 (Ridge)", "Dropout", "Early stopping"], 0,
    "L1 selecciona variables; L2 solo encoge.", "¿Qué regularización puede dejar algunos coeficientes exactamente en cero?", "L1 selects features; L2 only shrinks."],
   ["Stats", "With 5% fraud, a model that always predicts \"no fraud\" has 95% accuracy. Which metric exposes it?", null, ["Recall", "Accuracy", "R²", "MAE"], 0,

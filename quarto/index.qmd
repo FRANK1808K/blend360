@@ -27,7 +27,7 @@ sidebar: false
 <div class="b-hero-strip four">
 <div><strong>65 preguntas</strong><span>Misión 1 · AWS AIF-C01 · 90 min (700/1000)</span></div>
 <div><strong>30 min</strong><span>Misión 2A · Razonamiento abstracto</span></div>
-<div><strong>90 min</strong><span>Misión 2B · Técnica en inglés (SQL, Python, AWS)</span></div>
+<div><strong>90 min</strong><span>Misión 2B · Técnica en español (SQL, Python, AWS)</span></div>
 <div><strong>35 % común</strong><span>Sinergia directa AWS Data + ML + inglés</span></div>
 </div>
 </section>
@@ -80,7 +80,7 @@ sidebar: false
       <span class="b-mission-goal">Meta segura: ≥ 85 % técnico + ≥ 24/30 razonamiento</span>
     </div>
     <h3>Prueba de ingreso Blend360 All Star (30 + 90 min)</h3>
-    <p>Entrena velocidad real en SQL con funciones de ventana (~12 min/consulta), precisión en Python/pandas, figuras con checklist FORMA-CPR, ecosistema de datos AWS y estadística/ML en inglés.</p>
+    <p>Entrena velocidad real en SQL con funciones de ventana (~12 min/consulta), precisión en Python/pandas, figuras con checklist FORMA-CPR, ecosistema de datos AWS y estadística/ML.</p>
     <div class="b-weights blend-bars" aria-label="Prioridad práctica Blend360">
       <span style="width:30%" class="w-b1" title="SQL contra reloj">SQL · 30%</span>
       <span style="width:22%" class="w-b2" title="Python y pandas">Python · 22%</span>
@@ -121,13 +121,13 @@ sidebar: false
 |---|---|---|---|---|
 | **AWS Certified AI Practitioner (AIF-C01)** | **Diciembre de 2026** *(meta: 12 dic)* | 65 preguntas · 90 min · aprueba con 700/1000 | ≥ 85 % en simulacros | IA/ML, GenAI, aplicaciones con Bedrock y FMs, IA responsable, seguridad, costos y guía v1.1 (MCP / AgentCore) |
 | **Blend360 All Star: razonamiento abstracto** | **16 dic 2026** | 30 min (~1 min por figura) | ≥ 24 / 30 | Series de figuras, matrices, dominós, rotaciones, conteos y series alfanuméricas |
-| **Blend360 All Star: prueba técnica** (en inglés) | **16 dic 2026** | 90 min (opción múltiple + código) | ≥ 85 % y SQL ≤ 12 min/consulta | SQL · Python y pandas · AWS y analítica de datos · algoritmos y Big O · bases de datos · estadística y ML |
+| **Blend360 All Star: prueba técnica** (en español) | **16 dic 2026** | 90 min (opción múltiple + código) | ≥ 85 % y SQL ≤ 12 min/consulta | SQL · Python y pandas · AWS y analítica de datos · algoritmos y Big O · bases de datos · estadística y ML |
 
 <div class="b-section-head"><div><span class="b-kicker">Sistema de alto rendimiento</span><h2>El método en cuatro pasos</h2></div></div>
 
 <ol class="b-steps">
 <li class="b-step"><strong>Prioriza por impacto</strong><p>En AWS ataca primero v1.1 + D3 + D1 + D5; en Blend360 asegura primero SQL con ventanas, Python/pandas y 20 min diarios de figuras.</p></li>
-<li class="b-step"><strong>Practica siempre con reloj y en inglés</strong><p>Activa el cronómetro rápido en la parte superior de cada página (<code>1m</code>, <code>12m SQL</code>, <code>15m Py</code>) y lee los enunciados en inglés antes de abrir cualquier ayuda.</p></li>
+<li class="b-step"><strong>Practica siempre con reloj</strong><p>Activa el cronómetro rápido en la parte superior de cada página (<code>1m</code>, <code>12m SQL</code>, <code>15m Py</code>) y resuelve antes de abrir cualquier ayuda o solución.</p></li>
 <li class="b-step"><strong>Mídete en condiciones reales</strong><p>Completa los dos simulacros de 65 preguntas de AIF-C01 y la evaluación seguida (30 + 90 min) de Blend360. Registra todo en <a href="progreso.html">Mi progreso</a>.</p></li>
 <li class="b-step"><strong>Convierte cada fallo en una regla</strong><p>Anota cada trampa en tu cuaderno de errores con fecha de repaso. En las últimas 48 horas no estudies nada nuevo: lee solo tus reglas y cheatsheets.</p></li>
 </ol>

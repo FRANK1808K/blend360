@@ -13,7 +13,7 @@
 | Parte | Duración | Qué hay | Dónde se ganan los puntos |
 |---|---|---|---|
 | **Razonamiento abstracto** | 30 min | Series de figuras, matrices 3×3, dominós, cubos | Conocer las 8 reglas que se repiten (FORMA-CPR) y no gastar más de 60 s por figura |
-| **Prueba técnica** (en inglés) | 90 min | SQL · Python · AWS y datos · algoritmos · bases de datos · resolución de problemas | **SQL es lo que más pesa** (los candidatos reportan ~5 consultas, ~12 min cada una). Después Python con listas y diccionarios, y las preguntas teóricas de opción múltiple |
+| **Prueba técnica** (en español) | 90 min | SQL · Python · AWS y datos · algoritmos · bases de datos · resolución de problemas | **SQL es lo que más pesa** (los candidatos reportan ~5 consultas, ~12 min cada una). Después Python con listas y diccionarios, y las preguntas teóricas de opción múltiple |
 
 ## Cómo es TestGorilla (y qué cambia)
 
@@ -25,18 +25,19 @@ La prueba se presenta en **[TestGorilla](https://www.testgorilla.com/)**. Esto e
 | La evaluación se arma con **varias pruebas cortas** (casi todas de **10 min**; las de código, de 10 a 30 min), cada una con su **cronómetro**, que no se pausa. | Mira el reloj de **cada** prueba, no el total. |
 | Puedes **descansar entre pruebas** cuando la plataforma lo ofrece, nunca dentro de una. | Entre prueba y prueba: agua, respirar 1 minuto, seguir. |
 | Muchas pruebas empiezan con **preguntas de práctica que no cuentan**. | Úsalas para entender los botones y el editor sin estrés. |
-| **Cámara:** toma fotos periódicas. Si sales de la pestaña o mueves el mouse fuera de la página, la pregunta se oculta y **el reloj sigue corriendo**. | **No abras el traductor** ni otra pestaña: queda registrado y pierdes tiempo. Practica leyendo en inglés sin traducir. Cierra todo lo demás antes de empezar. |
+| **Cámara:** toma fotos periódicas. Si sales de la pestaña o mueves el mouse fuera de la página, la pregunta se oculta y **el reloj sigue corriendo**. | **No abras otra pestaña** (ni buscador ni apuntes): queda registrado y pierdes tiempo. Cierra todo lo demás antes de empezar. |
 | La prueba de **razonamiento abstracto** de TestGorilla es de **50 figuras en 10 minutos** (~12 s cada una) y se califica **comparándote con otros**: acertar 25 de 50 puede dejarte por encima del 85 % de los candidatos. | Velocidad: usa el **descarte de 15 s** (aísla un elemento, elimina opciones). No te angusties si no terminas: casi nadie termina. Blend360 puede combinarla con otras pruebas cognitivas hasta sumar 30 min. |
 | Las pruebas de **SQL de código** de TestGorilla usan **SQLite** (el mismo motor del laboratorio del simulador). Se califican con **casos de prueba ocultos** que incluyen casos borde. | Practica en el laboratorio sin miedo: la sintaxis es la misma. Revisa NULL, empates y "incluido el cero". Usa **exactamente** las columnas, los nombres y el orden que pide el enunciado: el corrector de TestGorilla no es tan flexible como el del simulador. |
 | En las de **Python de código** ves **algunos** casos de prueba; al entregar, se califica con **otros ocultos** (excepciones y casos borde). | Que pasen los casos visibles no basta: prueba tú lista vacía, un elemento, negativos y empates antes de entregar. |
 
-> **Pregunta al reclutador** (si aún puedes): qué pruebas de TestGorilla incluye la evaluación, si se permite **papel y lápiz** o calculadora y si hay un orden fijo. Mensaje en inglés: *"Could you tell me which TestGorilla tests the assessment includes, and whether scratch paper is allowed?"*
+> **Pregunta al reclutador** (si aún puedes): qué pruebas de TestGorilla incluye la evaluación, si se permite **papel y lápiz** o calculadora y si hay un orden fijo. Mensaje: *"¿Me podrían decir qué pruebas de TestGorilla incluye la evaluación y si se permite usar papel de borrador?"*
 
 ## Lo que NO vas a estudiar (y está bien)
 
 Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 
 - Todo el material de **AWS AI Practitioner (AIF-C01)**: es otro examen.
+- El módulo de **inglés**: la prueba técnica es en español.
 - El plan de 15 días y el de 8 semanas.
 - Los notebooks largos de estadística, pandas a fondo y clases (POO).
 - Los problemas avanzados de grafos (`count_islands`, `shortest_path`) y la programación dinámica.
@@ -47,9 +48,9 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 ## Antes de empezar (hoy, 15 minutos)
 
 - [ ] ★ Busca el **correo de citación** y anota: **hora exacta** (ojo con la zona horaria), **pruebas de TestGorilla** que incluye (a veces el correo las lista), si hay **cámara** y si puedes usar **papel**.
-- [ ] Si no sabes qué motor de SQL usa la prueba ni si es de opción múltiple o de código, pregúntale al reclutador. Tienes un mensaje listo en inglés en [Qué evalúa Blend360](que-evalua-blend360.md).
-- [ ] Abre el [Simulador y laboratorio](../simulator/README.md) y en la portada elige **preguntas en inglés**: el examen real es en inglés y así te acostumbras.
-- [ ] **Regla para todos tus simulacros:** como en TestGorilla, **no uses el botón "Anterior" ni vuelvas a preguntas marcadas**, y no abras la traducción. Entrena como vas a jugar.
+- [ ] Si no sabes qué motor de SQL usa la prueba ni si es de opción múltiple o de código, pregúntale al reclutador. Tienes las preguntas sugeridas en [Qué evalúa Blend360](que-evalua-blend360.md).
+- [ ] Abre el [Simulador y laboratorio](../simulator/README.md) y en la portada elige **preguntas en español**: la prueba técnica es en español.
+- [ ] **Regla para todos tus simulacros:** como en TestGorilla, **no uses el botón "Anterior" ni vuelvas a preguntas marcadas**. Entrena como vas a jugar.
 
 ---
 
@@ -64,7 +65,7 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 | Tarde | SQL con JOIN | 1 h 30 min |
 | Tarde | Primer simulacro de razonamiento | 45 min |
 | Tarde | SQL: subconsultas, CTE y CASE | 1 h 30 min |
-| Noche | Inglés para leer enunciados | 30 min |
+| Noche | Leer enunciados sin caer en trampas | 30 min |
 
 - [ ] ★ **Razonamiento (45 min):** lee del [README de razonamiento](../01-razonamiento-abstracto/README.md) las partes **2** (tipos de pregunta), **3** (checklist **FORMA-CPR**, rotaciones, matrices, dominós y cubos) y **4** (estrategia de 30 min y descarte en 15 s). Después haz 10 figuras en **Práctica por tema** del simulador, sin reloj.
 - [ ] ★ **SQL, base (15 min):** lee el [cheatsheet de SQL](../cheatsheets/sql.md). Fíjate sobre todo en el **orden de ejecución**: `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`.
@@ -72,7 +73,7 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 - [ ] ★ **SQL 11–16, JOIN (1 h 30 min):** `INNER JOIN`, clientes sin pedidos (`LEFT JOIN … WHERE b.id IS NULL`), self join y el 16 (gasto por cliente, incluido el cero). **El 12 y el 16 salen mucho en las pruebas.**
 - [ ] ★ **Simulacro de razonamiento (45 min):** en el simulador, el simulacro **Razonamiento abstracto** (30 preguntas · 30 min) con reloj. Después revisa **solo las que fallaste** e identifica qué regla de FORMA-CPR no viste.
 - [ ] **SQL 17–24 (1 h 30 min):** mayor que el promedio, subconsulta correlacionada, segundo salario más alto, CTE, `CASE WHEN` y agregación condicional.
-- [ ] ★ **Inglés (30 min):** lee [Cómo leer preguntas](../english/como-leer-preguntas.md), partes **1** y **2**. Memoriza: **NOT, EXCEPT, LEAST, at least, at most, each/per, both… and, distinct, return, output, ties**.
+- [ ] ★ **Enunciados y términos (30 min):** lee las dos últimas tablas de la **chuleta** (al final de esta página): las palabras que cambian la respuesta (NO, EXCEPTO, al menos, más de, cada, ambos, incluido el cero…) y los términos técnicos en español (por ejemplo, *exactitud* vs. *precisión*).
 - [ ] Antes de dormir, cuéntate en voz alta (en español está bien) qué hace cada cláusula de SQL. Duerme 7–8 horas: la memoria se fija mientras duermes.
 
 ---
@@ -115,7 +116,7 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 - [ ] ★ **AWS (1 h 15 min):** lee el [cheatsheet de AWS y bases de datos](../cheatsheets/aws-y-bases-de-datos.md) (la tabla "necesidad → servicio" es lo más preguntado) y la parte **4** (tabla de decisión rápida) de [Análisis de datos en AWS](../06-aws/analisis-de-datos.md). Después responde las [30 preguntas de AWS](../06-aws/preguntas.md).
 - [ ] ★ **Bases de datos (45 min):** en el mismo cheatsheet, el bloque de bases de datos: llaves, **1NF/2NF/3NF**, **ACID**, índices, **OLTP vs. OLAP**, esquema estrella, ETL vs. ELT, SQL vs. NoSQL.
 - [ ] **Estadística y ML (45 min):** lee el [cheatsheet de estadística y ML](../cheatsheets/estadistica-ml.md) y responde las [preguntas de estadística y ML](../08-estadistica-y-ml/preguntas.md). Lo mínimo: media vs. mediana, p-valor, prueba A/B, overfitting, precision vs. recall.
-- [ ] ★ **Ensayo general (2 h):** en el simulador, la **Evaluación completa**: razonamiento (30 min) → técnica de opción múltiple (50 min) → consultas SQL (40 min), seguidas. Celular lejos, preguntas en inglés y papel de borrador, como el día real.
+- [ ] ★ **Ensayo general (2 h):** en el simulador, la **Evaluación completa**: razonamiento (30 min) → técnica de opción múltiple (50 min) → consultas SQL (40 min), seguidas. Celular lejos, preguntas en español y papel de borrador, como el día real.
 - [ ] ★ **Revisión (45 min):** por cada error escribe **una regla corta** ("`LEFT JOIN` + filtro en el `WHERE` = `INNER`"). Esa lista es lo único que vas a releer mañana.
 - [ ] ★ **Logística (30 min):** computador cargado, cargador, internet, cámara y micrófono probados; documento de identidad; agua; papel y lápiz si están permitidos; alarma puesta. Cierra las actualizaciones automáticas.
 - [ ] Lee una vez la **chuleta** de abajo y **a dormir 8 horas**. Nada de estudiar de madrugada: rinde más el sueño que una hora extra.
@@ -129,9 +130,9 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 - [ ] En el borrador escribe: el alfabeto con números **A1 B2 C3 … Z26**, el orden SQL `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY` y las letras **FORMA-CPR**.
 - [ ] **Razonamiento:** mira primero las opciones (te dicen qué cambia), aísla un elemento y descarta. Si no ves la regla en pocos segundos → **responde tu mejor opción y sigue**: no hay vuelta atrás. Si es la prueba de 50 figuras en 10 minutos, ve rápido: no hace falta terminarla para quedar bien.
 - [ ] **Técnica:** cada prueba tiene su reloj. En las de código, primero haz que pasen **los casos visibles**, luego revisa los casos borde (NULL, empates, lista vacía) y entrega **antes** de que se acabe el tiempo. Usa las columnas y los nombres exactos que pide el enunciado.
-- [ ] **Inglés:** lee primero la **última oración** (lo que piden). Busca NOT, EXCEPT, LEAST, at least. No traduzcas palabra por palabra.
+- [ ] **Enunciados:** lee primero la **última oración** (lo que piden). Busca NO, EXCEPTO, al menos, más de, cada, ambos, incluido el cero.
 - [ ] **Nunca dejes una pregunta en blanco:** en TestGorilla, saltarla cuenta como mala.
-- [ ] **No salgas de la pestaña** ni abras el traductor: la pregunta se oculta y el reloj sigue.
+- [ ] **No salgas de la pestaña** ni abras el buscador: la pregunta se oculta y el reloj sigue.
 - [ ] Si una pregunta te bloquea, respira, marca tu mejor opción y sigue: **una pregunta no define el resultado**.
 
 ---
@@ -210,19 +211,38 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 - Con clases desbalanceadas, la accuracy engaña: mira precision, recall o F1.
 - Correlación no es causalidad. Supervisado = con etiqueta (regresión, clasificación); no supervisado = sin etiqueta (clustering).
 
-### Inglés del enunciado
+### Palabras del enunciado que cambian la respuesta
 
-| Inglés | Significa |
+| Si el enunciado dice… | Significa |
 |---|---|
-| **NOT / EXCEPT** | Te piden la opción **falsa** |
-| **LEAST / MOST** | El menos / el más |
-| **at least / at most** | ≥ / ≤ |
-| **more than / fewer than** | > / < (no incluye el número) |
-| **each / per** | Por cada → `GROUP BY` |
-| **both… and** | Los dos → `HAVING COUNT(DISTINCT …) = 2` |
-| **distinct / unique** | Sin repetir → `DISTINCT` |
-| **return / output** | Lo que devuelve / lo que imprime |
-| **ties** | Empates |
-| **in descending order** | De mayor a menor |
+| **NO / EXCEPTO / es falsa** | Te piden la opción **incorrecta** |
+| **el menor / el mayor** | Mínimo / máximo: `MIN`, `MAX` o `ORDER BY … LIMIT 1` |
+| **al menos / como máximo** | ≥ / ≤ |
+| **más de / menos de** | > / < (no incluye el número) |
+| **cada / por** (ventas por mes) | `GROUP BY` |
+| **ambos / los dos** (compró A y B) | `HAVING COUNT(DISTINCT …) = 2` |
+| **únicos / distintos** | `DISTINCT` |
+| **incluido el cero / aunque no tenga** | `LEFT JOIN` + `COALESCE(…, 0)` |
+| **en caso de empate** | Mira cómo desempatar (`RANK` vs. `ROW_NUMBER`) |
+| **de mayor a menor** | `ORDER BY … DESC` |
 
-**¡Tú puedes! You've got this!**
+### Términos técnicos que pueden aparecer en español
+
+El código sigue en inglés (`SELECT`, `JOIN`, `def`, `return`), pero los enunciados y las opciones pueden traducir los conceptos:
+
+| En español | Es lo mismo que |
+|---|---|
+| Llave (clave) primaria / foránea | Primary key / foreign key |
+| Almacén de datos · lago de datos | Data warehouse · data lake |
+| Sin servidor | Serverless (Athena, Lambda, Glue) |
+| Transmisión en tiempo real | Streaming (Kinesis) |
+| Funciones de ventana · subconsulta · expresión de tabla común | Window functions · subquery · CTE |
+| Pila · cola | Stack (LIFO) · queue (FIFO) |
+| Complejidad temporal | Time complexity (Big O) |
+| Sobreajuste · subajuste | Overfitting · underfitting |
+| **Exactitud** | **Accuracy** (aciertos / total) |
+| **Precisión** | **Precision** = TP / (TP + FP). Ojo: a veces traducen *accuracy* como "precisión"; si dice "porcentaje total de aciertos", es *accuracy* |
+| Sensibilidad · exhaustividad | Recall = TP / (TP + FN) |
+| Validación cruzada · conjunto de entrenamiento / prueba | Cross-validation · train / test set |
+
+**¡Tú puedes!**
