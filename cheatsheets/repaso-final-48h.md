@@ -1,10 +1,12 @@
-# Repaso final: últimas 48 horas (16–17 de diciembre)
+# Repaso final: últimas 48 horas (14–15 de diciembre)
 
 **Español** · [English](repaso-final-48h.en.md)
 
+> **¿Empiezas de cero?** Sigue el [Plan de choque de 3 días](../guides/plan-de-choque.md): incluye estas últimas horas. De aquí te sirven sobre todo **El día del examen** y **Las 15 cosas que más se olvidan**.
+>
 > **Regla de oro:** las últimas 48 horas **no** son para aprender cosas nuevas. Son para **repasar, descansar y llegar con la mente fresca**.
 
-## 48 horas antes (16 de diciembre)
+## 48 horas antes (14 de diciembre)
 
 | Bloque | Qué hacer | Tiempo |
 |---|---|---|
@@ -14,7 +16,7 @@
 | Tarde | Repasa **solo** los errores que anotaste en tus simulacros | 45 min |
 | Noche | Flashcards (20 min) + lee en voz alta tu presentación en inglés | 30 min |
 
-## 24 horas antes (17 de diciembre)
+## 24 horas antes (15 de diciembre)
 
 - [ ] **Máximo 2 horas de estudio ligero:** cheatsheets + flashcards. Nada nuevo.
 - [ ] Si la prueba es online: verifica el **computador, la cámara, el micrófono, internet** y el cargador. Cierra las apps que puedan interrumpir (actualizaciones, notificaciones).
@@ -22,7 +24,7 @@
 - [ ] Revisa el correo de citación: **hora (ojo con la zona horaria)**, enlace, plataforma y reglas.
 - [ ] Haz ejercicio suave, cena liviana y **duerme 7–8 horas**.
 
-## El día del examen (18 de diciembre)
+## El día del examen (16 de diciembre)
 
 - [ ] Desayuna. Llega o conéctate **15 minutos antes**.
 - [ ] En el papel de borrador escribe: el alfabeto con números (A1…Z26) y el orden SQL (`FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`).

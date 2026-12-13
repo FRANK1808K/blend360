@@ -28,7 +28,7 @@
 
 > **Train both directions:** choose the note type **"Basic (and reversed card)"** when importing. Anki will then also ask you Spanish → English, which is what you need to *speak* in the interview.
 
-**Tip:** Anki uses **spaced repetition**: it shows you each card just before you would forget it. With 15–20 minutes **every day**, you will know all 209 by December 18.
+**Tip:** Anki uses **spaced repetition**: it shows you each card just before you would forget it. With 15–20 minutes **every day**, you will know all 209 by December 16.
 
 **Add your own cards** every time you find a word or concept you did not know. The best cards are the ones you write yourself.
 

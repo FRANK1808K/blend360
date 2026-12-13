@@ -28,7 +28,7 @@
 
 **Entrena en las dos direcciones:** al importar, elige el tipo de nota **"Basic (and reversed card)"**. Así Anki también te preguntará español → inglés, que es lo que necesitas para *hablar* en la entrevista.
 
-> **Consejo:** Anki usa **repetición espaciada**: te muestra cada tarjeta justo antes de que la olvides. Con 15–20 minutos al día **todos los días**, para el 18 de diciembre te sabrás las 209.
+> **Consejo:** Anki usa **repetición espaciada**: te muestra cada tarjeta justo antes de que la olvides. Con 15–20 minutos al día **todos los días**, para el 16 de diciembre te sabrás las 209.
 
 **Agrega tus propias tarjetas** cada vez que encuentres una palabra o un concepto que no sabías. Las mejores tarjetas son las que tú mismo escribes.
 

@@ -2,7 +2,7 @@
 
 [Español](README.md) · **English**
 
-> **Your situation:** A2 level, a technical exam in English on **December 18**. In 8 weeks you will not reach C1, and you do not need to. What you need is:
+> **Your situation:** A2 level, a technical exam in English on **December 16**. In 8 weeks you will not reach C1, and you do not need to. What you need is:
 >
 > 1. **Read and understand technical questions** without freezing. This is the **most important** skill for the written test.
 > 2. **Recognize the "trap" words** in questions (NOT, EXCEPT, LEAST, at least…).
@@ -23,7 +23,7 @@
 
 ---
 
-## Daily routine (30–40 min), **every day** until December 18
+## Daily routine (30–40 min), **every day** until December 16
 
 | Block | Min | What to do |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 **Español** · [English](README.en.md)
 
-> **Tu situación:** nivel A2, examen técnico en inglés el **18 de diciembre**. En 8 semanas no vas a llegar a C1, ni hace falta. Lo que necesitas es:
+> **Tu situación:** nivel A2, examen técnico en inglés el **16 de diciembre**. En 8 semanas no vas a llegar a C1, ni hace falta. Lo que necesitas es:
 >
 > 1. **Leer y entender enunciados técnicos** sin bloquearte. Es lo **más importante** para la prueba escrita.
 > 2. **Reconocer las palabras "trampa"** de las preguntas (NOT, EXCEPT, LEAST, at least…).
@@ -21,7 +21,7 @@
 
 ---
 
-## Rutina diaria (30–40 min), **todos los días** hasta el 18 de diciembre
+## Rutina diaria (30–40 min), **todos los días** hasta el 16 de diciembre
 
 | Bloque | Min | Qué hacer |
 |---|---|---|

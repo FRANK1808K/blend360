@@ -11,11 +11,15 @@ toc-title: "On this page"
 
 Every topic has three pieces: the **theory** (this section), **practice** with solutions and a one-page **review sheet**. Study a module, do its practice without looking and mark the page as studied with the button under its title, so [My progress](progreso.en.qmd) knows where you are.
 
-::: {.callout-tip title="How to win both exams before December 18?"}
-Start with the **[Master dual-exam strategy](guides/estrategia-doble-examen.en.qmd)** and follow the day-by-day **[Final sprint (Dec 3 → 18)](guides/plan-de-estudio.en.qmd)**: lock in your **AWS AIF-C01** retake first (recommended target: Dec 12), then go all-in on **Blend360 All Star** (Dec 18).
+::: {.callout-important title="Is the exam on December 16 and you are starting from zero?"}
+Follow the **[3-day crash plan](guides/plan-de-choque.en.qmd)**: what to do on the 13th, 14th and 15th, what to skip, and a cheat sheet with everything you need to remember.
 :::
 
-## Mission 1 · AWS Certified AI Practitioner (AIF-C01 · before Dec 18)
+::: {.callout-tip title="Long plan (reference)"}
+Start with the **[Master dual-exam strategy](guides/estrategia-doble-examen.en.qmd)** and follow the day-by-day **[15-day final sprint](guides/plan-de-estudio.en.qmd)**: lock in your **AWS AIF-C01** retake first (recommended target: Dec 12), then go all-in on **Blend360 All Star** (Dec 16).
+:::
+
+## Mission 1 · AWS Certified AI Practitioner (AIF-C01)
 
 | Weight | Domain / Block | Study (ES/EN) | Practice & decision tools |
 |---|---|---|---|

@@ -9,11 +9,15 @@ subtitle: "Qué estudiar, en qué orden y cuánto pesa cada tema en la prueba"
 
 Cada tema tiene tres piezas: la **teoría** (esta sección), la **práctica** con solución y una **hoja de repaso** de una página. Estudia un módulo, haz su práctica sin mirar y marca la página como estudiada con el botón que aparece debajo de su título: así [Mi progreso](progreso.qmd) sabe por dónde vas.
 
-::: {.callout-tip title="¿Cómo organizar los dos exámenes antes del 18 de diciembre?"}
-Empieza por la **[Estrategia maestra del doble examen](guides/estrategia-doble-examen.qmd)** y sigue día por día el **[Sprint final 3 → 18 de diciembre](guides/plan-de-estudio.qmd)**: primero aseguras el reintento de **AWS AIF-C01** (meta recomendada: 12 dic) y luego rematas **Blend360 All Star** (18 dic).
+::: {.callout-important title="¿El examen es el 16 de diciembre y empiezas de cero?"}
+Sigue el **[Plan de choque de 3 días](guides/plan-de-choque.qmd)**: qué hacer el 13, el 14 y el 15, qué saltarte y una chuleta con todo lo que tienes que recordar.
 :::
 
-## Misión 1 · AWS Certified AI Practitioner (AIF-C01 · antes del 18 dic)
+::: {.callout-tip title="Plan largo (referencia)"}
+Empieza por la **[Estrategia maestra del doble examen](guides/estrategia-doble-examen.qmd)** y sigue día por día el **[Sprint final de 15 días](guides/plan-de-estudio.qmd)**: primero aseguras el reintento de **AWS AIF-C01** (meta recomendada: 12 dic) y luego rematas **Blend360 All Star** (16 dic).
+:::
+
+## Misión 1 · AWS Certified AI Practitioner (AIF-C01)
 
 | Peso | Dominio / Bloque | Teoría | Práctica y repaso |
 |---|---|---|---|

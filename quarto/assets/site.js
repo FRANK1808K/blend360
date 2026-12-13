@@ -288,7 +288,7 @@
     var v = store.get("awsDate", "2026-12-12");
     return (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && v >= "2026-12-03" && v <= "2026-12-18") ? v : "2026-12-12";
   }
-  var EXAMS = { aws: getAwsDate(), blend: "2026-12-18" };
+  var EXAMS = { aws: getAwsDate(), blend: "2026-12-16" };
   function daysTo(s) { return Math.round((parseDay(s) - today()) / DAY); }
 
   function renderCountdowns() {
@@ -367,27 +367,36 @@
       ["aws-ai-practitioner/guides/exam-playbook.html", "Lee la última frase primero, vigila calificadores (MOST cost-effective, LEAST overhead) y marca dudosas", "Read the last sentence first, watch qualifiers (MOST cost-effective, LEAST overhead), flag doubts"],
       ["aws-ai-practitioner/cheatsheets/confusable-pairs.html", "Repaso ligero de 10 min de pares confundibles y descansa la tarde tras aprobar", "Light 10-minute glance at confusable pairs, then rest after passing!"]
     ]],
-    ["2026-12-13", "2026-12-15", 3, {
-      es: "Sprint B (13–15 dic): Inmersión 100 % Blend360 + Ensayo General 30 + 90 min",
-      en: "Sprint B (Dec 13–15): 100 % Blend360 Immersion + 30 + 90 min Dress Rehearsal"
+    ["2026-12-13", "2026-12-13", 3, {
+      es: "Plan de choque · Día 1 (dom 13): SQL desde cero + razonamiento",
+      en: "Crash plan · Day 1 (Sun 13): SQL from scratch + reasoning"
     }, [
-      ["simulador/index.html", "Simulador Blend360: Reto SQL (5 consultas en 60m) + Evaluación Completa seguida (30m + 90m)", "Blend360 Simulator: SQL Challenge (5 queries in 60m) + Back-to-back Full Assessment (30m + 90m)"],
-      ["02-sql/ejercicios.html", "Rehaz sin mirar SQL 16, 21, 26, 28, 32, 34 y 35 + completa pendientes del laboratorio Python/Algoritmos", "Redo SQL 16, 21, 26, 28, 32, 34 & 35 without looking + finish Python/Algorithms lab items"],
-      ["06-aws/analisis-de-datos.html", "Repasa pipeline AWS Data (S3 → Glue → Athena → Redshift → EMR → Kinesis → QuickSight) + Bases de datos", "Review AWS Data pipeline (S3 → Glue → Athena → Redshift → EMR → Kinesis → QuickSight) + Databases"],
-      ["english/entrevista-y-frases.html", "Practica en voz alta tu presentación en inglés y 3 historias STAR", "Practice your English self-introduction and 3 STAR stories out loud"]
+      ["01-razonamiento-abstracto/index.html", "Razonamiento: aprende FORMA-CPR (partes 2–4) y haz 10 figuras en Práctica por tema", "Reasoning: learn FORMA-CPR (parts 2–4) and do 10 figures in Practice by topic"],
+      ["simulador/index.html", "Laboratorio SQL: ejercicios 1–16 (filtros, GROUP BY, HAVING, JOIN) + simulacro de razonamiento de 30 min", "SQL lab: exercises 1–16 (filters, GROUP BY, HAVING, JOIN) + 30-minute reasoning mock"],
+      ["cheatsheets/sql.html", "Cheatsheet SQL: orden FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY", "SQL cheat sheet: order FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY"],
+      ["english/como-leer-preguntas.html", "Inglés: NOT, EXCEPT, LEAST, at least, each/per, both… and (partes 1 y 2)", "English: NOT, EXCEPT, LEAST, at least, each/per, both… and (parts 1 and 2)"]
     ]],
-    ["2026-12-16", "2026-12-17", 4, {
-      es: "Sprint C (16–17 dic): Recta final de 48 horas · Mente fresca",
-      en: "Sprint C (Dec 16–17): Final 48-hour stretch · Fresh mind"
+    ["2026-12-14", "2026-12-14", 3, {
+      es: "Plan de choque · Día 2 (lun 14): funciones de ventana + Python + algoritmos",
+      en: "Crash plan · Day 2 (Mon 14): window functions + Python + algorithms"
     }, [
-      ["cheatsheets/repaso-final-48h.html", "Sigue el protocolo de 48 h: los 5 cheatsheets, cuaderno de errores, probar cámara/red y dormir 8 h", "Follow the 48h protocol: all 5 cheat sheets, mistake notebook, webcam/network check & 8h sleep"],
-      ["progreso.html#cuaderno-de-errores", "Lee únicamente las reglas de tu cuaderno de errores (cero temas nuevos)", "Read only the rules in your mistake notebook (zero new topics)", "progreso.en.html#mistake-notebook"]
+      ["simulador/index.html", "Laboratorio SQL 25–35 (ROW_NUMBER, RANK, LAG, top N por grupo) + 14 ejercicios del laboratorio Python", "SQL lab 25–35 (ROW_NUMBER, RANK, LAG, top N per group) + 14 Python lab exercises"],
+      ["cheatsheets/python.html", "Python: cheatsheet + README partes 3, 7 y 10 (diccionarios, herramientas, mutabilidad)", "Python: cheat sheet + README parts 3, 7 and 10 (dictionaries, tools, mutability)"],
+      ["cheatsheets/algoritmos.html", "Algoritmos: Big O, estructuras y trazado de pseudocódigo", "Algorithms: Big O, data structures and tracing pseudocode"]
     ]],
-    ["2026-12-18", "2026-12-18", 5, {
-      es: "Misión 2 · ¡Hoy es la prueba Blend360 All Star! A coronar",
-      en: "Mission 2 · Today is the Blend360 All Star Test! Go win it"
+    ["2026-12-15", "2026-12-15", 4, {
+      es: "Plan de choque · Día 3 (mar 15): teoría rápida + ensayo general + dormir 8 h",
+      en: "Crash plan · Day 3 (Tue 15): quick theory + dress rehearsal + 8 hours of sleep"
     }, [
-      ["cheatsheets/repaso-final-48h.html", "Escribe A1..Z26 y el orden SQL en borrador, máximo 60 s por figura y código funcional primero. ¡Éxitos!", "Write A1..Z26 and SQL order on scratch paper, max 60 s per figure, working code first. You got this!"]
+      ["cheatsheets/aws-y-bases-de-datos.html", "AWS y bases de datos: tabla necesidad → servicio, 3NF, ACID, OLTP vs. OLAP + 30 preguntas AWS", "AWS and databases: need → service table, 3NF, ACID, OLTP vs. OLAP + 30 AWS questions"],
+      ["simulador/index.html", "Ensayo general: Evaluación completa (30 + 50 + 40 min) en inglés y revisión de errores", "Dress rehearsal: Full assessment (30 + 50 + 40 min) in English and mistake review"],
+      ["guides/plan-de-choque.html", "Logística (hora, plataforma, cámara, documento), chuleta final y a dormir antes de las 10 p. m.", "Logistics (time, platform, camera, ID), final cheat sheet and bed before 10 p.m."]
+    ]],
+    ["2026-12-16", "2026-12-16", 5, {
+      es: "¡Hoy es la prueba Blend360 All Star! A coronar",
+      en: "Today is the Blend360 All Star test! Go win it"
+    }, [
+      ["guides/plan-de-choque.html", "Escribe A1..Z26, el orden SQL y FORMA-CPR en el borrador; máximo 60 s por figura y código que funcione primero. ¡Éxitos!", "Write A1..Z26, the SQL order and FORMA-CPR on scratch paper; max 60 s per figure and working code first. You've got this!"]
     ]]
   ];
 
@@ -410,7 +419,8 @@
     var phase = week ? week[2] : 6;
     document.querySelectorAll("[data-phase]").forEach(function (p) { p.classList.toggle("now", +p.getAttribute("data-phase") === phase); });
     if (week) {
-      var planHref = LANG === "en" ? "guides/plan-de-estudio.en.html" : "guides/plan-de-estudio.html";
+      var planBase = week[2] >= 3 ? "guides/plan-de-choque" : "guides/plan-de-estudio";
+      var planHref = planBase + (LANG === "en" ? ".en.html" : ".html");
       var stratHref = LANG === "en" ? "guides/estrategia-doble-examen.en.html" : "guides/estrategia-doble-examen.html";
       plan.innerHTML = '<div class="b-today-top"><span class="b-phase">' + T.week + " · " +
         (isoToday === EXAMS.aws ? fmtDay(EXAMS.aws) : fmtDay(week[0]) + (week[1] !== week[0] ? " – " + fmtDay(week[1]) : "")) +

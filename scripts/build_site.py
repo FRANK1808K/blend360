@@ -53,8 +53,9 @@ NAV = [
     {"id": "estudiar", "lang": "es", "title": "Estudiar", "contents": [
         ("estudiar.qmd", "Mapa de estudio"),
         ("Empieza aquí", [
+            ("guides/plan-de-choque.md", "Plan de choque: 3 días (examen el 16 dic)"),
             ("guides/estrategia-doble-examen.md", "Estrategia maestra: ganar ambos exámenes"),
-            ("guides/plan-de-estudio.md", "Plan sprint (3 → 18 dic) y ruta completa"),
+            ("guides/plan-de-estudio.md", "Plan sprint de 15 días (referencia)"),
             ("guides/que-evalua-blend360.md", "Qué evalúa Blend360"),
         ]),
         ("Parte 1 · Razonamiento (30 min)", [
@@ -161,8 +162,9 @@ NAV = [
     {"id": "study-en", "lang": "en", "title": "Study", "contents": [
         ("estudiar.en.qmd", "Study map"),
         ("Start here", [
+            ("guides/plan-de-choque.en.md", "Crash plan: 3 days (exam on Dec 16)"),
             ("guides/estrategia-doble-examen.en.md", "Master strategy: win both exams"),
-            ("guides/plan-de-estudio.en.md", "Sprint plan (Dec 3 → 18) & full roadmap"),
+            ("guides/plan-de-estudio.en.md", "15-day sprint plan (reference)"),
             ("guides/que-evalua-blend360.en.md", "What Blend360 evaluates"),
         ]),
         ("Part 1 · Reasoning (30 min)", [

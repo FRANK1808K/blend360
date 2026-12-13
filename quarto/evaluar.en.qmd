@@ -15,7 +15,7 @@ Testing yourself is not the end of studying: it is the fastest way to learn. Cli
 <li class="b-step"><strong>Check (after each module)</strong><p>Answer the module's self-assessment and its exercises <em>without looking</em>. With 80 % or more, move to the next topic.</p></li>
 <li class="b-step"><strong>Timed practice (from week 2)</strong><p>Exercises by topic with a target time and the <a href="simulador/index.html">code lab</a>: 12 min per SQL query, 15 min per Python problem.</p></li>
 <li class="b-step"><strong>Mock exams per part (weeks 3, 6 and 7)</strong><p>30-minute reasoning, 40 technical questions in 50 minutes and the 5-query SQL challenge in 60 minutes.</p></li>
-<li class="b-step"><strong>Dress rehearsal (week 8)</strong><p>Reasoning 30 min + technical 90 min <em>back to back</em>, phone away, like December 18.</p></li>
+<li class="b-step"><strong>Dress rehearsal (week 8)</strong><p>Reasoning 30 min + technical 90 min <em>back to back</em>, phone away, like December 16.</p></li>
 </ol>
 
 ## Everything you have to test yourself

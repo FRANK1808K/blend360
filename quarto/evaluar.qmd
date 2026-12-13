@@ -13,7 +13,7 @@ Evaluarte no es el final del estudio: es la forma más rápida de aprender. Sube
 <li class="b-step"><strong>Comprobar (al terminar cada módulo)</strong><p>Responde la autoevaluación del final del módulo y sus ejercicios <em>sin mirar</em>. Con 80 % o más, pasa al siguiente tema.</p></li>
 <li class="b-step"><strong>Practicar con reloj (desde la semana 2)</strong><p>Ejercicios por tema con tiempo objetivo y el <a href="simulador/index.html">laboratorio de código</a>: 12 min por consulta SQL, 15 min por problema de Python.</p></li>
 <li class="b-step"><strong>Simulacros por parte (semanas 3, 6 y 7)</strong><p>Razonamiento de 30 min, técnico de 40 preguntas en 50 min y el reto de 5 consultas SQL en 60 min.</p></li>
-<li class="b-step"><strong>Ensayo general (semana 8)</strong><p>Razonamiento 30 min + técnico 90 min <em>seguidos</em>, con el celular lejos, como el 18 de diciembre.</p></li>
+<li class="b-step"><strong>Ensayo general (semana 8)</strong><p>Razonamiento 30 min + técnico 90 min <em>seguidos</em>, con el celular lejos, como el 16 de diciembre.</p></li>
 </ol>
 
 ## Todo lo que tienes para evaluarte

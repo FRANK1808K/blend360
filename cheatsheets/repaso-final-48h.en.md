@@ -1,10 +1,12 @@
-# Final review: the last 48 hours (December 16–17)
+# Final review: the last 48 hours (December 14–15)
 
 [Español](repaso-final-48h.md) · **English**
 
+> **Starting from zero?** Follow the [3-day crash plan](../guides/plan-de-choque.en.md): it includes these last hours. From this page, **Exam day** and **The 15 things people forget most** are the most useful parts.
+>
 > **Golden rule:** the last 48 hours are **not** for learning new things. They are for **reviewing, resting and arriving with a fresh mind**.
 
-## 48 hours before (December 16)
+## 48 hours before (December 14)
 
 | Block | What to do | Time |
 |---|---|---|
@@ -14,7 +16,7 @@
 | Afternoon | Review **only** the mistakes you wrote down in your mock exams | 45 min |
 | Evening | Flashcards (20 min) + read your self-introduction out loud | 30 min |
 
-## 24 hours before (December 17)
+## 24 hours before (December 15)
 
 - [ ] **At most 2 hours of light study:** cheat sheets + flashcards. Nothing new.
 - [ ] If the test is online: check your **computer, camera, microphone, Internet** and charger. Close apps that could interrupt you (updates, notifications).
@@ -22,7 +24,7 @@
 - [ ] Check the invitation email: **time (watch the time zone)**, link, platform and rules.
 - [ ] Light exercise, a light dinner and **7–8 hours of sleep**.
 
-## Exam day (December 18)
+## Exam day (December 16)
 
 - [ ] Have breakfast. Arrive or log in **15 minutes early**.
 - [ ] On your scratch paper write: the alphabet with numbers (A1…Z26) and the SQL order (`FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`).

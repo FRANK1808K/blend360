@@ -2,10 +2,12 @@
 
 [Español](plan-de-estudio.md) · **English**
 
+> **Date change:** the Blend360 test moved to **Wednesday, December 16**. If you are starting now, follow the **[3-day crash plan](plan-de-choque.en.md)** instead of this page. This plan stays as a reference.
+>
 > **Two wins in 15 days: surgical execution for both exams.**
 >
 > - **Recommended window Dec 11–13 (target: Saturday, Dec 12):** **AWS Certified AI Practitioner (AIF-C01)** retake targeting **780+ / 1000**.
-> - **Friday, December 18:** **Blend360 All Star** test (30-min abstract reasoning + 90-min technical test in English).
+> - **~~Friday, December 18~~ Wednesday, December 16:** **Blend360 All Star** test (30-min abstract reasoning + 90-min technical test in English).
 >
 > Read the **[Master dual-exam strategy](estrategia-doble-examen.en.md)** first so you exploit the 35 % syllabus overlap between AWS and Blend360. Every checkbox on this page is saved automatically in your browser.
 

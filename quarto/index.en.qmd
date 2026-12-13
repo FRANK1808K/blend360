@@ -13,17 +13,16 @@ sidebar: false
 <div class="b-hero-banner">December 2026 Final Sprint · <span>AWS AI Practitioner + Blend360 All Star</span></div>
 <div class="b-hero-body">
 <div class="b-hero-copy">
-<p class="b-h1" role="heading" aria-level="1"><span class="b-hl">Ace both exams</span> before December 18</p>
-<p class="b-lead">Unified training hub built to pass your <strong>AWS Certified AI Practitioner (AIF-C01)</strong> retake with room to spare and hit peak performance on <strong>December 18</strong> for the <strong>Blend360 All Star</strong> assessment. Connected theory, browser SQL/Python code lab, timed simulators, and local progress tracking.</p>
+<p class="b-h1" role="heading" aria-level="1"><span class="b-hl">Crash plan:</span> 3 days to the December 16 Blend360 test</p>
+<p class="b-lead">Everything you need to hit peak performance on <strong>Wednesday, December 16</strong> for the <strong>Blend360 All Star</strong> assessment. Starting from zero? Follow the crash plan: what to do on the 13th, 14th and 15th. Connected theory, browser SQL/Python code lab, timed simulators, and local progress tracking.</p>
 <div class="b-hero-cta">
-<a class="b-btn primary" href="guides/estrategia-doble-examen.en.html">Dual-exam strategy <span class="b-ico b-ico-arrow"></span></a>
-<a class="b-btn light" href="simulador-aif/index.html">AWS AIF-C01 Simulator <span class="b-ico b-ico-next"></span></a>
+<a class="b-btn primary" href="guides/plan-de-choque.en.html">3-day crash plan <span class="b-ico b-ico-arrow"></span></a>
 <a class="b-btn light" href="simulador/index.html">Blend360 Simulator + Lab <span class="b-ico b-ico-next"></span></a>
 </div>
 </div>
 <div class="b-hero-side b-countdowns">
 <div class="b-count aws" data-countdown="aws"><div class="b-count-num">Dec 12</div><div class="b-count-label">Mission 1 · AWS AI Practitioner (AIF-C01)</div></div>
-<div class="b-count blend" data-countdown="blend"><div class="b-count-num">Dec 18</div><div class="b-count-label">Mission 2 · Blend360 All Star Test</div></div>
+<div class="b-count blend" data-countdown="blend"><div class="b-count-num">Dec 16</div><div class="b-count-label">Mission 2 · Blend360 All Star Test</div></div>
 </div>
 </div>
 <div class="b-hero-strip four">
@@ -35,17 +34,17 @@ sidebar: false
 </section>
 ```
 
-<div class="b-section-head"><div><span class="b-kicker">Sprint roadmap · Dec 3 to Dec 18</span><h2>Today's mission</h2></div><p>The timeline automatically highlights the active sprint stage and today's exact priorities.</p></div>
+<div class="b-section-head"><div><span class="b-kicker">Sprint roadmap · Dec 3 to Dec 16</span><h2>Today's mission</h2></div><p>The timeline automatically highlights the active sprint stage and today's exact priorities.</p></div>
 
 <div class="b-timeline five">
 <div class="aws" data-phase="1">Dec 3–11 · Sprint A<br>AIF-C01 attack + Blend base</div>
 <div class="aws" data-phase="2">Dec 12 (target)<br>AWS AIF-C01 Exam</div>
-<div class="blend" data-phase="3">Dec 13–15 · Sprint B<br>100 % Blend360 immersion</div>
-<div data-phase="4">Dec 16–17<br>48h Review</div>
-<div class="blend" data-phase="5">Dec 18<br>Blend360 Exam</div>
+<div class="blend" data-phase="3">Dec 13–14 · Crash plan<br>SQL, Python and reasoning</div>
+<div data-phase="4">Dec 15<br>Theory + dress rehearsal</div>
+<div class="blend" data-phase="5">Dec 16<br>Blend360 Exam</div>
 </div>
 
-<div id="b-today" class="b-today">Open the [Dec 3 → 18 sprint plan](guides/plan-de-estudio.en.qmd) to see today's exact checklist.</div>
+<div id="b-today" class="b-today">Open the [3-day crash plan](guides/plan-de-choque.en.qmd) to see today's exact checklist.</div>
 
 <div class="b-section-head"><div><span class="b-kicker">Two wins, one system</span><h2>Your two battlefronts</h2></div><p>Prioritize by real exam weight and jump straight into the highest-return resources per hour.</p></div>
 
@@ -53,7 +52,7 @@ sidebar: false
 <div class="b-missions">
   <article class="b-mission aws">
     <div class="b-mission-top">
-      <span class="b-badge aws">Mission 1 · Pass before Dec 18</span>
+      <span class="b-badge aws">Mission 1 · AWS AIF-C01</span>
       <span class="b-mission-goal">Safe target: ≥ 85 % in mocks (780+/1000)</span>
     </div>
     <h3>AWS Certified AI Practitioner (AIF-C01 · v1.1 guide)</h3>
@@ -77,7 +76,7 @@ sidebar: false
 
   <article class="b-mission blend">
     <div class="b-mission-top">
-      <span class="b-badge blend">Mission 2 · Friday, December 18</span>
+      <span class="b-badge blend">Mission 2 · Wednesday, December 16</span>
       <span class="b-mission-goal">Safe target: ≥ 85 % technical + ≥ 24/30 reasoning</span>
     </div>
     <h3>Blend360 All Star Entrance Assessment (30 + 90 min)</h3>
@@ -120,9 +119,9 @@ sidebar: false
 
 | Assessment | Target date | Format | Safe goal | What it evaluates |
 |---|---|---|---|---|
-| **AWS Certified AI Practitioner (AIF-C01)** | **Before Dec 18** *(target: Dec 12, 2026)* | 65 questions · 90 min · pass mark 700/1000 | ≥ 85 % in mocks | AI/ML, GenAI, Bedrock & FM applications, responsible AI, security, pricing, and v1.1 additions (MCP / AgentCore) |
-| **Blend360 All Star: abstract reasoning** | **Dec 18, 2026** | 30 min (~1 min per figure) | ≥ 24 / 30 | Figure series, matrices, dominoes, rotations, counts, and alphanumeric sequences |
-| **Blend360 All Star: technical test** (in English) | **Dec 18, 2026** | 90 min (multiple choice + coding) | ≥ 85 % & SQL ≤ 12 min/query | SQL · Python & pandas · AWS & data analytics · algorithms & Big O · databases · statistics & ML |
+| **AWS Certified AI Practitioner (AIF-C01)** | **December 2026** *(target: Dec 12)* | 65 questions · 90 min · pass mark 700/1000 | ≥ 85 % in mocks | AI/ML, GenAI, Bedrock & FM applications, responsible AI, security, pricing, and v1.1 additions (MCP / AgentCore) |
+| **Blend360 All Star: abstract reasoning** | **Dec 16, 2026** | 30 min (~1 min per figure) | ≥ 24 / 30 | Figure series, matrices, dominoes, rotations, counts, and alphanumeric sequences |
+| **Blend360 All Star: technical test** (in English) | **Dec 16, 2026** | 90 min (multiple choice + coding) | ≥ 85 % & SQL ≤ 12 min/query | SQL · Python & pandas · AWS & data analytics · algorithms & Big O · databases · statistics & ML |
 
 <div class="b-section-head"><div><span class="b-kicker">High-score system</span><h2>The four-step method</h2></div></div>
 

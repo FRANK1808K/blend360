@@ -3,8 +3,8 @@
 **Español** · [English](README.en.md)
 
 [![Checks](https://github.com/FRANK1808K/blend360/actions/workflows/checks.yml/badge.svg)](https://github.com/FRANK1808K/blend360/actions/workflows/checks.yml)
-![Examen](https://img.shields.io/badge/examen-18%20dic%202026-043058)
-![AWS AIF-C01](https://img.shields.io/badge/AWS%20AIF--C01-dic%202026%20%28antes%20del%2018%29-FF9900?logo=amazonwebservices&logoColor=white)
+![Examen](https://img.shields.io/badge/examen-16%20dic%202026-043058)
+![AWS AIF-C01](https://img.shields.io/badge/AWS%20AIF--C01-dic%202026-FF9900?logo=amazonwebservices&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/idiomas-Espa%C3%B1ol%20%7C%20English-0b6e86)
 
 Repositorio de estudio para la prueba del **programa All Star (semillero) de Blend360 en Colombia**:
@@ -24,6 +24,8 @@ Cada documento existe **en español y en inglés**. Los ejercicios y simulacros 
 
 ## ¿Por dónde empiezo?
 
+> **¿El examen es el 16 de diciembre y aún no has estudiado?** Sigue el **[Plan de choque de 3 días](guides/plan-de-choque.md)**: qué hacer el 13, el 14 y el 15, qué saltarte y una chuleta con todo lo que tienes que recordar.
+
 | Tu situación | Empieza aquí |
 |---|---|
 | **Quiero ganar ambos exámenes (AWS + Blend360)** | [Estrategia maestra del doble examen](guides/estrategia-doble-examen.md) · [Sprint final 3 → 18 dic](guides/plan-de-estudio.md) |
@@ -31,6 +33,7 @@ Cada documento existe **en español y en inglés**. Los ejercicios y simulacros 
 | **Quiero medir mi nivel ya** | [Simulador interactivo](simulator/README.md) · [Simulacro técnico](simulacros/simulacro-tecnico-01.md) · [Simulacro de razonamiento](simulacros/simulacro-razonamiento-01.md) |
 | **Quiero practicar escribiendo código** | [Laboratorio del simulador](simulator/README.md#laboratorio-de-código): escribes SQL o Python en el navegador (también en el celular) y se corrige al instante |
 | **Mi inglés es A2 y me preocupa** | [Plan de inglés](english/README.md) → [cómo leer preguntas en inglés](english/como-leer-preguntas.md) |
+| **El examen es en 3 días y no he estudiado** | [Plan de choque de 3 días](guides/plan-de-choque.md) |
 | **El examen es en 2 días** | [Repaso final de 48 h](cheatsheets/repaso-final-48h.md) + [cheatsheets](cheatsheets/README.md) |
 
 ## Cómo usar los dos idiomas
@@ -139,6 +142,5 @@ La CI ([`checks.yml`](.github/workflows/checks.yml)) verifica en cada cambio que
 |---|---|
 | 3–11 dic 2026 | Sprint intensivo de reintento AWS AIF-C01 + mantenimiento Blend360 |
 | **11–13 dic 2026** | **Reintento AWS Certified AI Practitioner (AIF-C01)** (meta: sáb 12 dic) |
-| 13–15 dic 2026 | Inmersión total Blend360 All Star + ensayo general (30 + 90 min) |
-| 16–17 dic 2026 | Repaso final de 48 h |
-| **18 dic 2026** | **Prueba Blend360 All Star** |
+| 13–15 dic 2026 | [Plan de choque de 3 días](guides/plan-de-choque.md): SQL, Python, teoría y ensayo general (30 + 90 min) |
+| **16 dic 2026** | **Prueba Blend360 All Star** |
