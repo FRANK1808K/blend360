@@ -15,6 +15,23 @@
 | **Razonamiento abstracto** | 30 min | Series de figuras, matrices 3×3, dominós, cubos | Conocer las 8 reglas que se repiten (FORMA-CPR) y no gastar más de 60 s por figura |
 | **Prueba técnica** (en inglés) | 90 min | SQL · Python · AWS y datos · algoritmos · bases de datos · resolución de problemas | **SQL es lo que más pesa** (los candidatos reportan ~5 consultas, ~12 min cada una). Después Python con listas y diccionarios, y las preguntas teóricas de opción múltiple |
 
+## Cómo es TestGorilla (y qué cambia)
+
+La prueba se presenta en **[TestGorilla](https://www.testgorilla.com/)**. Esto es lo que dicen su centro de ayuda y sus páginas de pruebas:
+
+| Regla de TestGorilla | Qué haces tú |
+|---|---|
+| **No puedes volver** a una pregunta anterior. Si te saltas una, se pierde (cuenta como mala). | **Responde siempre** tu mejor opción antes de avanzar. Olvídate de "marcar y volver al final". |
+| La evaluación se arma con **varias pruebas cortas** (casi todas de **10 min**; las de código, de 10 a 30 min), cada una con su **cronómetro**, que no se pausa. | Mira el reloj de **cada** prueba, no el total. |
+| Puedes **descansar entre pruebas** cuando la plataforma lo ofrece, nunca dentro de una. | Entre prueba y prueba: agua, respirar 1 minuto, seguir. |
+| Muchas pruebas empiezan con **preguntas de práctica que no cuentan**. | Úsalas para entender los botones y el editor sin estrés. |
+| **Cámara:** toma fotos periódicas. Si sales de la pestaña o mueves el mouse fuera de la página, la pregunta se oculta y **el reloj sigue corriendo**. | **No abras el traductor** ni otra pestaña: queda registrado y pierdes tiempo. Practica leyendo en inglés sin traducir. Cierra todo lo demás antes de empezar. |
+| La prueba de **razonamiento abstracto** de TestGorilla es de **50 figuras en 10 minutos** (~12 s cada una) y se califica **comparándote con otros**: acertar 25 de 50 puede dejarte por encima del 85 % de los candidatos. | Velocidad: usa el **descarte de 15 s** (aísla un elemento, elimina opciones). No te angusties si no terminas: casi nadie termina. Blend360 puede combinarla con otras pruebas cognitivas hasta sumar 30 min. |
+| Las pruebas de **SQL de código** de TestGorilla usan **SQLite** (el mismo motor del laboratorio del simulador). Se califican con **casos de prueba ocultos** que incluyen casos borde. | Practica en el laboratorio sin miedo: la sintaxis es la misma. Revisa NULL, empates y "incluido el cero". Usa **exactamente** las columnas, los nombres y el orden que pide el enunciado: el corrector de TestGorilla no es tan flexible como el del simulador. |
+| En las de **Python de código** ves **algunos** casos de prueba; al entregar, se califica con **otros ocultos** (excepciones y casos borde). | Que pasen los casos visibles no basta: prueba tú lista vacía, un elemento, negativos y empates antes de entregar. |
+
+> **Pregunta al reclutador** (si aún puedes): qué pruebas de TestGorilla incluye la evaluación, si se permite **papel y lápiz** o calculadora y si hay un orden fijo. Mensaje en inglés: *"Could you tell me which TestGorilla tests the assessment includes, and whether scratch paper is allowed?"*
+
 ## Lo que NO vas a estudiar (y está bien)
 
 Para que no pierdas tiempo ni te angusties, **sáltate esto**:
@@ -29,9 +46,10 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 
 ## Antes de empezar (hoy, 15 minutos)
 
-- [ ] ★ Busca el **correo de citación** y anota: **hora exacta** (ojo con la zona horaria), **plataforma** (Coderbyte, HackerRank…), si hay **cámara** y si puedes usar **papel**.
+- [ ] ★ Busca el **correo de citación** y anota: **hora exacta** (ojo con la zona horaria), **pruebas de TestGorilla** que incluye (a veces el correo las lista), si hay **cámara** y si puedes usar **papel**.
 - [ ] Si no sabes qué motor de SQL usa la prueba ni si es de opción múltiple o de código, pregúntale al reclutador. Tienes un mensaje listo en inglés en [Qué evalúa Blend360](que-evalua-blend360.md).
 - [ ] Abre el [Simulador y laboratorio](../simulator/README.md) y en la portada elige **preguntas en inglés**: el examen real es en inglés y así te acostumbras.
+- [ ] **Regla para todos tus simulacros:** como en TestGorilla, **no uses el botón "Anterior" ni vuelvas a preguntas marcadas**, y no abras la traducción. Entrena como vas a jugar.
 
 ---
 
@@ -76,7 +94,7 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 - [ ] ★ **Python, lo esencial (45 min):** lee el [cheatsheet de Python](../cheatsheets/python.md) y, del [README de Python](../03-python/README.md), las partes **3** (listas, sets, diccionarios), **7** (herramientas que ahorran tiempo) y **10** (mutabilidad, la trampa #1).
 - [ ] ★ **Python en el laboratorio (2 h):** en el **Laboratorio Python** del simulador, en este orden: `reverse_string`, `is_palindrome`, `fizzbuzz`, `remove_duplicates`, `word_frequency`, `are_anagrams`, `second_largest`, `count_by`, `average_by`, `top_n`, `two_sum`, `valid_parentheses`, `binary_search`, `max_profit`. Máximo 10 minutos por ejercicio; si no sale, mira la solución y repítela.
 - [ ] ★ **Algoritmos (1 h):** lee el [cheatsheet de algoritmos](../cheatsheets/algoritmos.md) y, del [README de algoritmos](../04-algoritmos-y-estructuras/README.md), las partes **1** (Big O), **2** (estructuras) y **7** (trazado de pseudocódigo: sale mucho en opción múltiple).
-- [ ] **Razonamiento (45 min):** otro simulacro de **Razonamiento abstracto** (salen preguntas nuevas) + revisión de errores. Meta: subir el puntaje de ayer.
+- [ ] **Razonamiento (45 min):** otro simulacro de **Razonamiento abstracto** (salen preguntas nuevas) + revisión de errores. Esta vez **ve rápido** (~20 s por figura) y sin volver atrás, como en TestGorilla. Meta: subir el puntaje de ayer.
 - [ ] Antes de dormir: rehaz de memoria el **SQL 26** (mejor pagado por departamento) en papel.
 
 ---
@@ -109,11 +127,12 @@ Para que no pierdas tiempo ni te angusties, **sáltate esto**:
 - [ ] Desayuna. Repasa **solo** tu lista de errores y la chuleta (15 min). Nada nuevo.
 - [ ] Conéctate **15 minutos antes**.
 - [ ] En el borrador escribe: el alfabeto con números **A1 B2 C3 … Z26**, el orden SQL `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY` y las letras **FORMA-CPR**.
-- [ ] **Razonamiento (30 min):** máximo **60 s por figura**. Mira primero las opciones (te dicen qué cambia), aísla un elemento y descarta. Si no ves la regla → **marca, responde algo y sigue**. A los 15 minutos deberías ir por la mitad.
-- [ ] **Técnica (90 min):** recorre todas las preguntas primero y **empieza por las fáciles**. En SQL, máximo ~12 min por consulta: entrega **algo que funcione** y luego mejora. Revisa los casos borde: NULL, empates, lista vacía.
+- [ ] **Razonamiento:** mira primero las opciones (te dicen qué cambia), aísla un elemento y descarta. Si no ves la regla en pocos segundos → **responde tu mejor opción y sigue**: no hay vuelta atrás. Si es la prueba de 50 figuras en 10 minutos, ve rápido: no hace falta terminarla para quedar bien.
+- [ ] **Técnica:** cada prueba tiene su reloj. En las de código, primero haz que pasen **los casos visibles**, luego revisa los casos borde (NULL, empates, lista vacía) y entrega **antes** de que se acabe el tiempo. Usa las columnas y los nombres exactos que pide el enunciado.
 - [ ] **Inglés:** lee primero la **última oración** (lo que piden). Busca NOT, EXCEPT, LEAST, at least. No traduzcas palabra por palabra.
-- [ ] No dejes nada en blanco si los errores no restan.
-- [ ] Si una pregunta te bloquea, respira y sáltala: **una pregunta no define el resultado**.
+- [ ] **Nunca dejes una pregunta en blanco:** en TestGorilla, saltarla cuenta como mala.
+- [ ] **No salgas de la pestaña** ni abras el traductor: la pregunta se oculta y el reloj sigue.
+- [ ] Si una pregunta te bloquea, respira, marca tu mejor opción y sigue: **una pregunta no define el resultado**.
 
 ---
 

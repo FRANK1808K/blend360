@@ -15,6 +15,23 @@
 | **Abstract reasoning** | 30 min | Figure series, 3×3 matrices, dominoes, cubes | Knowing the 8 rules that keep coming back (FORMA-CPR) and spending no more than 60 s per figure |
 | **Technical test** (in English) | 90 min | SQL · Python · AWS and data · algorithms · databases · problem solving | **SQL weighs the most** (candidates report ~5 queries, ~12 min each). Then Python with lists and dictionaries, and the multiple-choice theory questions |
 
+## What TestGorilla is like (and what changes)
+
+The test is taken on **[TestGorilla](https://www.testgorilla.com/)**. This is what its help center and test pages say:
+
+| TestGorilla rule | What you do |
+|---|---|
+| You **cannot go back** to a previous question. If you skip one, it is lost (it counts as wrong). | **Always answer** your best option before moving on. Forget "flag it and come back at the end". |
+| The assessment is made of **several short tests** (most are **10 min**; coding tests are 10 to 30 min), each with its own **timer**, which cannot be paused. | Watch the timer of **each** test, not the total. |
+| You can **take breaks between tests** when the platform offers it, never inside a test. | Between tests: water, breathe for 1 minute, keep going. |
+| Many tests start with **practice questions that do not count**. | Use them to learn the buttons and the editor without stress. |
+| **Camera:** it takes periodic snapshots. If you leave the tab or move the mouse outside the page, the question is hidden and **the timer keeps running**. | **Do not open a translator** or another tab: it is recorded and you lose time. Practice reading in English without translating. Close everything else before you start. |
+| TestGorilla's **abstract reasoning** test has **50 figures in 10 minutes** (~12 s each) and is scored **against other candidates**: getting 25 of 50 right can put you above 85 % of candidates. | Speed: use the **15-second elimination** (isolate one element, eliminate options). Do not panic if you do not finish: almost nobody does. Blend360 may combine it with other cognitive tests to add up to 30 min. |
+| TestGorilla's **SQL coding** tests use **SQLite** (the same engine as the simulator's lab). They are graded with **hidden test cases** that include edge cases. | Practice in the lab with confidence: the syntax is the same. Check NULL, ties and "including zero". Use **exactly** the columns, names and order the question asks for: TestGorilla's checker is not as flexible as the simulator's. |
+| In the **Python coding** tests you see **some** test cases; when you submit, it is graded on **other, hidden** ones (exceptions and edge cases). | Passing the visible cases is not enough: test an empty list, one element, negatives and ties yourself before submitting. |
+
+> **Ask the recruiter** (if you still can): which TestGorilla tests the assessment includes, whether **scratch paper** or a calculator is allowed, and whether the order is fixed: *"Could you tell me which TestGorilla tests the assessment includes, and whether scratch paper is allowed?"*
+
 ## What you will NOT study (and that is fine)
 
 So you do not waste time or worry, **skip this**:
@@ -29,9 +46,10 @@ So you do not waste time or worry, **skip this**:
 
 ## Before you start (today, 15 minutes)
 
-- [ ] ★ Find the **invitation email** and write down: the **exact time** (watch the time zone), the **platform** (Coderbyte, HackerRank…), whether there is a **camera** and whether you may use **paper**.
+- [ ] ★ Find the **invitation email** and write down: the **exact time** (watch the time zone), the **TestGorilla tests** it includes (the email sometimes lists them), whether there is a **camera** and whether you may use **paper**.
 - [ ] If you do not know which SQL engine the test uses, or whether it is multiple choice or coding, ask the recruiter. There is a ready-made message in English in [What Blend360 assesses](que-evalua-blend360.en.md).
 - [ ] Open the [Simulator and code lab](../simulator/README.en.md) and on the home screen choose **questions in English**: the real exam is in English, so get used to it.
+- [ ] **Rule for all your mocks:** like on TestGorilla, **do not use the "Previous" button or go back to flagged questions**, and do not open the translation. Train the way you will play.
 
 ---
 
@@ -76,7 +94,7 @@ So you do not waste time or worry, **skip this**:
 - [ ] ★ **Python essentials (45 min):** read the [Python cheat sheet](../cheatsheets/python.en.md) and, in the [Python README](../03-python/README.en.md), parts **3** (lists, sets, dictionaries), **7** (time-saving tools) and **10** (mutability, trap #1).
 - [ ] ★ **Python in the lab (2 h):** in the simulator's **Python lab**, in this order: `reverse_string`, `is_palindrome`, `fizzbuzz`, `remove_duplicates`, `word_frequency`, `are_anagrams`, `second_largest`, `count_by`, `average_by`, `top_n`, `two_sum`, `valid_parentheses`, `binary_search`, `max_profit`. At most 10 minutes per exercise; if it does not work, look at the solution and redo it.
 - [ ] ★ **Algorithms (1 h):** read the [algorithms cheat sheet](../cheatsheets/algoritmos.en.md) and, in the [algorithms README](../04-algoritmos-y-estructuras/README.en.md), parts **1** (Big O), **2** (data structures) and **7** (tracing pseudocode: common in multiple choice).
-- [ ] **Reasoning (45 min):** another **Abstract reasoning** mock (you get new questions) + review your mistakes. Goal: beat yesterday's score.
+- [ ] **Reasoning (45 min):** another **Abstract reasoning** mock (you get new questions) + review your mistakes. This time **go fast** (~20 s per figure) and never go back, like on TestGorilla. Goal: beat yesterday's score.
 - [ ] Before bed: rewrite **SQL 26** (highest paid per department) from memory on paper.
 
 ---
@@ -109,11 +127,12 @@ So you do not waste time or worry, **skip this**:
 - [ ] Have breakfast. Review **only** your mistake list and the cheat sheet (15 min). Nothing new.
 - [ ] Log in **15 minutes early**.
 - [ ] On scratch paper write: the alphabet with numbers **A1 B2 C3 … Z26**, the SQL order `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY` and the letters **FORMA-CPR**.
-- [ ] **Reasoning (30 min):** at most **60 s per figure**. Look at the options first (they tell you what changes), isolate one element and eliminate. If you do not see the rule → **flag it, answer something and move on**. At 15 minutes you should be halfway.
-- [ ] **Technical (90 min):** skim all the questions first and **start with the easy ones**. In SQL, at most ~12 min per query: submit **something that works**, then improve it. Check the edge cases: NULL, ties, empty list.
+- [ ] **Reasoning:** look at the options first (they tell you what changes), isolate one element and eliminate. If you do not see the rule within a few seconds → **answer your best option and move on**: there is no going back. If it is the 50-figures-in-10-minutes test, go fast: you do not need to finish it to do well.
+- [ ] **Technical:** each test has its own timer. In the coding tests, first make **the visible cases** pass, then check the edge cases (NULL, ties, empty list) and submit **before** time runs out. Use the exact columns and names the question asks for.
 - [ ] **English:** read the **last sentence** first (what they ask for). Look for NOT, EXCEPT, LEAST, at least. Do not translate word by word.
-- [ ] Leave nothing blank if wrong answers do not cost points.
-- [ ] If a question blocks you, breathe and skip it: **one question does not decide the result**.
+- [ ] **Never leave a question blank:** on TestGorilla, skipping counts as wrong.
+- [ ] **Do not leave the tab** or open a translator: the question is hidden and the timer keeps running.
+- [ ] If a question blocks you, breathe, pick your best option and move on: **one question does not decide the result**.
 
 ---
 

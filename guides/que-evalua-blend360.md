@@ -32,7 +32,7 @@
 | **Pruebas de lógica y razonamiento abstracto** | En **Bogotá (mayo de 2026)**, un candidato las describe como **"bastante exigentes"**, después del filtro de RR. HH. | Glassdoor |
 | **Evaluación técnica online** | Unas **2 horas**, con **2 problemas de Python (o R) y 2 de SQL** (perfil de data science) | Interview Query |
 | SQL bajo presión | Un candidato a BI Analyst reporta SQL de nivel **difícil**, ~**12 minutos por pregunta**, 5 preguntas, "no deja margen de error" | Glassdoor |
-| Plataforma | Un candidato menciona un **reto de SQL en Coderbyte** | Glassdoor |
+| Plataforma | Un candidato menciona un **reto de SQL en Coderbyte**. En la convocatoria de diciembre de 2026 la prueba es en **TestGorilla** (ver el [plan de choque](plan-de-choque.md#cómo-es-testgorilla-y-qué-cambia)) | Glassdoor · citación |
 | Entrevistas técnicas | JOINs, **funciones de ventana**, estadística/ML (según el perfil) y pruebas de herramientas BI (Tableau, Power BI) | Glassdoor, Interview Query |
 | Entrevistas de comportamiento | "Cuéntame de ti y de tu proyecto más importante", trabajo en equipo, desacuerdos con colegas, cómo optimizaste tu código | Glassdoor, Scoutify |
 | Presentación | Algunas reseñas mencionan presentar un proyecto o caso | Glassdoor, Interview Query |

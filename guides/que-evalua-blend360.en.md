@@ -32,7 +32,7 @@
 | **Logic and abstract reasoning tests** | In **Bogotá (May 2026)**, a candidate describes them as **"quite demanding"**, after the HR screening | Glassdoor |
 | **Online technical assessment** | About **2 hours**, with **2 Python (or R) problems and 2 SQL problems** (data science profile) | Interview Query |
 | SQL under pressure | A BI Analyst candidate reports **hard** SQL, about **12 minutes per question**, 5 questions, "it doesn't let you make mistakes" | Glassdoor |
-| Platform | One candidate mentions a **SQL challenge on Coderbyte** | Glassdoor |
+| Platform | One candidate mentions a **SQL challenge on Coderbyte**. In the December 2026 round the test is on **TestGorilla** (see the [crash plan](plan-de-choque.en.md#what-testgorilla-is-like-and-what-changes)) | Glassdoor · invitation |
 | Technical interviews | JOINs, **window functions**, statistics/ML (depending on the profile) and BI tool tests (Tableau, Power BI) | Glassdoor, Interview Query |
 | Behavioral interviews | "Tell me about yourself and your most impactful project", teamwork, disagreements with colleagues, how you optimized your code | Glassdoor, Scoutify |
 | Presentation | Some reviews mention presenting a project or a case | Glassdoor, Interview Query |
