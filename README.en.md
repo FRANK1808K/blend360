@@ -2,7 +2,7 @@
 
 [Español](README.md) · **English**
 
-[![Checks](https://github.com/FRANK1808K/prep-semillero-26/actions/workflows/checks.yml/badge.svg)](https://github.com/FRANK1808K/prep-semillero-26/actions/workflows/checks.yml)
+[![Checks](https://github.com/FRANK1808K/rep-semillero-26/actions/workflows/checks.yml/badge.svg)](https://github.com/FRANK1808K/rep-semillero-26/actions/workflows/checks.yml)
 ![Exam](https://img.shields.io/badge/exam-Dec%2016%2C%202026-043058)
 ![AWS AIF-C01](https://img.shields.io/badge/AWS%20AIF--C01-Dec%202026-FF9900?logo=amazonwebservices&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-English%20%7C%20Espa%C3%B1ol-0b6e86)
@@ -18,7 +18,7 @@ Every document exists in **English and Spanish**. The exercises and mock exams a
 
 > **Disclaimer:** community study material, **unofficial** and not affiliated with Blend360. All questions are original. What is known about the hiring process comes from public candidate reviews ([see the research](guides/que-evalua-blend360.en.md)).
 
-**Online, nothing to install (also on your phone):** [Study hub website](https://frank1808k.github.io/prep-semillero-26/index.en.html) (all the material organised into *Study · Assess · Review*, search, light/dark mode, **saved progress**) · [Simulator + code lab](https://frank1808k.github.io/prep-semillero-26/simulador/) · [AIF-C01 simulator](https://frank1808k.github.io/prep-semillero-26/simulador-aif/)
+**Online, nothing to install (also on your phone):** [Study hub website](https://frank1808k.github.io/rep-semillero-26/index.en.html) (all the material organised into *Study · Assess · Review*, search, light/dark mode, **saved progress**) · [Simulator + code lab](https://frank1808k.github.io/rep-semillero-26/simulador/) · [AIF-C01 simulator](https://frank1808k.github.io/rep-semillero-26/simulador-aif/)
 
 ---
 
@@ -62,7 +62,7 @@ Every document exists in **English and Spanish**. The exercises and mock exams a
 ## Practice
 
 ```bash
-git clone https://github.com/FRANK1808K/prep-semillero-26.git && cd prep-semillero-26
+git clone https://github.com/FRANK1808K/rep-semillero-26.git && cd rep-semillero-26
 
 # SQL: create the practice database and open a console
 cd 02-sql && python3 setup_db.py --shell
@@ -78,7 +78,7 @@ cd ../04-algoritmos-y-estructuras && python3 test_problemas.py
 
 ## Study website (Quarto)
 
-The [study hub](https://frank1808k.github.io/prep-semillero-26/index.en.html) brings the whole repository together in a site built with [Quarto](https://quarto.org/), organised by goal:
+The [study hub](https://frank1808k.github.io/rep-semillero-26/index.en.html) brings the whole repository together in a site built with [Quarto](https://quarto.org/), organised by goal:
 
 | Section | What it contains |
 |---|---|

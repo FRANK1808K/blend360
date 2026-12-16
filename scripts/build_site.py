@@ -35,8 +35,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PROJECT = ROOT / "quarto"
 # Staging folder outside the repository (it may live in a synced drive) / Carpeta de preparación fuera del repositorio.
 STAGE = Path(os.environ.get("B360_STAGE") or Path(tempfile.gettempdir()) / "blend360-site")
-REPO_BLOB = "https://github.com/FRANK1808K/prep-semillero-26/blob/HEAD/"
-REPO_TREE = "https://github.com/FRANK1808K/prep-semillero-26/tree/HEAD/"
+REPO_BLOB = "https://github.com/FRANK1808K/rep-semillero-26/blob/HEAD/"
+REPO_TREE = "https://github.com/FRANK1808K/rep-semillero-26/tree/HEAD/"
 SKIP_DIRS = {".git", ".github", ".agents", "node_modules", "_build", "_site", "quarto", ".quarto"}
 # Markdown that is not a study page (it opens on GitHub) / Markdown que no es página de estudio (se abre en GitHub).
 NOT_PAGES = {"README.md", "README.en.md", "aws-ai-practitioner/CONTRIBUTING.md", "aws-ai-practitioner/labs/template.md"}
