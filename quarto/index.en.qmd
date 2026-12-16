@@ -17,6 +17,7 @@ sidebar: false
 <p class="b-lead">Everything you need to hit peak performance on <strong>Wednesday, December 16</strong> for the <strong>Blend360 All Star</strong> assessment. Starting from zero? Follow the crash plan: what to do on the 13th, 14th and 15th. Connected theory, browser SQL/Python code lab, timed simulators, and local progress tracking.</p>
 <div class="b-hero-cta">
 <a class="b-btn primary" href="guides/examen-manana.en.html">Express guide: the 6 tests <span class="b-ico b-ico-arrow"></span></a>
+<a class="b-btn primary" href="tutor/index.html">Tutor mock exam: all 6 tests (Spanish) <span class="b-ico b-ico-arrow"></span></a>
 <a class="b-btn light" href="simulador/index.html">Blend360 Simulator + Lab <span class="b-ico b-ico-next"></span></a>
 </div>
 </div>

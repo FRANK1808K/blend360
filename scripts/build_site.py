@@ -418,6 +418,8 @@ def stage() -> None:
     for src, dest in APPS.items():
         (STAGE / dest).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / src, STAGE / dest)
+    # The tutor simulator ships with its Python/SQL engines / El simulacro con tutor incluye sus motores Python/SQL.
+    shutil.copytree(ROOT / "tutor", STAGE / "tutor", dirs_exist_ok=True)
     # The old MkDocs guide lived at /guia/ / La antigua guía MkDocs vivía en /guia/.
     for path, target in (("guia/index.html", "../"), ("guia/en/index.html", "../../index.en.html")):
         (STAGE / path).parent.mkdir(parents=True, exist_ok=True)
@@ -435,7 +437,7 @@ def check_links(site: Path) -> list:
     errors, ids = [], {}
     href = re.compile(r'<a [^>]*href="([^"]+)"')
     for page in sorted(site.rglob("*.html")):
-        if {"site_libs", "simulador", "simulador-aif", "guia"} & set(page.relative_to(site).parts):
+        if {"site_libs", "simulador", "simulador-aif", "guia", "tutor"} & set(page.relative_to(site).parts):
             continue
         html = page.read_text(encoding="utf-8")
         for link in href.findall(html):

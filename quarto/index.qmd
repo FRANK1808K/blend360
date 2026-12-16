@@ -16,6 +16,7 @@ sidebar: false
 <p class="b-lead">Todo para llegar afilado al <strong>miércoles 16 de diciembre</strong> a la prueba de <strong>Blend360 All Star</strong>. ¿Empiezas de cero? Sigue el plan de choque: qué hacer el 13, el 14 y el 15. Teoría conectada, laboratorio SQL/Python, simuladores cronometrados y progreso guardado en tu navegador.</p>
 <div class="b-hero-cta">
 <a class="b-btn primary" href="guides/examen-manana.html">Guía express: las 6 pruebas <span class="b-ico b-ico-arrow"></span></a>
+<a class="b-btn primary" href="tutor/index.html">Simulacro con tutor: las 6 pruebas <span class="b-ico b-ico-arrow"></span></a>
 <a class="b-btn light" href="simulador/index.html">Simulador + Lab Blend360 <span class="b-ico b-ico-next"></span></a>
 </div>
 </div>

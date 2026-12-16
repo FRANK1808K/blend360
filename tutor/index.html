@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulacro con tutor</title>
+<meta name="claude:search" content="Simulador de las seis pruebas de admisión en TestGorilla (razonamiento abstracto, algoritmos, SQLite, arreglos, AWS y resolución de problemas) con un tutor que corrige al instante. Cada error trae una mini-lección, una pregunta gemela del mismo concepto y un repaso más adelante. Tiene modo tutor y modo examen real con cronómetro por prueba, editor de Python y de SQL que se ejecutan en el navegador. Parecido a un banco de preguntas o a un entrenador de exámenes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Questrial&family=Libre+Franklin:wght@600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffe3dc,#1c1512);--card:light-dark(#fff6f2,#2a201c);--ink:light-dark(#1a1817,#f6ebe6);--soft:light-dark(#5d524d,#c7b6ae);
+--line:light-dark(#efc4b8,#4a3a33);--teal:light-dark(#0d7680,#3fb6c0);--teal-bg:light-dark(#d5efef,#123a3d);--red:light-dark(#990f3d,#f2648f);--red-bg:light-dark(#fbd3dc,#4a1426);
+--code:light-dark(#1f1a18,#120d0b);--codeink:#f3e9e4;--gold:light-dark(#b25d00,#f0a44a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Century Gothic","Questrial",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Century Gothic","Libre Franklin",sans-serif;font-weight:800;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(24px,3.6vw,32px)}h3{font-size:19px}
+p{margin:0 0 .8em}
+code,pre,textarea.ed{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+code{background:color-mix(in srgb,var(--teal) 13%,transparent);padding:1px 5px;border-radius:5px;font-size:.9em;overflow-wrap:anywhere}
+pre{background:var(--code);color:var(--codeink);padding:14px 16px;border-radius:12px;overflow-x:auto;font-size:15px;line-height:1.5;margin:0 0 14px}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1080px;margin:0 auto}
+.col{max-width:820px;margin:0 auto}
+button,.btn{font:inherit;font-size:16px;min-height:46px;padding:10px 18px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-weight:600;transition:transform .15s,background .15s}
+button:hover{transform:translateY(-1px)}button:focus-visible,textarea:focus-visible,.opt:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+button.pri{background:var(--ink);color:var(--bg)}button.tl{background:var(--teal);border-color:var(--teal);color:#fff}
+button:disabled{opacity:.45;cursor:not-allowed;transform:none}.opt:disabled{opacity:1;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.muted{color:var(--soft)}.small{font-size:14px}
+/* header */
+header.bar{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--bg);padding-block:10px}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:21}
+header.bar .in{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header.bar b{font-family:"Century Gothic","Libre Franklin",sans-serif;font-size:17px}
+.clock{font-family:"JetBrains Mono",monospace;font-size:20px;font-weight:600;padding:4px 12px;border-radius:10px;background:color-mix(in srgb,var(--bg) 14%,transparent)}
+.clock.low{background:var(--red);color:#fff}
+.pbar{height:6px;background:color-mix(in srgb,var(--bg) 25%,transparent);border-radius:9px;overflow:hidden;margin-top:8px}.pbar i{display:block;height:100%;background:var(--teal);transition:width .4s}
+header.bar button{border-color:var(--bg);color:var(--bg);min-height:38px;padding:4px 12px;font-size:14px}
+/* hero */
+.hero{padding-block:clamp(28px,5vw,60px) 10px}
+.track{display:flex;gap:4px;margin:22px 0 8px;height:118px;align-items:stretch}
+.track div{border-radius:10px;padding:10px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;line-height:1.2;overflow:hidden;cursor:pointer;transition:transform .2s}
+.track div:hover{transform:translateY(-3px)}
+.track b{font-size:22px;font-family:"Libre Franklin",sans-serif}
+.track span{overflow-wrap:anywhere}
+@media(max-width:620px){.track{flex-direction:column;height:auto}.track div{flex-direction:row;align-items:center;min-height:44px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin-bottom:4px}
+.best{font-family:"Libre Franklin",sans-serif;font-size:30px;font-weight:800}
+.cta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:22px 0}
+.cta button{min-height:74px;font-size:18px;text-align:left;padding:14px 18px}
+.cta button small{display:block;font-weight:400;font-size:14px;opacity:.85}
+section.band{padding-block:clamp(22px,4vw,44px)}
+/* question */
+.qwrap{padding-block:24px 60px}
+.qmeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.chip.tw{background:var(--gold);color:#fff;border-color:var(--gold)}.chip.rv{background:var(--teal);color:#fff;border-color:var(--teal)}
+.qtext{font-size:20px;line-height:1.45;margin-bottom:14px}
+.opts{display:grid;gap:10px;margin:8px 0 18px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;min-height:54px;padding:12px 14px;border:2px solid var(--line);background:var(--card);border-radius:14px;font-weight:500}
+.opt .k{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid currentColor;font-weight:800;font-size:14px}
+.opt code{white-space:pre-wrap}
+.opt.sel{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
+.opt.ok{border-color:var(--teal);background:var(--teal-bg)}.opt.bad{border-color:var(--red);background:var(--red-bg)}
+.vopts{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:560px){.vopts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vopts .opt{flex-direction:column;align-items:center}
+.seq{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}
+.tile{width:92px;background:var(--card);border:2px solid var(--line);border-radius:12px;color:var(--ink);padding:4px}
+.tile.q{display:grid;place-items:center;font-size:40px;font-weight:800;color:var(--teal);border-style:dashed;min-height:100px}
+.tile svg{display:block;width:100%;height:auto}
+.vopts .tile{border:0;background:none;width:86px}
+/* feedback */
+.fb{border-radius:16px;padding:18px;margin:6px 0 18px;border:2px solid}
+.fb.ok{background:var(--teal-bg);border-color:var(--teal)}.fb.bad{background:var(--red-bg);border-color:var(--red)}
+.fb h3{font-size:22px}
+.lesson{background:var(--card);border-left:6px solid var(--gold);border-radius:12px;padding:14px 16px;margin-top:12px}
+.lesson h4{margin:0 0 6px;font-size:17px}
+.ai{display:none}body.ai .ai{display:initial}
+.aiout{white-space:pre-wrap;background:var(--card);border:1px dashed var(--teal);border-radius:12px;padding:14px;margin-top:12px}
+.aiout:empty{display:none}
+/* code tasks */
+textarea.ed{width:100%;min-height:220px;font-size:15px;line-height:1.5;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--code);color:var(--codeink);resize:vertical;tab-size:4}
+.res{margin:12px 0;overflow-x:auto}
+.res table{border-collapse:collapse;font-size:14px;min-width:100%}
+.res th,.res td{border:1px solid var(--line);padding:5px 9px;text-align:left;white-space:nowrap}
+.res th{background:var(--card)}
+.tests{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px}
+.tests li{padding:8px 12px;border-radius:10px;font-size:14px;font-family:"JetBrains Mono",monospace;overflow-wrap:anywhere}
+.tests li.p{background:var(--teal-bg)}.tests li.f{background:var(--red-bg)}
+details{margin:10px 0}summary{cursor:pointer;font-weight:600;min-height:32px}
+.schema{font-size:14px}
+/* results */
+.big{font-family:"Libre Franklin",sans-serif;font-size:clamp(56px,10vw,96px);font-weight:800;line-height:1;color:var(--teal)}
+.bars{display:grid;gap:8px;margin:14px 0}
+.bars .b{display:grid;grid-template-columns:minmax(0,190px) 1fr 54px;gap:10px;align-items:center;font-size:14px}
+.bars .t{height:16px;background:var(--card);border-radius:9px;overflow:hidden;border:1px solid var(--line)}
+.bars .t i{display:block;height:100%;background:var(--teal)}
+.bars .t i.lo{background:var(--red)}.bars .t i.mid{background:var(--gold)}
+@media(max-width:520px){.bars .b{grid-template-columns:1fr 46px}.bars .b .t{grid-column:1/-1;grid-row:2}}
+.warn{background:var(--red);color:#fff;padding:10px 14px;border-radius:12px;margin-bottom:12px;font-weight:600}
+/* drawer */
+#tutorBtn{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--teal);color:#fff;border-color:var(--teal);border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#drawer{position:fixed;right:0;bottom:0;z-index:40;width:min(440px,100%);max-height:80vh;display:flex;flex-direction:column;background:var(--card);border:2px solid var(--ink);border-radius:18px 18px 0 0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+#chat{flex:1;overflow-y:auto;display:grid;gap:8px;margin:8px 0;align-content:start}
+#chat .m{padding:10px 12px;border-radius:12px;white-space:pre-wrap;font-size:15px}
+#chat .u{background:var(--teal-bg);justify-self:end;max-width:90%}#chat .a{background:var(--bg);max-width:95%}
+#chatIn{width:100%;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+.lessons-list .lesson{margin-top:10px}
+.fade{animation:fd .35s ease}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+kbd{font-family:"JetBrains Mono",monospace;font-size:12px;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:var(--card)}
+</style>
+</head>
+<body>
+
+<header class="bar wrap" id="bar" hidden>
+  <div class="in">
+    <div><b id="barTitle">Simulacro</b> <span class="small" id="barSub"></span></div>
+    <div class="row"><span class="clock" id="clock">00:00</span><button id="quit" type="button">Salir</button></div>
+  </div>
+  <div class="in"><div class="pbar"><i id="pfill" style="width:0"></i></div></div>
+</header>
+
+<main id="app">
+  <section class="hero wrap"><div class="in"><h1>Simulacro con tutor</h1><p>Cargando…</p></div></section>
+</main>
+
+<button id="tutorBtn" class="ai" type="button">Pregúntale al tutor</button>
+<div id="drawer" hidden>
+  <div class="row" style="justify-content:space-between"><h3 style="margin:0">Tutor IA</h3><button id="drawerX" type="button" style="min-height:38px">Cerrar</button></div>
+  <p class="small muted" style="margin:4px 0 0">Pregunta lo que no entiendas. El tutor ve la pregunta en la que estás.</p>
+  <div id="chat"></div>
+  <form id="chatForm" class="row" style="flex-wrap:nowrap"><input id="chatIn" autocomplete="off" placeholder="Ej: ¿qué es un LEFT JOIN?"><button class="tl" type="submit">Enviar</button></form>
+</div>
+
+<script src="bank.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const app = $("#app");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get(k, d) { try { const v = localStorage.getItem("sim6." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("sim6." + k, JSON.stringify(v)); } catch (e) {} } };
+const fmt = s => { s = Math.max(0, Math.round(s)); return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
+
+const TESTS = [
+  { id: "abs", name: "Razonamiento abstracto", min: 30, color: "#0d7680", tags: ["x-rot","x-dots","x-fill","x-corner","x-shape","x-num","x-let"],
+    tips: ["30 minutos. Series de figuras y de números.", "Busca UNA regla a la vez: giro, conteo, relleno, posición, forma.", "Si en 60 segundos no la ves, marca la más probable y sigue."] },
+  { id: "algo", name: "Algoritmos básicos", min: 15, color: "#990f3d", tags: ["a-mod","a-loop","a-while","a-cond","a-func","a-str","a-rec","a-big","a-dict","a-sort"],
+    tips: ["15 minutos. Lees código y dices qué imprime.", "Haz una tablita con el valor de cada variable en cada vuelta.", "range(a, b) NO incluye b. return termina la función."] },
+  { id: "sql", name: "SQLite: operaciones básicas", min: 20, color: "#5b3fa0", tags: ["s-select","s-agg","s-join","s-null","s-dml","s-ddl","s-lite","s-sub"],
+    tips: ["20 minutos. Preguntas y consultas que escribes tú.", "Orden: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.", "Se califica el RESULTADO, no la forma: cualquier consulta correcta vale."] },
+  { id: "arr", name: "Estructuras de datos: arreglos", min: 35, color: "#b25d00", tags: ["r-idx","r-slice","r-mut","r-alias","r-2d","r-comp","r-cost","r-pat"],
+    tips: ["35 minutos. La más larga: preguntas y funciones para escribir.", "En el código, prueba primero con los casos visibles; luego piensa en los casos borde (lista vacía, un elemento, repetidos).", "Una solución que pasa algunos casos suma puntos: entrega algo."] },
+  { id: "aws", name: "AWS", min: 10, color: "#2f6b2f", tags: ["w-shared","w-compute","w-storage","w-db","w-iam","w-global","w-price","w-mon","w-net","w-ai"],
+    tips: ["10 minutos. Conceptos de la nube.", "Asocia cada servicio con UNA palabra: S3 = archivos, EC2 = servidor, Lambda = sin servidor, RDS = SQL, IAM = permisos.", "Busca la palabra clave del enunciado: \"más barato\", \"sin servidores\", \"auditoría\"."] },
+  { id: "prob", name: "Resolución de problemas", min: 9, color: "#1a1817", tags: ["p-pct","p-time","p-rate","p-prop","p-avg","p-logic","p-order","p-speed"],
+    tips: ["9 minutos. Poco tiempo: unos 60 segundos por pregunta.", "Ten papel y lápiz. Escribe los datos antes de calcular.", "En lógica, busca un caso que rompa la conclusión."] }
+];
+const TBY = Object.fromEntries(TESTS.map(t => [t.id, t]));
+const COMPOSE = { abs: { n: 24 }, algo: { mc: 9, task: 1 }, sql: { mc: 6, task: 2 }, arr: { mc: 8, task: 2 }, aws: { mc: 10 }, prob: { bank: 4, gen: 4 } };
+const TAG_TEST = {}; TESTS.forEach(t => t.tags.forEach(g => TAG_TEST[g] = t.id));
+const GEN_TAG = {}; GEN.prob.forEach((f, i) => { GEN_TAG[f(Math.random).g] = (GEN_TAG[f(Math.random).g] || []).concat(i); });
+
+/* ---------- visual puzzles ---------- */
+const ROT = ["arrow", "flag", "L"], CYC = ["circle", "square", "tri", "hex", "diamond", "star"];
+const SNAME = { circle: "círculo", square: "cuadrado", tri: "triángulo", hex: "hexágono", diamond: "rombo", star: "estrella", arrow: "flecha", flag: "bandera", L: "L" };
+const CNAME = ["arriba a la izquierda", "arriba a la derecha", "abajo a la derecha", "abajo a la izquierda"];
+function poly(n, r, rot) { const p = []; for (let i = 0; i < n; i++) { const a = rot + i * 2 * Math.PI / n; p.push((50 + r * Math.cos(a)).toFixed(1) + "," + (48 + r * Math.sin(a)).toFixed(1)); } return p.join(" "); }
+function star() { const p = []; for (let i = 0; i < 10; i++) { const r = i % 2 ? 11 : 27, a = -Math.PI / 2 + i * Math.PI / 5; p.push((50 + r * Math.cos(a)).toFixed(1) + "," + (48 + r * Math.sin(a)).toFixed(1)); } return p.join(" "); }
+const SHP = { circle: '<circle cx="50" cy="48" r="24"/>', square: '<rect x="27" y="25" width="46" height="46"/>', tri: '<polygon points="50,21 77,71 23,71"/>', hex: '<polygon points="' + poly(6, 26, 0) + '"/>', diamond: '<polygon points="50,19 78,48 50,77 22,48"/>', star: '<polygon points="' + star() + '"/>',
+  arrow: '<polygon points="50,19 73,44 58,44 58,77 42,77 42,44 27,44"/>', flag: '<polygon points="38,77 38,19 74,32 44,45 44,77"/>', L: '<polygon points="33,21 46,21 46,63 71,63 71,76 33,76"/>' };
+const CPOS = [[5, 5], [83, 5], [83, 77], [5, 77]];
+function tileSVG(t) {
+  let s = '<svg viewBox="0 0 100 106" aria-hidden="true"><g fill="' + (t.fill ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="4" stroke-linejoin="round" transform="rotate(' + t.rot + ' 50 48)">' + SHP[t.shape] + "</g>";
+  if (t.corner >= 0) s += '<rect x="' + CPOS[t.corner][0] + '" y="' + CPOS[t.corner][1] + '" width="12" height="12" rx="2" fill="var(--red)"/>';
+  const n = t.dots, x0 = 50 - (n - 1) * 5.5;
+  for (let i = 0; i < n; i++) s += '<circle cx="' + (x0 + i * 11).toFixed(1) + '" cy="98" r="4" fill="currentColor"/>';
+  return s + "</svg>";
+}
+const SYM = { circle: 1, square: 90, diamond: 90, hex: 60, tri: 120, star: 72 };
+const tkey = t => { const m = SYM[t.shape] || 360; return [t.shape, m === 1 ? 0 : ((t.rot % m) + m) % m, t.dots, t.fill ? 1 : 0, t.corner].join("|"); };
+function genVisual(force, nr) {
+  const tags = ["x-rot", "x-dots", "x-fill", "x-corner", "x-shape"];
+  const prim = force || pick(tags), rules = [prim];
+  if (nr > 1) rules.push(pick(tags.filter(t => t !== prim && !(prim === "x-rot" && t === "x-shape") && !(prim === "x-shape" && t === "x-rot"))));
+  const has = r => rules.includes(r);
+  const P = { rd: pick([45, 90, -90, 135]), dd: pick([1, 1, 2, -1]), cd: pick([1, -1]), cyc: shuffle(CYC).slice(0, 3) };
+  const base = { shape: has("x-rot") ? pick(ROT) : pick(CYC.concat(ROT)), rot: has("x-rot") ? pick([0, 90, 180, 270]) : 0, dots: rnd(1, 4), fill: Math.random() < .5, corner: has("x-corner") ? rnd(0, 3) : -1 };
+  const d0 = P.dd < 0 ? 6 : P.dd === 2 ? 1 : rnd(1, 2);
+  const tile = i => ({ shape: has("x-shape") ? P.cyc[i % 3] : base.shape, rot: base.rot + (has("x-rot") ? P.rd * i : 0), dots: has("x-dots") ? d0 + P.dd * i : base.dots, fill: has("x-fill") ? (i % 2 ? !base.fill : base.fill) : base.fill, corner: has("x-corner") ? (((base.corner + P.cd * i) % 4) + 4) % 4 : -1 });
+  const seq = [0, 1, 2, 3].map(tile), ans = tile(4), cands = [];
+  const mod = ch => Object.assign({}, ans, ch);
+  if (has("x-rot")) cands.push(mod({ rot: ans.rot - P.rd }), mod({ rot: ans.rot + P.rd }), mod({ rot: ans.rot + 180 }));
+  else if (ROT.includes(ans.shape)) cands.push(mod({ rot: ans.rot + 90 }));
+  if (!has("x-shape")) cands.push(mod({ shape: pick(CYC.filter(x => x !== ans.shape)) }));
+  if (has("x-dots")) cands.push(mod({ dots: ans.dots + 1 }), mod({ dots: Math.max(1, ans.dots - 1) }), mod({ dots: seq[3].dots }));
+  else cands.push(mod({ dots: ans.dots + 1 }));
+  cands.push(mod({ fill: !ans.fill }));
+  if (has("x-corner")) cands.push(mod({ corner: seq[3].corner }), mod({ corner: (ans.corner + 2) % 4 }));
+  if (has("x-shape")) cands.push(mod({ shape: P.cyc[(4 + 1) % 3] }), mod({ shape: P.cyc[(4 + 2) % 3] }));
+  // prefer distractors that touch the active rules
+  const seen = { [tkey(ans)]: 1 }, wr = [];
+  for (const c of shuffle(cands).sort((a, b) => ruleTouch(b) - ruleTouch(a))) { const k = tkey(c); if (!seen[k] && wr.length < 3) { seen[k] = 1; wr.push(c); } }
+  function ruleTouch(c) { return (has("x-rot") && c.rot !== ans.rot) || (has("x-dots") && c.dots !== ans.dots) || (has("x-fill") && c.fill !== ans.fill) || (has("x-corner") && c.corner !== ans.corner) || (has("x-shape") && c.shape !== ans.shape) ? 1 : 0; }
+  const o = shuffle([ans].concat(wr));
+  const ex = rules.map(r => {
+    if (r === "x-rot") return "La figura gira " + Math.abs(P.rd) + "° en sentido " + (P.rd > 0 ? "horario" : "antihorario") + " en cada paso.";
+    if (r === "x-dots") return "Los puntos van " + seq.map(t => t.dots).join(", ") + " (" + (P.dd > 0 ? "+" : "") + P.dd + " cada vez) → toca " + ans.dots + ".";
+    if (r === "x-fill") return "El relleno se alterna (lleno, vacío…) → la quinta va " + (ans.fill ? "llena" : "vacía") + ".";
+    if (r === "x-corner") return "El cuadrito rojo avanza una esquina en sentido " + (P.cd > 0 ? "horario" : "antihorario") + " → queda " + CNAME[ans.corner] + ".";
+    return "Las formas siguen el ciclo " + P.cyc.map(s => SNAME[s]).join(" → ") + " → toca " + SNAME[ans.shape] + ".";
+  });
+  return { type: "vis", g: prim, rules, q: rules.length > 1 ? "¿Qué figura sigue? (aquí cambian DOS cosas a la vez)" : "¿Qué figura sigue en la serie?", seq, o, a: o.indexOf(ans), e: ex.join(" ") };
+}
+
+/* ---------- materializing questions ---------- */
+function prepMC(q) { const idx = shuffle(q.o.map((_, i) => i)); return Object.assign({}, q, { type: q.kind || "mc", o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), src: q }); }
+function prepTask(q) { return Object.assign({}, q, { type: q.kind, src: q }); }
+function genSeries(tag) { const fs = GEN.series.filter(f => !tag || f(Math.random).g === tag); return Object.assign(pick(fs)(Math.random), { type: "mc" }); }
+function genProb(tag) { const ids = tag ? GEN_TAG[tag] : null; const f = ids ? GEN.prob[pick(ids)] : pick(GEN.prob); return Object.assign(f(Math.random), { type: "mc" }); }
+function buildTest(id) {
+  const c = COMPOSE[id], out = [];
+  if (id === "abs") { for (let i = 0; i < c.n; i++) out.push(i % 4 === 3 ? genSeries() : genVisual(null, i < 8 ? 1 : 2)); return out; }
+  if (id === "prob") { shuffle(BANK.prob).slice(0, c.bank).forEach(q => out.push(prepMC(q))); for (let i = 0; i < c.gen; i++) out.push(genProb()); return shuffle(out); }
+  const bank = BANK[id], mcs = shuffle(bank.filter(q => !q.kind)), tasks = shuffle(bank.filter(q => q.kind));
+  // spread tags: take one per tag first, then fill
+  const byTag = {}, pickd = [];
+  mcs.forEach(q => (byTag[q.g] = byTag[q.g] || []).push(q));
+  while (pickd.length < c.mc) { let added = false; for (const g of shuffle(Object.keys(byTag))) { if (byTag[g].length && pickd.length < c.mc) { pickd.push(byTag[g].shift()); added = true; } } if (!added) break; }
+  pickd.forEach(q => out.push(prepMC(q)));
+  tasks.slice(0, c.task || 0).forEach(q => out.push(prepTask(q)));
+  return out;
+}
+function twinOf(q, used) {
+  const g = q.g;
+  if (q.type === "vis") return genVisual(g, Math.min(2, (q.rules || []).length));
+  if (g === "x-num" || g === "x-let") return genSeries(g);
+  if (GEN_TAG[g] && Math.random() < .7) return genProb(g);
+  const id = TAG_TEST[g], pool = (BANK[id] || []).filter(x => x.g === g && x !== q.src && !x.kind);
+  const fresh = pool.filter(x => !used.has(x));
+  const src = fresh.length ? pick(fresh) : pool.length ? pick(pool) : null;
+  if (src) return prepMC(src);
+  const alt = (BANK[id] || []).filter(x => !x.kind && x !== q.src && !used.has(x));
+  return alt.length ? prepMC(pick(alt)) : null;
+}
+
+/* ---------- engines ---------- */
+let SQL = null, sqlErr = null, skReady = false;
+function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
+const sqlP = loadScript("sql-wasm.js").then(() => initSqlJs({ locateFile: f => f })).then(S => { SQL = S; }).catch(e => { sqlErr = e; });
+const skP = loadScript("skulpt.js").then(() => loadScript("skulpt-stdlib.js").catch(() => {})).then(() => { skReady = !!window.Sk; }).catch(() => {});
+function freshDB() { const db = new SQL.Database(); db.run("PRAGMA foreign_keys = ON;"); db.exec(SQL_SETUP); return db; }
+function runSQL(code, check) { const db = freshDB(); try { const r = db.exec(code); const res = check ? db.exec(check) : r; return { res: res.length ? res[res.length - 1] : { columns: [], values: [] } }; } catch (e) { return { err: String(e.message || e) }; } finally { db.close(); } }
+const norm = v => typeof v === "number" ? Math.round(v * 100) / 100 : v === null ? null : String(v).trim();
+function sameResult(u, s, ordered) {
+  if (u.columns.length !== s.columns.length) return "Tu resultado tiene " + u.columns.length + " columna(s); se esperaban " + s.columns.length + " (" + s.columns.join(", ") + ").";
+  if (u.values.length !== s.values.length) return "Tu resultado tiene " + u.values.length + " fila(s); se esperaban " + s.values.length + ".";
+  const A = u.values.map(r => JSON.stringify(r.map(norm))), B = s.values.map(r => JSON.stringify(r.map(norm)));
+  if (ordered) { for (let i = 0; i < A.length; i++) if (A[i] !== B[i]) return A.slice().sort().join() === B.slice().sort().join() ? "Las filas son correctas pero el ORDEN no. Revisa ORDER BY (¿ASC o DESC?)." : "La fila " + (i + 1) + " no coincide con lo esperado."; return ""; }
+  return A.slice().sort().join() === B.slice().sort().join() ? "" : "Las filas no coinciden con lo esperado.";
+}
+function sqlHint(msg, code) {
+  const m = msg.toLowerCase(), tips = [];
+  if (/\b(o|y|donde|ordenar|agrupar|seleccionar)\b/i.test(code.replace(/'[^']*'/g, ""))) tips.push("SQL usa palabras en inglés: OR (no \"o\"), AND (no \"y\"), WHERE, ORDER BY.");
+  if (m.includes("no such column")) tips.push("Esa columna no existe. Revisa el nombre exacto en el esquema (sin tildes, en minúscula) o el alias de la tabla.");
+  if (m.includes("no such table")) tips.push("Esa tabla no existe. Las tablas son: clientes, productos, pedidos, empleados.");
+  if (m.includes("misuse of aggregate")) tips.push("Usaste COUNT/SUM/AVG dentro de WHERE. Para filtrar grupos usa HAVING después de GROUP BY.");
+  if (m.includes("ambiguous")) tips.push("Esa columna existe en dos tablas. Escribe tabla.columna o alias.columna (por ejemplo c.id).");
+  if (m.includes("syntax error")) tips.push("Error de sintaxis: revisa comas entre columnas, comillas simples en los textos ('Medellín') y el orden SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY → LIMIT.");
+  if (m.includes("unique")) tips.push("Ese valor ya existe en una columna UNIQUE o PRIMARY KEY.");
+  return tips.join(" ");
+}
+function runPy(code, tests) {
+  return new Promise(resolve => {
+    if (!skReady) return resolve({ err: "engine" });
+    let out = "";
+    const harness = code + "\n\n" + tests.map((t, i) => "try:\n    print('@@" + i + "@@' + repr(" + t[0] + "))\nexcept Exception as __e:\n    print('@@" + i + "@@ERROR ' + type(__e).__name__ + ': ' + str(__e))").join("\n");
+    Sk.configure({ output: t => { out += t; }, read: f => { if (Sk.builtinFiles && Sk.builtinFiles.files[f] !== undefined) return Sk.builtinFiles.files[f]; throw new Error("No se puede importar " + f); }, __future__: Sk.python3, execLimit: 4000 });
+    Sk.misceval.asyncToPromise(() => Sk.importMainWithBody("<tu código>", false, harness, true)).then(() => {
+      const got = {}; out.split("\n").forEach(l => { const m = l.match(/^@@(\d+)@@(.*)$/); if (m) got[m[1]] = m[2]; });
+      resolve({ results: tests.map((t, i) => ({ call: t[0], exp: t[1], got: got[i] === undefined ? "(sin resultado)" : got[i], pass: got[i] === t[1] })), out: out.split("\n").filter(l => !/^@@/.test(l)).join("\n").trim() });
+    }).catch(e => {
+      let s = String(e && e.toString ? e.toString() : e);
+      if (/TimeLimitError|time limit/i.test(s)) s = "Tu código tardó demasiado. ¿Hay un while que nunca termina?";
+      resolve({ err: s, out });
+    });
+  });
+}
+function pyHint(err) {
+  if (/IndentationError|indent/i.test(err)) return "Problema de sangría: dentro de def, for, if y while todo va corrido 4 espacios.";
+  if (/SyntaxError/.test(err)) return "Error de sintaxis: revisa los dos puntos (:) al final de def/if/for/while, la sangría (4 espacios dentro de cada bloque), los paréntesis y las comillas.";
+  if (/NameError/.test(err)) return "Usas un nombre que no existe: ¿lo escribiste igual que donde lo creaste? Python distingue mayúsculas.";
+  if (/IndexError/.test(err)) return "Pediste una posición que no existe. Recuerda: el último índice es len(lista) - 1.";
+  if (/TypeError/.test(err)) return "Mezclaste tipos (por ejemplo número + texto) o llamaste una función con argumentos de más o de menos.";
+  return "";
+}
+
+/* ---------- AI tutor (optional) ---------- */
+let sample = null;
+const RULES = "Eres un tutor paciente. Tu estudiante es de pregrado en Derecho en Colombia, tiene poca base técnica y mañana presenta pruebas de admisión en TestGorilla (razonamiento abstracto, algoritmos en Python, SQLite, arreglos, AWS y resolución de problemas) para un semillero de ingeniería de datos. Responde SIEMPRE en español sencillo de Colombia, con frases cortas. Explica la jerga cuando la uses. Usa analogías de la vida diaria o del Derecho cuando ayuden. Sin Markdown: no uses asteriscos, numerales ni tablas; usa '•' para listas. Máximo 160 palabras salvo que te pidan más.";
+if (window.claude && window.claude.use) window.claude.use("sample").then(s => { sample = s; document.body.classList.toggle("ai", !!s); }).catch(() => {});
+function aiErr(e) { const c = e && e.code; if (c === "not_granted") { sample = null; document.body.classList.remove("ai"); return "El tutor IA quedó desactivado (no se dio el permiso). Las explicaciones escritas siguen funcionando."; } if (c === "rate_limited") return "Muchas preguntas seguidas. Espera un minuto y vuelve a intentar."; if (c === "cancelled") return ""; return "El tutor no pudo responder ahora. Sigue con la explicación escrita."; }
+async function askAI(prompt, outEl, tier) {
+  if (!sample) return;
+  outEl.textContent = "Pensando…";
+  try { await sample(RULES + "\n\n" + prompt, { modelTier: tier || "quick", onText: ({ text }) => { outEl.textContent = text; } }); }
+  catch (e) { outEl.textContent = (e.text ? e.text + "\n\n" : "") + aiErr(e); }
+}
+function qPlain(q) {
+  let s = (q.q || "").replace(/<[^>]+>/g, "");
+  if (q.c) s += "\nCódigo:\n" + q.c;
+  if (q.type === "vis") s += "\n(Serie de figuras. Regla real: " + q.e + ")";
+  if (q.o && q.type !== "vis") s += "\nOpciones:\n" + q.o.map((o, i) => "ABCD"[i] + ") " + o).join("\n");
+  return s;
+}
+
+/* ---------- run state ---------- */
+let run = null, tick = null, leaves = 0;
+const best = store.get("best", {}), weakStore = store.get("weak", {});
+function startRun(mode, ids, custom) {
+  run = { mode, ids, ti: 0, custom: custom || null, totals: {} };
+  if (custom) beginTest(null); else showIntro();
+}
+function showIntro() {
+  const t = TBY[run.ids[run.ti]];
+  setBar(false);
+  app.innerHTML = '<section class="band wrap fade"><div class="col">' +
+    '<p class="chip">' + (run.mode === "exam" ? "Simulacro real" : "Modo tutor") + " · prueba " + (run.ti + 1) + " de " + run.ids.length + "</p>" +
+    "<h2>" + esc(t.name) + "</h2><p class=\"muted\">" + t.min + " minutos en TestGorilla.</p>" +
+    '<div class="card"><h3>Cómo es esta prueba</h3><ul>' + t.tips.map(x => "<li>" + esc(x) + "</li>").join("") + "<li>No puedes volver atrás. Una pregunta sin responder cuenta como mala.</li></ul></div>" +
+    (run.mode === "tutor" ? '<h3 style="margin-top:22px">Mini-clase de 2 minutos</h3><div class="lessons-list">' + t.tags.map(g => lessonHTML(g)).join("") + "</div>" : '<p style="margin-top:16px">Sin ayudas ni explicaciones hasta el final, como en el examen real. Al terminar te muestro qué fallaste y te lo re-enseño.</p>') +
+    '<div class="row" style="margin-top:20px"><button class="pri" id="go" type="button">Empezar ' + esc(t.name) + "</button>" + (run.ti > 0 ? '<span class="muted small">Puedes tomar un descanso antes de empezar, como en TestGorilla.</span>' : "") + "</div></div></section>";
+  $("#go").onclick = () => beginTest(t.id);
+  scrollTo(0, 0);
+}
+function lessonHTML(g) { const L = LESSONS[g]; return L ? '<div class="lesson"><h4>' + esc(L.t) + "</h4><div>" + L.b + "</div></div>" : ""; }
+function beginTest(id) {
+  const qs = id ? buildTest(id) : run.custom;
+  const t = id ? TBY[id] : { id: "drill", name: "Repaso de puntos débiles", min: Math.max(5, Math.round(qs.length * 1.2)) };
+  run.test = { t, qs, i: 0, orig: qs.length, log: [], used: new Set(qs.map(q => q.src).filter(Boolean)), start: Date.now(), dur: t.min * 60, twinStreak: 0 };
+  leaves = 0;
+  setBar(true);
+  clearInterval(tick); tick = setInterval(onTick, 1000); onTick();
+  renderQ();
+}
+function onTick() {
+  if (!run || !run.test) return;
+  const T = run.test, el = (Date.now() - T.start) / 1000, c = $("#clock");
+  if (run.mode === "exam") { const left = T.dur - el; c.textContent = fmt(left); c.classList.toggle("low", left < 60); if (left <= 0) finishTest(true); }
+  else { c.textContent = fmt(el); c.classList.remove("low"); c.title = "Tiempo usado (en TestGorilla tendrías " + T.t.min + " min)"; }
+}
+function setBar(on) {
+  $("#bar").hidden = !on;
+  if (on && run && run.test) { $("#barTitle").textContent = run.test.t.name; $("#barSub").textContent = run.mode === "exam" ? "· simulacro real" : "· modo tutor"; }
+  $("#tutorBtn").style.visibility = on && run && run.mode === "exam" ? "hidden" : "visible";
+}
+function progress() {
+  const T = run.test, done = T.log.filter(l => !l.extra).length;
+  $("#pfill").style.width = Math.round(100 * done / T.orig) + "%";
+  return done;
+}
+
+/* ---------- render question ---------- */
+let sel = -1, answered = false;
+function renderQ() {
+  const T = run.test, q = T.qs[T.i];
+  if (!q) return finishTest(false);
+  sel = -1; answered = false;
+  const done = progress();
+  const L = "ABCD";
+  let h = '<section class="qwrap wrap fade"><div class="col">';
+  if (leaves && run.mode === "exam") h += '<div class="warn">Saliste de la pestaña ' + leaves + " vez/veces. En TestGorilla eso queda registrado y la pregunta se oculta mientras el reloj sigue.</div>";
+  h += '<div class="qmeta"><span class="chip">' + (q.extra ? "Extra" : "Pregunta " + Math.min(done + 1, T.orig) + " de " + T.orig) + "</span>" +
+    (q.twin ? '<span class="chip tw">Gemela: mismo concepto</span>' : "") + (q.review ? '<span class="chip rv">Repaso: vuelve el tema que fallaste</span>' : "") +
+    (LESSONS[q.g] ? '<span class="chip">' + esc(LESSONS[q.g].t) + "</span>" : "") + "</div>";
+  if (q.type === "vis") {
+    h += '<p class="qtext">' + esc(q.q) + '</p><div class="seq">' + q.seq.map(t => '<div class="tile">' + tileSVG(t) + "</div>").join("") + '<div class="tile q">?</div></div>';
+    h += '<div class="opts vopts">' + q.o.map((t, i) => '<button class="opt" type="button" data-i="' + i + '"><span class="k">' + L[i] + '</span><div class="tile">' + tileSVG(t) + "</div></button>").join("") + "</div>";
+  } else if (q.type === "mc") {
+    h += '<p class="qtext">' + q.q + "</p>" + (q.c ? "<pre><code>" + esc(q.c) + "</code></pre>" : "");
+    const isCode = q.o.some(o => /SELECT|WHERE|\[|\(/.test(o) && o.length > 18);
+    h += '<div class="opts">' + q.o.map((o, i) => '<button class="opt" type="button" data-i="' + i + '"><span class="k">' + L[i] + "</span><span>" + (isCode ? "<code>" + esc(o) + "</code>" : esc(o)) + "</span></button>").join("") + "</div>";
+  } else {
+    h += taskHTML(q);
+  }
+  h += '<div id="fb"></div><div class="row" id="acts">' + (q.type === "py" || q.type === "sql" ? "" : '<button class="pri" id="submit" type="button" disabled>' + (run.mode === "exam" ? "Siguiente" : "Responder") + '</button><span class="small muted">Teclas <kbd>1</kbd>–<kbd>4</kbd> y <kbd>Enter</kbd></span>') + "</div>";
+  h += "</div></section>";
+  app.innerHTML = h;
+  document.querySelectorAll(".opt").forEach(b => b.onclick = () => choose(+b.dataset.i));
+  if ($("#submit")) $("#submit").onclick = submitMC;
+  if (q.type === "py" || q.type === "sql") wireTask(q);
+  scrollTo(0, 0);
+}
+function choose(i) {
+  if (answered) return;
+  sel = i;
+  document.querySelectorAll(".opt").forEach(b => b.classList.toggle("sel", +b.dataset.i === i));
+  const s = $("#submit"); if (s) s.disabled = false;
+}
+function submitMC() {
+  if (answered || sel < 0) return;
+  answered = true;
+  const q = run.test.qs[run.test.i], ok = sel === q.a;
+  record(q, ok ? 1 : 0, sel);
+  if (run.mode === "exam") return next();
+  document.querySelectorAll(".opt").forEach(b => { const i = +b.dataset.i; b.disabled = true; if (i === q.a) b.classList.add("ok"); else if (i === sel) b.classList.add("bad"); });
+  feedback(q, ok, "Elegiste " + "ABCD"[sel] + "; la correcta es " + "ABCD"[q.a] + ".");
+}
+function record(q, score, choice) {
+  const T = run.test;
+  T.log.push({ q, score, choice, extra: !!(q.twin || q.review || q.extra) });
+  const w = weakStore[q.g] || { ok: 0, bad: 0 };
+  if (score >= 1) w.ok++; else w.bad++;
+  weakStore[q.g] = w; store.set("weak", weakStore);
+}
+function feedback(q, ok, line, extraHTML) {
+  const T = run.test, fb = $("#fb");
+  let h = '<div class="fb ' + (ok ? "ok" : "bad") + ' fade"><h3>' + (ok ? pick(["¡Bien!", "¡Exacto!", "¡Eso es!", "¡Correcto!"]) : "Casi. Veamos por qué.") + "</h3>" +
+    (line ? "<p>" + esc(line) + "</p>" : "") + "<p><b>Explicación:</b> " + esc(q.e || "") + "</p>" + (extraHTML || "");
+  if (!ok) h += '<div class="lesson"><h4>Re-enseñanza · ' + esc((LESSONS[q.g] || {}).t || "") + "</h4><div>" + ((LESSONS[q.g] || {}).b || "") + "</div></div>";
+  h += '<div class="row ai" style="margin-top:12px"><button type="button" id="aiMore" class="tl">' + (ok ? "Profundiza: ¿por qué las otras están mal?" : "Explícamelo de otra forma") + '</button></div><div class="aiout" id="aiOut"></div></div>';
+  fb.innerHTML = h;
+  const b = $("#aiMore");
+  if (b) b.onclick = () => { b.disabled = true; askAI("Pregunta del simulacro:\n" + qPlain(q) + "\n\nRespuesta correcta: " + (q.type === "vis" ? "la que cumple la regla" : q.o ? q.o[q.a] : "ver solución") + ".\nExplicación corta que ya vio: " + (q.e || "") + "\n" + (ok ? "Acertó. Explica en pocas líneas por qué cada opción incorrecta está mal, para que no caiga en esas trampas." : "Se equivocó (" + line + "). Explícale el concepto de otra forma, con una analogía, paso a paso, y termina con 'Truco para el examen:' y una línea."), $("#aiOut")); };
+  // re-teaching queue
+  let note = "";
+  if (!ok) {
+    T.twinStreak++;
+    if (T.twinStreak <= 2) { const tw = twinOf(q, T.used); if (tw) { tw.twin = true; if (tw.src) T.used.add(tw.src); T.qs.splice(T.i + 1, 0, tw); note = "Ahora viene una pregunta gemela del mismo concepto para fijarlo."; } }
+    if (!q.review && !q.twin) { const rv = twinOf(q, T.used); if (rv) { rv.review = true; if (rv.src) T.used.add(rv.src); T.qs.splice(Math.min(T.qs.length, T.i + 5), 0, rv); } }
+  } else T.twinStreak = 0;
+  $("#acts").innerHTML = '<button class="pri" id="nxt" type="button">' + (note ? "Ir a la gemela →" : "Siguiente →") + "</button>" + (note ? '<span class="small muted">' + note + "</span>" : "");
+  $("#nxt").onclick = next; $("#nxt").focus({ preventScroll: true });
+  fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+function next() { run.test.i++; renderQ(); }
+
+/* ---------- code tasks ---------- */
+function taskHTML(q) {
+  const isSQL = q.type === "sql";
+  let h = '<p class="qtext">' + q.q + "</p>";
+  if (isSQL) h += '<details class="schema" open><summary>Tablas de la base de datos</summary><ul>' +
+    "<li><code>clientes</code>(id, nombre, ciudad, email)</li><li><code>productos</code>(id, nombre, categoria, precio, stock)</li><li><code>pedidos</code>(id, cliente_id, fecha, total, estado) — estado: 'pagado', 'pendiente', 'cancelado'</li><li><code>empleados</code>(id, nombre, area, salario, ciudad)</li></ul>" +
+    '<div class="row"><button type="button" class="peek" data-t="clientes">Ver clientes</button><button type="button" class="peek" data-t="productos">Ver productos</button><button type="button" class="peek" data-t="pedidos">Ver pedidos</button></div></details>';
+  else h += '<p class="small muted">Casos visibles: ' + q.tests.slice(0, 2).map(t => "<code>" + esc(t[0]) + " → " + esc(t[1]) + "</code>").join(" · ") + ". Al enviar se prueban también " + (q.tests.length - 2) + " casos ocultos, como en TestGorilla.</p>";
+  h += '<textarea class="ed" id="ed" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Editor de código">' + esc(q.start) + "</textarea>" +
+    '<div class="row" style="margin-top:10px"><button type="button" id="runB">' + (isSQL ? "Ejecutar consulta" : "Probar casos visibles") + '</button><button type="button" class="pri" id="sendB">Enviar respuesta</button><span class="small muted" id="eng"></span></div><div class="res" id="out"></div>';
+  return h;
+}
+function tableHTML(r) { if (!r || !r.columns.length) return '<p class="muted">Consulta ejecutada (sin filas para mostrar).</p>'; return "<table><thead><tr>" + r.columns.map(c => "<th>" + esc(c) + "</th>").join("") + "</tr></thead><tbody>" + r.values.slice(0, 50).map(row => "<tr>" + row.map(v => "<td>" + esc(v === null ? "NULL" : v) + "</td>").join("") + "</tr>").join("") + "</tbody></table>" + (r.values.length > 50 ? '<p class="small muted">… ' + r.values.length + " filas</p>" : '<p class="small muted">' + r.values.length + " fila(s)</p>"); }
+function wireTask(q) {
+  const ed = $("#ed"), out = $("#out"), isSQL = q.type === "sql";
+  ed.addEventListener("keydown", e => {
+    if (e.key === "Tab") { e.preventDefault(); const s = ed.selectionStart; ed.setRangeText("    ", s, ed.selectionEnd, "end"); }
+    if (e.key === "Enter" && !isSQL) { e.preventDefault(); const s = ed.selectionStart, line = ed.value.slice(0, s).split("\n").pop(); let ind = line.match(/^\s*/)[0]; if (/:\s*$/.test(line)) ind += "    "; ed.setRangeText("\n" + ind, s, ed.selectionEnd, "end"); }
+  });
+  const eng = $("#eng");
+  const ready = () => isSQL ? !!SQL : skReady;
+  const waitP = isSQL ? sqlP : skP;
+  if (!ready()) { eng.textContent = "Cargando el motor " + (isSQL ? "SQLite" : "de Python") + "…"; waitP.then(() => { eng.textContent = ready() ? "" : "Motor no disponible: te mostraré la solución modelo para comparar."; }); }
+  document.querySelectorAll(".peek").forEach(b => b.onclick = () => { if (!SQL) return; const r = runSQL("SELECT * FROM " + b.dataset.t + ";"); out.innerHTML = "<h4 style=\"margin:8px 0\">" + esc(b.dataset.t) + "</h4>" + tableHTML(r.res); });
+  $("#runB").onclick = async () => {
+    if (!ready()) { out.innerHTML = '<p class="muted">El motor aún no carga.</p>'; return; }
+    if (isSQL) { const r = runSQL(ed.value, q.check); out.innerHTML = r.err ? '<div class="fb bad"><b>Error:</b> ' + esc(r.err) + "<br>" + esc(sqlHint(r.err, ed.value)) + "</div>" : (q.check ? '<p class="small muted">Así queda la tabla después de tu instrucción:</p>' : "") + tableHTML(r.res); }
+    else { out.innerHTML = '<p class="muted">Ejecutando…</p>'; const r = await runPy(ed.value, q.tests.slice(0, 2)); out.innerHTML = pyOut(r); }
+  };
+  $("#sendB").onclick = async () => {
+    if (answered) return;
+    const code = ed.value;
+    let score = 0, detail = "", line = "";
+    if (!ready()) {
+      if (run.mode === "exam") { answered = true; record(q, 0, code); return next(); }
+      out.innerHTML = '<p>Compara con la solución modelo:</p><pre><code>' + esc(q.sol) + '</code></pre><div class="row"><button type="button" id="sgY">La mía hace lo mismo</button><button type="button" id="sgN">No, la mía es distinta</button></div>';
+      $("#sgY").onclick = () => selfGrade(1); $("#sgN").onclick = () => selfGrade(0);
+      function selfGrade(s) { answered = true; record(q, s, code); ed.readOnly = true; feedback(q, !!s, "", ""); }
+      return;
+    }
+    if (isSQL) {
+      const u = runSQL(code, q.check), s = runSQL(q.sol, q.check);
+      if (u.err) { line = "Tu consulta da error: " + u.err; detail = sqlHint(u.err, code); }
+      else { const ordered = !!q.check || /order\s+by/i.test(q.sol); const diff = sameResult(u.res, s.res, ordered); score = diff ? 0 : 1; line = diff || "Tu resultado coincide con el esperado."; out.innerHTML = tableHTML(u.res); }
+    } else {
+      out.innerHTML = '<p class="muted">Probando todos los casos…</p>';
+      const r = await runPy(code, q.tests);
+      out.innerHTML = pyOut(r, 2);
+      if (r.err) { line = "Tu código da error."; detail = pyHint(r.err); }
+      else { const p = r.results.filter(x => x.pass).length; score = p / r.results.length; line = "Pasaste " + p + " de " + r.results.length + " casos (incluidos los ocultos)."; }
+    }
+    answered = true; ed.readOnly = true;
+    record(q, score, code);
+    if (run.mode === "exam") return next();
+    const ok = score >= 1;
+    feedback(Object.assign({}, q, { e: (ok ? "Funciona. Compárala con esta versión, a veces hay una forma más corta." : "Mira la solución modelo línea por línea:") }), ok, line,
+      (detail ? "<p><b>Pista:</b> " + esc(detail) + "</p>" : "") + "<pre><code>" + esc(q.sol) + '</code></pre><div class="row ai"><button type="button" class="tl" id="aiCode">Revisa MI código con el tutor</button></div>');
+    const bc = $("#aiCode"); if (bc) bc.onclick = () => { bc.disabled = true; askAI("Ejercicio de " + (isSQL ? "SQLite" : "Python") + ":\n" + q.q.replace(/<[^>]+>/g, "") + "\n\nCódigo del estudiante:\n" + code + "\n\nResultado de la calificación: " + line + (detail ? " " + detail : "") + "\n\nSolución modelo:\n" + q.sol + "\n\nRevisa su código: qué hizo bien, cuál es el error principal y por qué, y cómo arreglarlo cambiando lo mínimo de SU código. Muestra su código corregido al final.", $("#aiOut"), "default"); };
+  };
+}
+function pyOut(r, vis) {
+  if (r.err) { if (r.err === "engine") return '<p class="muted">Motor de Python no disponible.</p>'; return '<div class="fb bad"><b>Error:</b> ' + esc(r.err) + "<br>" + esc(pyHint(r.err)) + "</div>"; }
+  return (r.out ? "<p class=\"small muted\">Lo que imprimió tu código:</p><pre><code>" + esc(r.out) + "</code></pre>" : "") + '<ul class="tests">' + r.results.map((x, i) => '<li class="' + (x.pass ? "p" : "f") + '">' + (x.pass ? "✓ " : "✗ ") + (vis !== undefined && i >= vis ? "Caso oculto " + (i - vis + 1) + (x.pass ? "" : " · esperado " + esc(x.exp) + ", obtuviste " + esc(x.got)) : esc(x.call) + " → " + esc(x.got) + (x.pass ? "" : "  (esperado " + esc(x.exp) + ")")) + "</li>").join("") + "</ul>";
+}
+
+/* ---------- results ---------- */
+function finishTest(timeout) {
+  clearInterval(tick);
+  const T = run.test, el = Math.min((Date.now() - T.start) / 1000, run.mode === "exam" ? T.dur : 1e9);
+  // in exam mode, unanswered questions count as wrong
+  const main = T.log.filter(l => !l.extra);
+  const missing = Math.max(0, T.orig - main.length);
+  const pts = main.reduce((s, l) => s + l.score, 0), pct = Math.round(100 * pts / T.orig);
+  const extra = T.log.filter(l => l.extra), rec = extra.filter(l => l.score >= 1).length;
+  const id = T.t.id;
+  if (id !== "drill") { const prev = best[id]; if (prev === undefined || pct > prev) best[id] = pct; store.set("best", best); run.totals[id] = pct; const hist = store.get("hist", []); hist.push({ id, pct, mode: run.mode, d: Date.now() }); store.set("hist", hist.slice(-60)); }
+  const byTag = {}; main.forEach(l => { const b = byTag[l.q.g] = byTag[l.q.g] || [0, 0]; b[0] += l.score; b[1]++; });
+  const weak = Object.keys(byTag).filter(g => byTag[g][0] / byTag[g][1] < .67);
+  const wrongs = main.filter(l => l.score < 1);
+  setBar(false);
+  let h = '<section class="band wrap fade"><div class="col">' + (timeout ? '<div class="warn">Se acabó el tiempo. Las preguntas sin responder (' + missing + ") cuentan como malas, igual que en TestGorilla.</div>" : "") +
+    '<p class="chip">' + esc(T.t.name) + "</p><div class=\"big\">" + pct + '%</div><p class="muted">' + (Math.round(pts * 10) / 10) + " de " + T.orig + " puntos · " + fmt(el) + " usados de " + T.t.min + ":00" + (extra.length ? " · gemelas y repasos: " + rec + " de " + extra.length + " bien" : "") + "</p>" +
+    "<p>" + esc(pct >= 80 ? "Muy bien. Este tema está firme." : pct >= 60 ? "Vas bien. Repasa los temas en rojo y amarillo." : "Aquí está tu mayor oportunidad. Usa el repaso de abajo: te re-enseño cada tema.") + "</p>" +
+    "<h3>Por tema</h3><div class=\"bars\">" + Object.keys(byTag).map(g => { const p = Math.round(100 * byTag[g][0] / byTag[g][1]); return '<div class="b"><span>' + esc((LESSONS[g] || {}).t || g) + '</span><div class="t"><i class="' + (p < 50 ? "lo" : p < 80 ? "mid" : "") + '" style="width:' + p + '%"></i></div><b>' + p + "%</b></div>"; }).join("") + "</div>";
+  if (weak.length) h += '<div class="card"><h3>Re-enseñanza de tus puntos débiles</h3><div class="lessons-list">' + weak.map(lessonHTML).join("") + '</div><div class="row" style="margin-top:14px"><button class="tl" id="drill" type="button">Practicar estos temas ahora (modo tutor)</button></div></div>';
+  if (run.mode === "exam" && wrongs.length) h += '<h3 style="margin-top:22px">Revisión de lo que fallaste</h3>' + wrongs.map((l, i) => reviewHTML(l, i)).join("");
+  h += '<div class="row" style="margin-top:22px">' + (run.ti < run.ids.length - 1 && !run.custom ? '<button class="pri" id="nextT" type="button">Siguiente prueba: ' + esc(TBY[run.ids[run.ti + 1]].name) + " →</button>" : run.ids.length > 1 && !run.custom ? '<button class="pri" id="final" type="button">Ver resultado total →</button>' : "") + '<button id="home" type="button">Inicio</button></div></div></section>';
+  app.innerHTML = h; scrollTo(0, 0);
+  if ($("#drill")) $("#drill").onclick = () => startDrill(weak);
+  if ($("#nextT")) $("#nextT").onclick = () => { run.ti++; showIntro(); };
+  if ($("#final")) $("#final").onclick = showFinal;
+  $("#home").onclick = renderHome;
+  document.querySelectorAll(".aiRev").forEach(b => b.onclick = () => { b.disabled = true; const l = wrongs[+b.dataset.i]; askAI("Pregunta del simulacro que respondió mal:\n" + qPlain(l.q) + "\nCorrecta: " + (l.q.o && l.q.type !== "vis" ? l.q.o[l.q.a] : "ver explicación") + ".\nExplicación: " + (l.q.e || "") + "\nExplícale el concepto con una analogía y un truco para no fallarlo mañana.", b.parentNode.nextElementSibling); });
+}
+function reviewHTML(l, i2) {
+  const q = l.q;
+  let s = '<div class="card" style="margin:10px 0"><p class="small muted">' + esc((LESSONS[q.g] || {}).t || "") + "</p>";
+  if (q.type === "vis") s += '<div class="seq">' + q.seq.map(t => '<div class="tile">' + tileSVG(t) + "</div>").join("") + '<div class="tile">' + tileSVG(q.o[q.a]) + "</div></div>";
+  else s += "<p>" + q.q + "</p>" + (q.c ? "<pre><code>" + esc(q.c) + "</code></pre>" : "");
+  if (q.type === "mc") s += "<p>" + (l.choice >= 0 && l.choice !== undefined ? "Tu respuesta: <b>" + esc(q.o[l.choice]) + "</b><br>" : "") + "Correcta: <b>" + esc(q.o[q.a]) + "</b></p>";
+  if (q.type === "py" || q.type === "sql") s += "<p>Tu puntaje: " + Math.round(l.score * 100) + "%. Solución modelo:</p><pre><code>" + esc(q.sol) + "</code></pre>";
+  s += "<p>" + esc(q.e || "") + "</p>" + lessonHTML(q.g) + '<div class="row ai" style="margin-top:10px"><button type="button" class="tl aiRev" data-i="' + (typeof i2 === "number" ? i2 : 0) + '">Explícamelo con el tutor</button></div><div class="aiout"></div></div>';
+  return s;
+}
+function startDrill(tags) {
+  const qs = [];
+  tags.forEach(g => { const used = new Set(); for (let k = 0; k < 3; k++) { const fake = { g, type: g.startsWith("x-") && !["x-num", "x-let"].includes(g) ? "vis" : "mc", rules: [g] }; const q = twinOf(fake, used); if (q) { if (q.src) used.add(q.src); qs.push(q); } } });
+  if (!qs.length) return renderHome();
+  run = { mode: "tutor", ids: ["drill"], ti: 0, custom: qs, totals: {} };
+  beginTest(null);
+}
+function showFinal() {
+  const ids = run.ids, tot = ids.map(id => run.totals[id] || 0), avg = Math.round(tot.reduce((a, b) => a + b, 0) / ids.length);
+  const weakTags = Object.keys(weakStore).filter(g => weakStore[g].bad > weakStore[g].ok).slice(0, 8);
+  app.innerHTML = '<section class="band wrap fade"><div class="col"><p class="chip">Resultado total</p><div class="big">' + avg + "%</div><p>" + esc(avg >= 75 ? "Estás listo. Duerme bien y repite esto mañana temprano en modo examen." : avg >= 55 ? "Buen nivel. Una ronda más de los temas débiles y sales mejor." : "Haz el repaso de puntos débiles ahora; cada ronda sube tu puntaje.") + '</p><div class="bars">' +
+    ids.map((id, i) => '<div class="b"><span>' + esc(TBY[id].name) + '</span><div class="t"><i class="' + (tot[i] < 50 ? "lo" : tot[i] < 80 ? "mid" : "") + '" style="width:' + tot[i] + '%"></i></div><b>' + tot[i] + "%</b></div>").join("") + '</div><div class="row">' +
+    (weakTags.length ? '<button class="tl" id="drill" type="button">Repasar mis puntos débiles</button>' : "") + '<button id="home" type="button">Inicio</button></div></div></section>';
+  if ($("#drill")) $("#drill").onclick = () => startDrill(weakTags);
+  $("#home").onclick = renderHome; scrollTo(0, 0);
+}
+
+/* ---------- home ---------- */
+function renderHome() {
+  clearInterval(tick); run = null; setBar(false);
+  const total = TESTS.reduce((s, t) => s + t.min, 0);
+  const weakTags = Object.keys(weakStore).filter(g => weakStore[g].bad > 0 && weakStore[g].bad >= weakStore[g].ok).sort((a, b) => weakStore[b].bad - weakStore[a].bad).slice(0, 8);
+  app.innerHTML = '<section class="hero wrap fade"><div class="in"><p class="small"><a href="../index.html" style="color:inherit">← Volver al sitio de estudio</a></p><h1>Simulacro con tutor</h1>' +
+    '<p style="max-width:62ch">Las 6 pruebas de tu correo, en el mismo orden y con los mismos tiempos de TestGorilla: ' + total + ' minutos en total. En modo tutor, cada error trae una explicación, una mini-lección, una pregunta gemela del mismo concepto y un repaso unas preguntas después.</p>' +
+    '<div class="track" role="list">' + TESTS.map(t => '<div role="listitem" data-id="' + t.id + '" style="flex:' + t.min + ';background:' + t.color + '" title="Practicar ' + esc(t.name) + '"><b>' + t.min + "′</b><span>" + esc(t.name) + "</span></div>").join("") + "</div>" +
+    '<p class="small muted">Toca una franja para practicar solo esa prueba en modo tutor.</p>' +
+    '<div class="cta"><button class="pri" id="allT" type="button">Modo tutor: las 6 pruebas<small>Te corrijo y re-enseño en cada pregunta.</small></button><button id="allE" type="button">Simulacro real (como TestGorilla)<small>Cronómetro por prueba, sin volver atrás, revisión al final.</small></button>' +
+    (weakTags.length ? '<button class="tl" id="weak" type="button">Repasar mis puntos débiles<small>' + esc(weakTags.map(g => (LESSONS[g] || {}).t).slice(0, 3).join(", ")) + "…</small></button>" : "") + "</div></div></section>" +
+    '<section class="band wrap"><div class="in"><h2>Las 6 pruebas</h2><div class="grid">' + TESTS.map(t => '<div class="card"><h3>' + esc(t.name) + '</h3><p class="muted small">' + t.min + " min · " + t.tags.length + " temas</p>" + (best[t.id] !== undefined ? '<div class="best">' + best[t.id] + '%</div><p class="small muted">tu mejor resultado</p>' : '<p class="small muted">Aún sin intentar.</p>') + '<div class="row"><button type="button" class="pri one" data-id="' + t.id + '" data-m="tutor">Tutor</button><button type="button" class="one" data-id="' + t.id + '" data-m="exam">Examen</button></div></div>').join("") + "</div></div></section>" +
+    '<section class="band wrap"><div class="in"><h2>Repaso exprés: todas las mini-clases</h2><p class="muted">Léelas una vez antes de dormir y otra mañana antes de empezar.</p>' + TESTS.map(t => '<details><summary>' + esc(t.name) + "</summary>" + t.tags.map(lessonHTML).join("") + "</details>").join("") +
+    '<p class="small muted" style="margin-top:20px">' + (sample ? "" : "Cada error ya trae explicación, mini-lección, pregunta gemela y repaso. El chat con tutor IA solo funciona en la versión de claude.ai. ") + "Tu progreso se guarda solo en este navegador.</p></div></section>";
+  document.querySelectorAll(".track div").forEach(d => d.onclick = () => startRun("tutor", [d.dataset.id]));
+  document.querySelectorAll(".one").forEach(b => b.onclick = () => startRun(b.dataset.m, [b.dataset.id]));
+  $("#allT").onclick = () => startRun("tutor", TESTS.map(t => t.id));
+  $("#allE").onclick = () => startRun("exam", TESTS.map(t => t.id));
+  if ($("#weak")) $("#weak").onclick = () => startDrill(weakTags);
+}
+
+/* ---------- global wiring ---------- */
+$("#quit").onclick = () => { if (run && run.test && run.test.log.length) finishTest(false); else renderHome(); };
+document.addEventListener("keydown", e => {
+  if (!run || !run.test || /TEXTAREA|INPUT/.test(document.activeElement.tagName)) return;
+  if (/^[1-4]$/.test(e.key)) choose(+e.key - 1);
+  else if (/^[a-dA-D]$/.test(e.key)) choose("abcd".indexOf(e.key.toLowerCase()));
+  else if (e.key === "Enter") { const n = $("#nxt"); if (n) { e.preventDefault(); n.click(); } else if ($("#submit") && !$("#submit").disabled) { e.preventDefault(); submitMC(); } }
+});
+document.addEventListener("visibilitychange", () => { if (document.hidden && run && run.test && run.mode === "exam") leaves++; });
+const chatTurns = [];
+$("#tutorBtn").onclick = () => { $("#drawer").hidden = false; $("#chatIn").focus(); };
+$("#drawerX").onclick = () => { $("#drawer").hidden = true; };
+$("#chatForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const v = $("#chatIn").value.trim(); if (!v || !sample) return;
+  $("#chatIn").value = "";
+  const chat = $("#chat"), u = document.createElement("div"); u.className = "m u"; u.textContent = v; chat.appendChild(u);
+  const a = document.createElement("div"); a.className = "m a"; a.textContent = "Pensando…"; chat.appendChild(a); chat.scrollTop = chat.scrollHeight;
+  const q = run && run.test ? run.test.qs[run.test.i] : null;
+  const ctx = q ? "\n\n(Contexto: el estudiante está en esta pregunta del simulacro" + (answered ? ", ya la respondió" : ", aún NO la ha respondido: no le des la respuesta directa, dale pistas") + ":\n" + qPlain(q) + ")" : "";
+  chatTurns.push({ role: "user", content: v + ctx });
+  try { const { text } = await sample([{ role: "user", content: RULES }, { role: "assistant", content: "Entendido. ¿Qué quieres repasar?" }].concat(chatTurns.slice(-8)), { cache: false, modelTier: "quick", onText: ({ text }) => { a.textContent = text; chat.scrollTop = chat.scrollHeight; } }); chatTurns.push({ role: "assistant", content: text }); }
+  catch (er) { a.textContent = (er.text || "") + " " + aiErr(er); chatTurns.pop(); }
+});
+
+renderHome();
+}
+</script>
+
+</body>
+</html>
