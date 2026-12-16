@@ -12,7 +12,7 @@
   var LANG = (document.documentElement.lang || "es").slice(0, 2) === "en" ? "en" : "es";
   var meta = document.querySelector('meta[name="quarto:offset"]');
   var ROOT = meta ? meta.getAttribute("content") : "./";
-  var REPO = "https://github.com/FRANK1808K/blend360/blob/HEAD/";
+  var REPO = "https://github.com/FRANK1808K/prep-semillero-26/blob/HEAD/";
   var MANIFEST = window.B360_MANIFEST || { es: [], en: [] };
   var DAY = 864e5;
   var REDUCE = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;

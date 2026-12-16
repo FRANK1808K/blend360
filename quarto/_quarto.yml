@@ -21,8 +21,8 @@ lang: es
 website:
   title: "Blend360 · Centro de estudio"
   description: "Preparación para la prueba de ingreso de Blend360 All Star y la certificación AWS AI Practitioner (AIF-C01), en español e inglés."
-  site-url: https://frank1808k.github.io/blend360/
-  repo-url: https://github.com/FRANK1808K/blend360
+  site-url: https://frank1808k.github.io/prep-semillero-26/
+  repo-url: https://github.com/FRANK1808K/prep-semillero-26
   favicon: assets/favicon.svg
   open-graph: true
   page-navigation: true
@@ -68,7 +68,7 @@ website:
           - text: "My progress"
             href: progreso.en.qmd
       - icon: github
-        href: https://github.com/FRANK1808K/blend360
+        href: https://github.com/FRANK1808K/prep-semillero-26
         aria-label: GitHub
   page-footer:
     left: "**Blend360 Prep** · material comunitario **no oficial**, sin relación con Blend360 ni con AWS. Las preguntas son originales."
@@ -78,7 +78,7 @@ website:
       - text: "Mi progreso"
         href: progreso.qmd
       - icon: github
-        href: https://github.com/FRANK1808K/blend360
+        href: https://github.com/FRANK1808K/prep-semillero-26
 
 format:
   html:

@@ -2,7 +2,7 @@
 
 **Español** · [English](README.en.md)
 
-[![Checks](https://github.com/FRANK1808K/blend360/actions/workflows/checks.yml/badge.svg)](https://github.com/FRANK1808K/blend360/actions/workflows/checks.yml)
+[![Checks](https://github.com/FRANK1808K/prep-semillero-26/actions/workflows/checks.yml/badge.svg)](https://github.com/FRANK1808K/prep-semillero-26/actions/workflows/checks.yml)
 ![Examen](https://img.shields.io/badge/examen-16%20dic%202026-043058)
 ![AWS AIF-C01](https://img.shields.io/badge/AWS%20AIF--C01-dic%202026-FF9900?logo=amazonwebservices&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/idiomas-Espa%C3%B1ol%20%7C%20English-0b6e86)
@@ -18,7 +18,7 @@ Cada documento existe **en español y en inglés**. Los ejercicios y simulacros 
 
 > **Aviso:** material de estudio comunitario, **no oficial** y sin relación con Blend360. Las preguntas son originales. Lo que se sabe del proceso viene de reseñas públicas de candidatos ([ver investigación](guides/que-evalua-blend360.md)).
 
-**En línea, sin instalar nada (también en el celular):** [Centro de estudio web](https://frank1808k.github.io/blend360/) (todo el material organizado en *Estudiar · Evaluar · Repasar*, búsqueda, modo claro/oscuro, **progreso guardado**) · [Simulador + laboratorio de código](https://frank1808k.github.io/blend360/simulador/) · [Simulador AIF-C01](https://frank1808k.github.io/blend360/simulador-aif/)
+**En línea, sin instalar nada (también en el celular):** [Centro de estudio web](https://frank1808k.github.io/prep-semillero-26/) (todo el material organizado en *Estudiar · Evaluar · Repasar*, búsqueda, modo claro/oscuro, **progreso guardado**) · [Simulador + laboratorio de código](https://frank1808k.github.io/prep-semillero-26/simulador/) · [Simulador AIF-C01](https://frank1808k.github.io/prep-semillero-26/simulador-aif/)
 
 ---
 
@@ -64,7 +64,7 @@ Cada documento existe **en español y en inglés**. Los ejercicios y simulacros 
 ## Practicar
 
 ```bash
-git clone https://github.com/FRANK1808K/blend360.git && cd blend360
+git clone https://github.com/FRANK1808K/prep-semillero-26.git && cd prep-semillero-26
 
 # SQL: crea la base de datos de práctica y abre una consola
 cd 02-sql && python3 setup_db.py --shell
@@ -80,7 +80,7 @@ cd ../04-algoritmos-y-estructuras && python3 test_problemas.py
 
 ## Sitio web de estudio (Quarto)
 
-El [centro de estudio](https://frank1808k.github.io/blend360/) reúne todo el repositorio en un sitio hecho con [Quarto](https://quarto.org/), organizado por objetivo:
+El [centro de estudio](https://frank1808k.github.io/prep-semillero-26/) reúne todo el repositorio en un sitio hecho con [Quarto](https://quarto.org/), organizado por objetivo:
 
 | Sección | Qué contiene |
 |---|---|
