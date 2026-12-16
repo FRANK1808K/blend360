@@ -2,6 +2,8 @@
 
 **Español** · [English](plan-de-choque.en.md)
 
+> **Ya llegó el correo con las pruebas exactas.** Sigue la **[Guía express: las 6 pruebas de mañana](examen-manana.md)**.
+>
 > **La situación:** empiezas de cero el **domingo 13** y la prueba es el **miércoles 16 de diciembre**. Tienes **3 días**. No vas a verlo todo, y no hace falta: este plan va **solo por lo que más puntos da por hora** (regla 80/20). Haz las tareas **en orden**. Las casillas se guardan en tu navegador.
 >
 > **Si un día tienes poco tiempo**, haz solo las tareas marcadas con **★** (unas 4 horas al día). Con eso ya llegas con lo esencial.

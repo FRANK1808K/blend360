@@ -24,6 +24,8 @@ Cada documento existe **en español y en inglés**. Los ejercicios y simulacros 
 
 ## ¿Por dónde empiezo?
 
+> **¿Presentas las pruebas mañana?** Sigue la **[Guía express de las 6 pruebas](guides/examen-manana.md)**: SQLite, arreglos, algoritmos básicos, AWS, resolución de problemas y razonamiento.
+>
 > **¿El examen es el 16 de diciembre y aún no has estudiado?** Sigue el **[Plan de choque de 3 días](guides/plan-de-choque.md)**: qué hacer el 13, el 14 y el 15, qué saltarte y una chuleta con todo lo que tienes que recordar.
 
 | Tu situación | Empieza aquí |

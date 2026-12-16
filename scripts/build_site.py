@@ -53,6 +53,7 @@ NAV = [
     {"id": "estudiar", "lang": "es", "title": "Estudiar", "contents": [
         ("estudiar.qmd", "Mapa de estudio"),
         ("Empieza aquí", [
+            ("guides/examen-manana.md", "Guía express: las 6 pruebas de mañana"),
             ("guides/plan-de-choque.md", "Plan de choque: 3 días (examen el 16 dic)"),
             ("guides/estrategia-doble-examen.md", "Estrategia maestra: ganar ambos exámenes"),
             ("guides/plan-de-estudio.md", "Plan sprint de 15 días (referencia)"),
@@ -162,6 +163,7 @@ NAV = [
     {"id": "study-en", "lang": "en", "title": "Study", "contents": [
         ("estudiar.en.qmd", "Study map"),
         ("Start here", [
+            ("guides/examen-manana.en.md", "Express guide: tomorrow's 6 tests"),
             ("guides/plan-de-choque.en.md", "Crash plan: 3 days (exam on Dec 16)"),
             ("guides/estrategia-doble-examen.en.md", "Master strategy: win both exams"),
             ("guides/plan-de-estudio.en.md", "15-day sprint plan (reference)"),

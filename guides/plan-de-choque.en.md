@@ -2,6 +2,8 @@
 
 [Español](plan-de-choque.md) · **English**
 
+> **The email with the exact tests has arrived.** Follow the **[Express guide: tomorrow's 6 tests](examen-manana.en.md)**.
+>
 > **The situation:** you start from zero on **Sunday the 13th** and the test is on **Wednesday, December 16**. You have **3 days**. You will not cover everything, and you do not need to: this plan goes **only for what earns the most points per hour** (the 80/20 rule). Do the tasks **in order**. The checkboxes are saved in your browser.
 >
 > **If you are short on time one day**, do only the tasks marked **★** (about 4 hours a day). That alone covers the essentials.

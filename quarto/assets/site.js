@@ -288,7 +288,7 @@
     var v = store.get("awsDate", "2026-12-12");
     return (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && v >= "2026-12-03" && v <= "2026-12-18") ? v : "2026-12-12";
   }
-  var EXAMS = { aws: getAwsDate(), blend: "2026-12-16" };
+  var EXAMS = { aws: getAwsDate(), blend: "2026-12-17" };
   function daysTo(s) { return Math.round((parseDay(s) - today()) / DAY); }
 
   function renderCountdowns() {
@@ -389,14 +389,21 @@
       en: "Crash plan · Day 3 (Tue 15): quick theory + dress rehearsal + 8 hours of sleep"
     }, [
       ["cheatsheets/aws-y-bases-de-datos.html", "AWS y bases de datos: tabla necesidad → servicio, 3NF, ACID, OLTP vs. OLAP + 30 preguntas AWS", "AWS and databases: need → service table, 3NF, ACID, OLTP vs. OLAP + 30 AWS questions"],
-      ["simulador/index.html", "Ensayo general: Evaluación completa (30 + 50 + 40 min) en inglés y revisión de errores", "Dress rehearsal: Full assessment (30 + 50 + 40 min) in English and mistake review"],
+      ["simulador/index.html", "Ensayo general: Evaluación completa (30 + 50 + 40 min) y revisión de errores", "Dress rehearsal: Full assessment (30 + 50 + 40 min) and mistake review"],
       ["guides/plan-de-choque.html", "Logística (hora, plataforma, cámara, documento), chuleta final y a dormir antes de las 10 p. m.", "Logistics (time, platform, camera, ID), final cheat sheet and bed before 10 p.m."]
     ]],
-    ["2026-12-16", "2026-12-16", 5, {
-      es: "¡Hoy es la prueba Blend360 All Star! A coronar",
-      en: "Today is the Blend360 All Star test! Go win it"
+    ["2026-12-16", "2026-12-16", 4, {
+      es: "Hoy: guía express de las 6 pruebas (SQLite, arreglos, algoritmos, AWS, problemas y razonamiento)",
+      en: "Today: express guide to the 6 tests (SQLite, arrays, algorithms, AWS, problem solving and reasoning)"
     }, [
-      ["guides/plan-de-choque.html", "Escribe A1..Z26, el orden SQL y FORMA-CPR en el borrador; máximo 60 s por figura y código que funcione primero. ¡Éxitos!", "Write A1..Z26, the SQL order and FORMA-CPR on scratch paper; max 60 s per figure and working code first. You've got this!"]
+      ["guides/examen-manana.html", "Sigue el horario de la guía express: formulario, \"Practica primero\", SQLite y arreglos primero", "Follow the express guide's schedule: form, \"Practica primero\", SQLite and arrays first"],
+      ["simulador/index.html", "Laboratorio SQL (editor libre: INSERT, UPDATE, DELETE) y laboratorio Python (arreglos)", "SQL lab (free editor: INSERT, UPDATE, DELETE) and Python lab (arrays)"]
+    ]],
+    ["2026-12-17", "2026-12-17", 5, {
+      es: "¡Hoy presentas las pruebas de Blend360! A coronar",
+      en: "Today you take the Blend360 tests! Go win it"
+    }, [
+      ["guides/examen-manana.html", "Repasa las chuletas (20 min), no salgas de la pestaña, responde siempre y, al terminar, contesta el correo", "Review the cheat sheets (20 min), do not leave the tab, always answer, and reply to the email when you are done"]
     ]]
   ];
 
@@ -419,7 +426,7 @@
     var phase = week ? week[2] : 6;
     document.querySelectorAll("[data-phase]").forEach(function (p) { p.classList.toggle("now", +p.getAttribute("data-phase") === phase); });
     if (week) {
-      var planBase = week[2] >= 3 ? "guides/plan-de-choque" : "guides/plan-de-estudio";
+      var planBase = week[2] >= 4 ? "guides/examen-manana" : week[2] >= 3 ? "guides/plan-de-choque" : "guides/plan-de-estudio";
       var planHref = planBase + (LANG === "en" ? ".en.html" : ".html");
       var stratHref = LANG === "en" ? "guides/estrategia-doble-examen.en.html" : "guides/estrategia-doble-examen.html";
       plan.innerHTML = '<div class="b-today-top"><span class="b-phase">' + T.week + " · " +

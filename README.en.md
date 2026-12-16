@@ -24,6 +24,8 @@ Every document exists in **English and Spanish**. The exercises and mock exams a
 
 ## Where do I start?
 
+> **Taking the tests tomorrow?** Follow the **[Express guide to the 6 tests](guides/examen-manana.en.md)**: SQLite, arrays, basic algorithms, AWS, problem solving and reasoning.
+>
 > **Is the exam on December 16 and you have not studied yet?** Follow the **[3-day crash plan](guides/plan-de-choque.en.md)**: what to do on the 13th, 14th and 15th, what to skip, and a cheat sheet with everything you need to remember.
 
 | Your situation | Start here |
