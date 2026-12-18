@@ -144,6 +144,7 @@ kbd{font-family:"JetBrains Mono",monospace;font-size:12px;border:1px solid var(-
 </div>
 
 <script src="bank.js"></script>
+<script src="foco.js"></script>
 <script>
 {
 const $ = s => document.querySelector(s);
@@ -158,19 +159,20 @@ const fmt = s => { s = Math.max(0, Math.round(s)); return String(Math.floor(s / 
 const TESTS = [
   { id: "abs", name: "Razonamiento abstracto", min: 30, color: "#0d7680", tags: ["x-rot","x-dots","x-fill","x-corner","x-shape","x-num","x-let"],
     tips: ["30 minutos. Series de figuras y de números.", "Busca UNA regla a la vez: giro, conteo, relleno, posición, forma.", "Si en 60 segundos no la ves, marca la más probable y sigue."] },
-  { id: "algo", name: "Algoritmos básicos", min: 15, color: "#990f3d", tags: ["a-mod","a-loop","a-while","a-cond","a-func","a-str","a-rec","a-big","a-dict","a-sort"],
-    tips: ["15 minutos. Lees código y dices qué imprime.", "Haz una tablita con el valor de cada variable en cada vuelta.", "range(a, b) NO incluye b. return termina la función."] },
-  { id: "sql", name: "SQLite: operaciones básicas", min: 20, color: "#5b3fa0", tags: ["s-select","s-agg","s-join","s-null","s-dml","s-ddl","s-lite","s-sub"],
-    tips: ["20 minutos. Preguntas y consultas que escribes tú.", "Orden: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.", "Se califica el RESULTADO, no la forma: cualquier consulta correcta vale."] },
-  { id: "arr", name: "Estructuras de datos: arreglos", min: 35, color: "#b25d00", tags: ["r-idx","r-slice","r-mut","r-alias","r-2d","r-comp","r-cost","r-pat"],
-    tips: ["35 minutos. La más larga: preguntas y funciones para escribir.", "En el código, prueba primero con los casos visibles; luego piensa en los casos borde (lista vacía, un elemento, repetidos).", "Una solución que pasa algunos casos suma puntos: entrega algo."] },
+  { id: "algo", name: "Algoritmos básicos", min: 15, color: "#990f3d", tags: ["a-tier","a-cond","a-func","a-mod","a-loop","a-while","a-str","a-rec","a-big","a-dict","a-sort"],
+    tips: ["15 minutos y 1 solo ejercicio: completas una función en Python (tramos con if/elif y validaciones que devuelven -1 o -2).", "Primero las validaciones, luego pasa todo a minutos, luego los tramos de menor a mayor. \"Hora completa adicional\" = división entera //.", "Usa return, no print. No toques el bloque if __name__ == \"__main__\" de la plantilla.", "Dale a Run tests con los ejemplos y prueba los bordes (justo 15, 60, 180 minutos) antes de entregar."] },
+  { id: "sql", name: "SQLite: operaciones básicas", min: 20, color: "#5b3fa0", tags: ["s-upd","s-del","s-dml","s-null","s-select","s-agg","s-join","s-ddl","s-lite","s-sub"],
+    tips: ["20 minutos y 5 ejercicios de escribir UPDATE y DELETE. Unos 4 minutos por ejercicio.", "Los casos ocultos usan OTROS datos: nunca escribas ids a mano, filtra por lo que dice el enunciado (club, edad, posición).", "Si el dato que piden no existe en la tabla de ejemplo, igual escribe la instrucción: está bien que afecte 0 filas.", "Si el enunciado se ve como un bloque negro raro, arrastra la barra del medio (entre Instructions y Coding Window) hacia la derecha para ensancharlo."] },
+  { id: "arr", name: "Estructuras de datos: arreglos", min: 35, color: "#b25d00", tags: ["r-caesar","r-idx","r-slice","r-mut","r-alias","r-2d","r-comp","r-cost","r-pat"],
+    tips: ["35 minutos. Ejercicio de escribir código en Python: cifrado César (correr letras en el alfabeto).", "Receta: abc = \"abcdefghijklmnopqrstuvwxyz\" y la nueva letra es abc[(abc.index(c) + k) % 26]. Mayúsculas con abc.upper(); lo que no es letra se copia igual.", "En el código, prueba primero con los casos visibles; luego piensa en los casos borde (lista vacía, un elemento, repetidos).", "Una solución que pasa algunos casos suma puntos: entrega algo."] },
   { id: "aws", name: "AWS", min: 10, color: "#2f6b2f", tags: ["w-shared","w-compute","w-storage","w-db","w-iam","w-global","w-price","w-mon","w-net","w-ai"],
     tips: ["10 minutos. Conceptos de la nube.", "Asocia cada servicio con UNA palabra: S3 = archivos, EC2 = servidor, Lambda = sin servidor, RDS = SQL, IAM = permisos.", "Busca la palabra clave del enunciado: \"más barato\", \"sin servidores\", \"auditoría\"."] },
   { id: "prob", name: "Resolución de problemas", min: 9, color: "#3b5b78", tags: ["p-pct","p-time","p-rate","p-prop","p-avg","p-logic","p-order","p-speed"],
     tips: ["9 minutos. Poco tiempo: unos 60 segundos por pregunta.", "Ten papel y lápiz. Escribe los datos antes de calcular.", "En lógica, busca un caso que rompa la conclusión."] }
 ];
 const TBY = Object.fromEntries(TESTS.map(t => [t.id, t]));
-const COMPOSE = { abs: { n: 24 }, algo: { mc: 9, task: 1 }, sql: { mc: 6, task: 2 }, arr: { mc: 8, task: 2 }, aws: { mc: 10 }, prob: { bank: 4, gen: 4 } };
+// Formato de las pruebas de código: solo ejercicios de escribir código.
+const COMPOSE = { abs: { n: 24 }, algo: { mc: 0, task: 1, pref: ["a-tier"] }, sql: { mc: 0, task: 5, pref: ["s-upd", "s-del"] }, arr: { mc: 0, task: 2, pref: ["r-caesar"] }, aws: { mc: 10 }, prob: { bank: 4, gen: 4 } };
 const TAG_TEST = {}; TESTS.forEach(t => t.tags.forEach(g => TAG_TEST[g] = t.id));
 const GEN_TAG = {}; GEN.prob.forEach((f, i) => { GEN_TAG[f(Math.random).g] = (GEN_TAG[f(Math.random).g] || []).concat(i); });
 
@@ -241,11 +243,25 @@ function buildTest(id) {
   mcs.forEach(q => (byTag[q.g] = byTag[q.g] || []).push(q));
   while (pickd.length < c.mc) { let added = false; for (const g of shuffle(Object.keys(byTag))) { if (byTag[g].length && pickd.length < c.mc) { pickd.push(byTag[g].shift()); added = true; } } if (!added) break; }
   pickd.forEach(q => out.push(prepMC(q)));
-  tasks.slice(0, c.task || 0).forEach(q => out.push(prepTask(q)));
+  pickTasks(tasks, c.task || 0, c.pref).forEach(q => out.push(prepTask(q)));
+  return out;
+}
+// Tasks from the preferred tags first, alternating tags; then any other task.
+function pickTasks(tasks, n, pref) {
+  const out = [], byTag = {};
+  (pref || []).forEach(g => byTag[g] = tasks.filter(q => q.g === g));
+  while (out.length < n) { let added = false; for (const g of pref || []) if (byTag[g].length && out.length < n) { out.push(byTag[g].shift()); added = true; } if (!added) break; }
+  if (pref && pref.length && out.length && n > 1 && TAG_TEST[pref[0]] === "arr") out.splice(1); // arreglos: un César y otro ejercicio distinto
+  tasks.filter(q => !out.includes(q)).forEach(q => { if (out.length < n) out.push(q); });
   return out;
 }
 function twinOf(q, used) {
   const g = q.g;
+  if (q.type === "py" || q.type === "sql") {
+    const same = (BANK[TAG_TEST[g]] || []).filter(x => x.kind && x.g === g && x !== q.src);
+    const fr = same.filter(x => !used.has(x));
+    return fr.length ? prepTask(pick(fr)) : null;
+  }
   if (q.type === "vis") return genVisual(g, Math.min(2, (q.rules || []).length));
   if (g === "x-num" || g === "x-let") return genSeries(g);
   if (GEN_TAG[g] && Math.random() < .7) return genProb(g);
@@ -262,8 +278,8 @@ let SQL = null, sqlErr = null, skReady = false;
 function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
 const sqlP = loadScript("sql-wasm.js").then(() => initSqlJs({ locateFile: f => f })).then(S => { SQL = S; }).catch(e => { sqlErr = e; });
 const skP = loadScript("skulpt.js").then(() => loadScript("skulpt-stdlib.js").catch(() => {})).then(() => { skReady = !!window.Sk; }).catch(() => {});
-function freshDB() { const db = new SQL.Database(); db.run("PRAGMA foreign_keys = ON;"); db.exec(SQL_SETUP); return db; }
-function runSQL(code, check) { const db = freshDB(); try { const r = db.exec(code); const res = check ? db.exec(check) : r; return { res: res.length ? res[res.length - 1] : { columns: [], values: [] } }; } catch (e) { return { err: String(e.message || e) }; } finally { db.close(); } }
+function freshDB(extra) { const db = new SQL.Database(); db.run("PRAGMA foreign_keys = ON;"); db.exec(SQL_SETUP); if (extra) db.exec(extra); return db; }
+function runSQL(code, check, extra) { const db = freshDB(extra); try { const r = db.exec(code); const res = check ? db.exec(check) : r; return { res: res.length ? res[res.length - 1] : { columns: [], values: [] } }; } catch (e) { return { err: String(e.message || e) }; } finally { db.close(); } }
 const norm = v => typeof v === "number" ? Math.round(v * 100) / 100 : v === null ? null : String(v).trim();
 function sameResult(u, s, ordered) {
   if (u.columns.length !== s.columns.length) return "Tu resultado tiene " + u.columns.length + " columna(s); se esperaban " + s.columns.length + " (" + s.columns.join(", ") + ").";
@@ -276,11 +292,21 @@ function sqlHint(msg, code) {
   const m = msg.toLowerCase(), tips = [];
   if (/\b(o|y|donde|ordenar|agrupar|seleccionar)\b/i.test(code.replace(/'[^']*'/g, ""))) tips.push("SQL usa palabras en inglés: OR (no \"o\"), AND (no \"y\"), WHERE, ORDER BY.");
   if (m.includes("no such column")) tips.push("Esa columna no existe. Revisa el nombre exacto en el esquema (sin tildes, en minúscula) o el alias de la tabla.");
-  if (m.includes("no such table")) tips.push("Esa tabla no existe. Las tablas son: clientes, productos, pedidos, empleados.");
+  if (m.includes("no such table")) tips.push("Esa tabla no existe. Las tablas son: clientes, productos, pedidos, empleados, jugadores.");
   if (m.includes("misuse of aggregate")) tips.push("Usaste COUNT/SUM/AVG dentro de WHERE. Para filtrar grupos usa HAVING después de GROUP BY.");
   if (m.includes("ambiguous")) tips.push("Esa columna existe en dos tablas. Escribe tabla.columna o alias.columna (por ejemplo c.id).");
   if (m.includes("syntax error")) tips.push("Error de sintaxis: revisa comas entre columnas, comillas simples en los textos ('Medellín') y el orden SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY → LIMIT.");
   if (m.includes("unique")) tips.push("Ese valor ya existe en una columna UNIQUE o PRIMARY KEY.");
+  return tips.join(" ");
+}
+// Pistas cuando una instrucción corre pero no deja la tabla como se esperaba.
+function dmlHint(code) {
+  const c = code.replace(/'[^']*'/g, "''"), tips = [];
+  if (/=\s*null/i.test(c)) tips.push("Para vacío se usa IS NULL, no = NULL.");
+  if (/\bid\s*(=|in\b)/i.test(c)) tips.push("Escribiste ids a mano: con los datos ocultos esos ids son otros jugadores. Filtra por lo que dice el enunciado.");
+  if (/^\s*(update|delete)\b/i.test(code) && !/\bwhere\b/i.test(c)) tips.push("Te faltó el WHERE: así cambias o borras TODAS las filas.");
+  if (/\bor\b/i.test(c) && /\band\b/i.test(c) && !/\(/.test(c)) tips.push("Mezclaste OR y AND sin paréntesis: AND se evalúa primero. Usa (A OR B) AND C.");
+  if (/\band\b/i.test(c) && /club\s*=.*\band\b.*club\s*=/i.test(c)) tips.push("Un jugador no puede ser de dos clubes a la vez: \"de A y B\" se escribe con OR o con IN ('A', 'B').");
   return tips.join(" ");
 }
 function runPy(code, tests) {
@@ -349,7 +375,7 @@ function showIntro() {
 function lessonHTML(g) { const L = LESSONS[g]; return L ? '<div class="lesson"><h4>' + esc(L.t) + "</h4><div>" + L.b + "</div></div>" : ""; }
 function beginTest(id) {
   const qs = id ? buildTest(id) : run.custom;
-  const t = id ? TBY[id] : { id: "drill", name: "Repaso de puntos débiles", min: Math.max(5, Math.round(qs.length * 1.2)) };
+  const t = id ? TBY[id] : { id: "drill", name: run.customName || "Repaso de puntos débiles", min: Math.max(5, Math.round(qs.length * 1.2)) };
   run.test = { t, qs, i: 0, orig: qs.length, log: [], used: new Set(qs.map(q => q.src).filter(Boolean)), start: Date.now(), dur: t.min * 60, twinStreak: 0 };
   leaves = 0;
   setBar(true);
@@ -452,7 +478,8 @@ function next() { run.test.i++; renderQ(); }
 function taskHTML(q) {
   const isSQL = q.type === "sql";
   let h = '<p class="qtext">' + q.q + "</p>";
-  if (isSQL) h += '<details class="schema" open><summary>Tablas de la base de datos</summary><ul>' +
+  if (isSQL && q.tbl) h += '<details class="schema" open><summary>Tabla de la base de datos</summary><ul>' + q.schema + '</ul><div class="row"><button type="button" class="peek" data-t="' + q.tbl + '">Ver ' + q.tbl + '</button></div></details>';
+  else if (isSQL) h += '<details class="schema" open><summary>Tablas de la base de datos</summary><ul>' +
     "<li><code>clientes</code>(id, nombre, ciudad, email)</li><li><code>productos</code>(id, nombre, categoria, precio, stock)</li><li><code>pedidos</code>(id, cliente_id, fecha, total, estado) — estado: 'pagado', 'pendiente', 'cancelado'</li><li><code>empleados</code>(id, nombre, area, salario, ciudad)</li></ul>" +
     '<div class="row"><button type="button" class="peek" data-t="clientes">Ver clientes</button><button type="button" class="peek" data-t="productos">Ver productos</button><button type="button" class="peek" data-t="pedidos">Ver pedidos</button></div></details>';
   else h += '<p class="small muted">Casos visibles: ' + q.tests.slice(0, 2).map(t => "<code>" + esc(t[0]) + " → " + esc(t[1]) + "</code>").join(" · ") + ". Al enviar se prueban también " + (q.tests.length - 2) + " casos ocultos, como en TestGorilla.</p>";
@@ -489,9 +516,21 @@ function wireTask(q) {
       return;
     }
     if (isSQL) {
-      const u = runSQL(code, q.check), s = runSQL(q.sol, q.check);
-      if (u.err) { line = "Tu consulta da error: " + u.err; detail = sqlHint(u.err, code); }
-      else { const ordered = !!q.check || /order\s+by/i.test(q.sol); const diff = sameResult(u.res, s.res, ordered); score = diff ? 0 : 1; line = diff || "Tu resultado coincide con el esperado."; out.innerHTML = tableHTML(u.res); }
+      const cases = [""].concat(q.variants || []), ordered = !!q.check || /order\s+by/i.test(q.sol);
+      let pass = 0, firstErr = "", firstDiff = "", items = [], base = null;
+      cases.forEach((v, i) => {
+        const u = runSQL(code, q.check, v), s = runSQL(q.sol, q.check, v);
+        const diff = u.err ? "error" : sameResult(u.res, s.res, ordered);
+        if (u.err && !firstErr) firstErr = u.err;
+        if (!u.err && diff && !firstDiff) firstDiff = diff;
+        if (!diff) pass++;
+        if (i === 0) base = u.res;
+        items.push('<li class="' + (diff ? "f" : "p") + '">' + (diff ? "✗ " : "✓ ") + (i === 0 ? "Ejemplo (la tabla que ves)" : "Caso oculto " + i + " (otros datos)") + "</li>");
+      });
+      score = pass / cases.length;
+      if (firstErr) { line = "Tu instrucción da error: " + firstErr; detail = sqlHint(firstErr, code); }
+      else { line = (cases.length > 1 ? "Pasaste " + pass + " de " + cases.length + " casos (incluidos los ocultos). " : "") + (pass === cases.length ? "Tu resultado coincide con el esperado." : firstDiff); if (pass < cases.length) detail = dmlHint(code); }
+      out.innerHTML = (base ? tableHTML(base) : "") + (cases.length > 1 ? '<ul class="tests">' + items.join("") + "</ul>" : "");
     } else {
       out.innerHTML = '<p class="muted">Probando todos los casos…</p>';
       const r = await runPy(code, q.tests);
@@ -554,9 +593,16 @@ function reviewHTML(l, i2) {
 }
 function startDrill(tags) {
   const qs = [];
-  tags.forEach(g => { const used = new Set(); for (let k = 0; k < 3; k++) { const fake = { g, type: g.startsWith("x-") && !["x-num", "x-let"].includes(g) ? "vis" : "mc", rules: [g] }; const q = twinOf(fake, used); if (q) { if (q.src) used.add(q.src); qs.push(q); } } });
+  tags.forEach(g => { const used = new Set(); for (let k = 0; k < 3; k++) { const tk = (BANK[TAG_TEST[g]] || []).find(x => x.kind && x.g === g); const fake = { g, type: tk ? tk.kind : g.startsWith("x-") && !["x-num", "x-let"].includes(g) ? "vis" : "mc", rules: [g] }; const q = twinOf(fake, used); if (q) { if (q.src) used.add(q.src); qs.push(q); } } });
   if (!qs.length) return renderHome();
   run = { mode: "tutor", ids: ["drill"], ti: 0, custom: qs, totals: {} };
+  beginTest(null);
+}
+// Todos los ejercicios de código del formato real, en modo tutor.
+function startCodeDrill() {
+  const qs = [];
+  [["algo", "a-tier"], ["arr", "r-caesar"], ["sql", "s-upd"], ["sql", "s-del"]].forEach(([id, g]) => BANK[id].filter(x => x.kind && x.g === g).forEach(x => qs.push(prepTask(x))));
+  run = { mode: "tutor", ids: ["drill"], ti: 0, custom: qs, totals: {}, customName: "Taller de código" };
   beginTest(null);
 }
 function showFinal() {
@@ -578,7 +624,7 @@ function renderHome() {
     '<p style="max-width:62ch">Las 6 pruebas de tu correo, en el mismo orden y con los mismos tiempos de TestGorilla: ' + total + ' minutos en total. En modo tutor, cada error trae una explicación, una mini-lección, una pregunta gemela del mismo concepto y un repaso unas preguntas después.</p>' +
     '<div class="track" role="list">' + TESTS.map(t => '<div role="listitem" data-id="' + t.id + '" style="flex:' + t.min + ';background:' + t.color + '" title="Practicar ' + esc(t.name) + '"><b>' + t.min + "′</b><span>" + esc(t.name) + "</span></div>").join("") + "</div>" +
     '<p class="small muted">Toca una franja para practicar solo esa prueba en modo tutor.</p>' +
-    '<div class="cta"><button class="pri" id="allT" type="button">Modo tutor: las 6 pruebas<small>Te corrijo y re-enseño en cada pregunta.</small></button><button id="allE" type="button">Simulacro real (como TestGorilla)<small>Cronómetro por prueba, sin volver atrás, revisión al final.</small></button>' +
+    '<div class="cta"><button class="pri" id="allT" type="button">Modo tutor: las 6 pruebas<small>Te corrijo y re-enseño en cada pregunta.</small></button><button id="allE" type="button">Simulacro real (como TestGorilla)<small>Cronómetro por prueba, sin volver atrás, revisión al final.</small></button><button class="tl" id="codeD" type="button">Taller de código: 21 ejercicios<small>Tarifas con if/elif, cifrado César, UPDATE y DELETE, con casos ocultos y tutor.</small></button>' +
     (weakTags.length ? '<button class="tl" id="weak" type="button">Repasar mis puntos débiles<small>' + esc(weakTags.map(g => (LESSONS[g] || {}).t).slice(0, 3).join(", ")) + "…</small></button>" : "") + "</div></div></section>" +
     '<section class="band wrap"><div class="in"><h2>Las 6 pruebas</h2><div class="grid">' + TESTS.map(t => '<div class="card"><h3>' + esc(t.name) + '</h3><p class="muted small">' + t.min + " min · " + t.tags.length + " temas</p>" + (best[t.id] !== undefined ? '<div class="best">' + best[t.id] + '%</div><p class="small muted">tu mejor resultado</p>' : '<p class="small muted">Aún sin intentar.</p>') + '<div class="row"><button type="button" class="pri one" data-id="' + t.id + '" data-m="tutor">Tutor</button><button type="button" class="one" data-id="' + t.id + '" data-m="exam">Examen</button></div></div>').join("") + "</div></div></section>" +
     '<section class="band wrap"><div class="in"><h2>Repaso exprés: todas las mini-clases</h2><p class="muted">Léelas una vez antes de dormir y otra mañana antes de empezar.</p>' + TESTS.map(t => '<details><summary>' + esc(t.name) + "</summary>" + t.tags.map(lessonHTML).join("") + "</details>").join("") +
@@ -587,6 +633,7 @@ function renderHome() {
   document.querySelectorAll(".one").forEach(b => b.onclick = () => startRun(b.dataset.m, [b.dataset.id]));
   $("#allT").onclick = () => startRun("tutor", TESTS.map(t => t.id));
   $("#allE").onclick = () => startRun("exam", TESTS.map(t => t.id));
+  $("#codeD").onclick = startCodeDrill;
   if ($("#weak")) $("#weak").onclick = () => startDrill(weakTags);
 }
 
